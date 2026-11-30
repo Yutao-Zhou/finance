@@ -2,46 +2,6 @@
 // Dates on historical entries are their original release dates.
 const announcements = [
   {
-    id: "2027-01-briefing-pause",
-    date: "2026-11-15",
-    category: "service",
-    pinned: true,
-    banner: true,
-    zh: {
-      title: "1 月晨报更新暂停安排",
-      summary: "计划于 2027 年 1 月临时暂停发布新晨报，具体起止时间待确认。",
-      body: [
-        "暂停期间，网站和历史晨报仍可正常浏览。恢复更新后，将通过网站公告通知。",
-      ],
-      status: "计划暂停",
-      bannerTitle: "2027 年 1 月晨报将暂停更新",
-      bannerDescription: "网站与历史晨报仍可访问，具体起止时间另行公告。",
-      details: [
-        ["预计时间", "2027 年 1 月 · 待确认"],
-        ["影响范围", "新晨报发布"],
-        ["不受影响", "网站浏览与历史归档"],
-      ],
-    },
-    en: {
-      title: "January briefing publication pause",
-      summary:
-        "New morning briefs are planned to pause temporarily in January 2027. Exact dates are to be confirmed.",
-      body: [
-        "The website and past briefs will remain available during the pause. A site announcement will be posted when publication resumes.",
-      ],
-      status: "Planned pause",
-      bannerTitle: "Morning briefs will pause in January 2027",
-      bannerDescription:
-        "The site and archive will remain available. Exact dates will be announced.",
-      details: [
-        ["When", "January 2027 · dates to be confirmed"],
-        ["Affected", "Publication of new briefs"],
-        ["Available", "Website browsing and the archive"],
-      ],
-    },
-    action: "archive",
-  },
-  {
     id: "2026-11-15-site-announcements",
     date: "2026-11-15",
     category: "feature",
