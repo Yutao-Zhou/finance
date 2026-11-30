@@ -8,7 +8,7 @@
 
 Announcements are JavaScript objects in [`src/data/announcements.js`](../src/data/announcements.js), built and deployed with the static site. The UI lives in `src/components/Announcements.jsx`; read-state logic lives in `src/lib/useAnnouncements.js`.
 
-Announcements require no login, backend, browser push permissions or report-generation device. Content changes only after deployment. These are on-site notices, not email, system push or off-site alerts.
+Announcements require no login, backend, browser push permissions or report-generation device. Local entries change after a Morning Brief deployment. Public notices from the [shared site notice feed](https://github.com/Yutao-Zhou/Yutao-Zhou.github.io/blob/main/docs/site-notices.md) also appear in the existing drawer. To reach multiple sites, publish to that feed. These are on-site notices, not email, system push or off-site alerts.
 
 ## Add an announcement
 

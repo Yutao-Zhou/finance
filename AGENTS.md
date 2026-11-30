@@ -210,3 +210,8 @@ The goal: Be helpful without being annoying. Check in a few times a day, do usef
 ## Make It Yours
 
 This is a starting point. Add your own conventions, style, and rules as you figure out what works.
+
+
+## Visitor-facing release notes
+
+Add a dated, bilingual entry to `src/data/announcements.js` in the same change that ships a new user-facing feature. Describe what visitors can do and where to find it. Keep earlier entries and stable IDs. Keep routine release notes out of the banner. Check the entry in the deployed site after publishing. See the [site notices guide](https://github.com/Yutao-Zhou/Yutao-Zhou.github.io/blob/main/docs/site-notices.md). Also maintain the repository changelog and use the shared feed for notices intended for multiple sites.

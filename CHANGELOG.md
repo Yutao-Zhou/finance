@@ -6,6 +6,12 @@ Significant changes to development, operations and the reading experience, liste
 
 Reader-facing notices are maintained separately in [`src/data/announcements.js`](src/data/announcements.js). This file does not automatically appear in site announcements.
 
+## 2026-11-30
+
+### Added
+
+- The existing announcement center now displays shared site notices and scheduled banners alongside Morning Brief updates.
+
 ## 2026-11-21
 
 ### Added

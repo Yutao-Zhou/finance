@@ -2,6 +2,20 @@
 // Dates on historical entries are their original release dates.
 const announcements = [
   {
+    "id": "2026-11-30-site-notices",
+    "date": "2026-11-30",
+    "category": "feature",
+    "notify": false,
+    "en": {
+      "title": "Site notices and release notes",
+      "summary": "This announcement center now receives updates shared across the sites. Existing Morning Brief notices and feature history are still here."
+    },
+    "zh": {
+      "title": "通知中心支持全站公告",
+      "summary": "这里现在也会显示跨站公告，原有晨报通知和功能更新可继续查看。"
+    }
+  },
+  {
     id: "2026-11-15-site-announcements",
     date: "2026-11-15",
     category: "feature",
