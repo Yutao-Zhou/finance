@@ -1,30 +1,28 @@
 {
   "date": "2026-11-30",
   "summary": {
-    "en": "US equity futures rose modestly pre-bell, extending last week's tech-led rally, while the dollar firmed ahead of a data-heavy week ending with the November employment report. The Chicago PMI is scheduled for release at 9:45 am ET, with consensus at 55.0, down from the prior 55.3. Key risks include the upcoming Fed meeting on Dec. 8-9 and potential volatility from the Nvidia congressional testimony scheduled for Tuesday.",
-    "zh": "美股期货在开盘前小幅上涨，延续了上周由科技股引领的涨势，而美元在数据密集的一周前走强，该周以11月就业报告结束。芝加哥采购经理人指数定于美东时间上午9:45发布，预期值为55.0，低于此前的55.3。主要风险包括12月8-9日即将举行的美联储会议，以及周二计划进行的英伟达国会证词可能引发的波动。"
+    "en": "Nasdaq-100 futures led modest US premarket gains as the dollar strengthened. Chip stocks were mixed: Micron and Sandisk rose, while Nvidia fell ahead of reported congressional appearances by CEO Jensen Huang. Watch Chicago PMI at 09:45 ET and Friday’s November jobs report ahead of the December Fed meeting.",
+    "zh": "纳指100期货领涨，美股期货整体小幅走高，美元走强。芯片股表现分化，美光和闪迪上涨，英伟达在媒体所报道的黄仁勋国会听证安排前下跌。关注美东09:45的芝加哥PMI，以及美联储12月议息前的周五11月就业报告。"
   },
   "topNews": [
     {
       "title": {
-        "en": "US Equity Futures Rise Pre-Bell as Tech Stocks Continue Momentum",
-        "zh": "科技股延续动能，美股期货开盘前上涨"
+        "en": "US stock futures rise as chip shares diverge",
+        "zh": "美股期货走高，芯片股表现分化"
       },
       "impact": {
-        "en": "Technology stocks, including Nvidia and Micron, drove the premarket rally, with Nvidia facing congressional scrutiny over national security concerns. Black Friday online spending hit a record $13.1 billion, signaling strong consumer demand. The market is watching for potential volatility from the upcoming Fed meeting and trade tariff developments.",
-        "zh": "英伟达和美光等科技股推动了盘前涨势，英伟达因国家安全问题面临国会审查。黑色星期五网络消费创下131亿美元的新纪录，显示消费需求强劲。市场正关注即将举行的美联储会议和贸易关税发展可能带来的波动。"
+        "en": "Nasdaq-100 futures were up 0.60% versus Friday’s same-contract reference in the later premarket snapshot. At 08:52 ET, MT Newswires reported that Micron gained 4.1% and Sandisk rose 6.3%, while Nvidia fell 2.4%. The same report cited Adobe Analytics data showing Black Friday online spending rose 11% to $13.1 billion.",
+        "zh": "较晚的盘前快照显示，纳指100期货较上周五同合约参考价上涨0.60%。MT Newswires在美东08:52报道，美光上涨4.1%，闪迪上涨6.3%，英伟达下跌2.4%。该报道还引用Adobe Analytics数据称，黑五美国网络消费同比增长11%至131亿美元。"
       },
       "bullish": [
-        "Black Friday online spending rose 11% to $13.1 billion, a new record for the date, indicating robust consumer demand.",
-        "Technology stocks like Micron and Sandisk rose significantly, suggesting continued investor confidence in the AI and semiconductor sectors."
+        "Gains in Micron and Sandisk point to strength in parts of the semiconductor sector. / 美光和闪迪上涨，显示半导体板块部分个股表现强势。"
       ],
       "bearish": [
-        "Nvidia stock dropped 2.4% ahead of CEO Jensen Huang's congressional testimony on national security and AI dominance.",
-        "Novartis shares fell 2.6% after a phase 3 clinical trial for its drug Rhapsido failed to meet its primary endpoint."
+        "MT Newswires reported that Nvidia fell 2.4% before planned congressional appearances by CEO Jensen Huang. / MT Newswires报道，英伟达在首席执行官黄仁勋计划出席国会听证前下跌2.4%。"
       ],
       "macroRisk": {
-        "en": "The Chicago PMI is scheduled for release at 9:45 am ET, with a consensus of 55.0, down from the prior 55.3. A weaker-than-expected reading could dampen market sentiment, while a stronger one might reinforce the tech-led rally.",
-        "zh": "芝加哥采购经理人指数定于美东时间上午9:45发布，预期值为55.0，低于此前的55.3。若读数低于预期，可能削弱市场情绪；若高于预期，则可能巩固科技股引领的涨势。"
+        "en": "Chicago PMI is due at 09:45 ET after the cash open. The consensus cited by MT Newswires is 55.0, versus 55.3 previously.",
+        "zh": "芝加哥PMI定于现货开盘后的美东09:45发布。MT Newswires引用的市场预期为55.0，前值为55.3。"
       },
       "url": "https://www.fidelity.com/news/article/us-markets/202611300852MIDNIGHTUSEQUITY_A3762086"
     },
@@ -34,22 +32,41 @@
         "zh": "数据密集周前，美元周一早盘上涨"
       },
       "impact": {
-        "en": "The US dollar firmed against major currencies ahead of a week ending with the November employment report on Friday. The Fed is in a quiet period ahead of its Dec. 8-9 meeting, limiting official guidance. Key data releases include the Chicago PMI, Dallas Fed manufacturing survey, and ADP payrolls.",
-        "zh": "在周五11月就业报告结束的数据密集周前，美元对主要货币走强。美联储在12月8-9日会议前处于静默期，限制了官方指引。关键数据发布包括芝加哥采购经理人指数、达拉斯联储制造业调查和ADP就业数据。"
+        "en": "MT Newswires reported at 07:34 ET that the dollar rose against major currencies. The US Dollar Index later stood at 104.39, up 0.36% against the prior reference. The economic calendar includes Dallas Fed manufacturing at 10:30 ET Monday, ADP private payrolls Wednesday, and the November jobs report Friday.",
+        "zh": "MT Newswires在美东07:34报道，美元对主要货币走强。较晚的盘前快照中，美元指数报104.39，较上一参考值上涨0.36%。本周关注周一美东10:30的达拉斯联储制造业调查、周三的ADP私营部门就业数据和周五的11月就业报告。"
       },
       "bullish": [
-        "The US dollar rose against the euro, pound, and yen, reflecting a risk-off sentiment or stronger US economic expectations.",
-        "Japanese retail sales growth accelerated in October, supporting the yen's stability despite the BOJ's potential rate hikes."
+        "Japan’s October retail sales growth accelerated, and BOJ Governor Kazuo Ueda signaled that further rate increases remained possible. / 日本10月零售销售增速加快，日本央行行长植田和男表示仍可能进一步加息。"
       ],
       "bearish": [
-        "The upcoming Fed meeting on Dec. 8-9 could introduce volatility if policy expectations shift, particularly regarding rate cuts.",
-        "The Dallas Fed manufacturing survey due at 10:30 am ET could reveal weakness in the US manufacturing sector, impacting the dollar."
+        "The yen weakened in the 07:34 ET report as USD/JPY rose to 159.6702 from 159.5731 at the prior US close. / 美东07:34的报道显示，美元兑日元从上周五美国收盘的159.5731升至159.6702，日元走弱。"
       ],
       "macroRisk": {
-        "en": "The November employment report on Friday is the week's most critical data point. A weaker-than-expected jobs report could pressure the dollar and equities, while a strong report might reinforce the Fed's hawkish stance.",
-        "zh": "周五的11月就业报告是本周最关键的数据点。若就业数据低于预期，可能给美元和股市带来压力；若数据强劲，则可能巩固美联储的鹰派立场。"
+        "en": "Friday’s jobs report could shift market expectations for the December 8–9 Fed meeting.",
+        "zh": "周五的就业报告可能改变市场对美联储12月8日至9日会议的政策预期。"
       },
       "url": "https://www.fidelity.com/news/article/us-economy/202611300734MIDNIGHTUSEQUITY_A3762005"
+    },
+    {
+      "title": {
+        "en": "Microchip raises December-quarter sales guidance and plans data-center separation",
+        "zh": "Microchip上调12月季度营收指引，计划分设数据中心业务"
+      },
+      "impact": {
+        "en": "Microchip Technology now expects December-quarter net sales to range from a 1% sequential decline to a 1% gain, the upper half of its November 5 guidance. It expects its data-center business to begin standalone operations as PMC Solutions on April 1, 2027.",
+        "zh": "Microchip Technology预计12月季度净销售额环比下降1%至增长1%，落在11月5日原指引的上半区间。公司预计数据中心业务将于2027年4月1日以PMC Solutions名义开始独立运营。"
+      },
+      "bullish": [
+        "The revised range lifts the low end of the sales outlook. / 上调后的区间抬高了净销售额指引下限。"
+      ],
+      "bearish": [
+        "An IPO depends on market conditions and could take 12–18 months. / IPO取决于市场状况，公司计划在12至18个月内推进。"
+      ],
+      "macroRisk": {
+        "en": "Microchip intends to retain at least 80% of PMC Solutions after any IPO. The plan remains subject to market conditions.",
+        "zh": "若IPO完成，Microchip拟保留PMC Solutions至少80%的股权。上市计划仍取决于市场状况。"
+      },
+      "url": "https://www.globenewswire.com/news-release/2026/11/29/3411593/0/en/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter.html"
     }
   ],
   "sectorRadar": {
@@ -88,8 +105,8 @@
   },
   "premarketFocus": {
     "keyRisk": {
-      "en": "The Chicago PMI release at 9:45 am ET is the immediate catalyst. A reading below 55.0 could signal slowing economic momentum, while above 55.3 might reinforce the tech rally. The Fed's quiet period limits guidance, making data-driven moves more likely.",
-      "zh": "美东时间上午9:45发布的芝加哥采购经理人指数是即时催化剂。读数低于55.0可能预示经济动能放缓，高于55.3则可能巩固科技股涨势。美联储静默期限制了指引，使数据驱动的波动更有可能。"
+      "en": "Watch breadth after the 09:30 ET cash open. Chicago PMI follows at 09:45 ET and Dallas Fed manufacturing at 10:30 ET. Both releases could affect the dollar and yields later in the morning.",
+      "zh": "美东09:30现货开盘后，关注上涨范围是否扩大。芝加哥PMI和达拉斯联储制造业调查分别于美东09:45和10:30发布，可能影响随后美元和美债收益率走势。"
     },
     "futures": {
       "en": "E-mini S&P 500 7,330.25 points（11/30, 08:55 EST; +0.19% versus 11/27, 13:00 EST）; E-mini Nasdaq-100 26,953.25 points（11/30, 08:55 EST; +0.60% versus 11/27, 13:00 EST）; E-mini Dow 50,902.00 points（11/30, 08:54 EST; +0.09% versus 11/27, 13:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
@@ -115,8 +132,8 @@
       "zh": "中"
     },
     "note": {
-      "en": "The premarket rally in tech futures (NQ=F +0.6%) contrasts with the firming dollar (DXY +0.36%) and rising 10-year yield (4.938%). This suggests a narrow, tech-driven move rather than broad risk appetite. The strongest conflicting signal is the dollar's strength, which could cap upside if the Chicago PMI disappoints. If participation broadens after the 09:30 ET open while yields stabilize, the rebound has stronger support; otherwise, the tech-led rally may fade.",
-      "zh": "科技股期货（NQ=F +0.6%）的盘前上涨与美元走强（DXY +0.36%）及10年期收益率上升（4.938%）形成对比，表明这是由科技股驱动的狭窄涨势，而非广泛的风险偏好。最强的矛盾信号是美元的走强，若芝加哥采购经理人指数令人失望，可能限制上行空间。若美东时间09:30开盘后参与度扩大且收益率稳定，反弹将更有支撑；否则，科技股引领的涨势可能消退。"
+      "en": "Premarket signals lean mixed. Nasdaq-100 futures rose 0.60% versus their prior reference, while S&P 500 futures gained 0.19%. The Dollar Index rose 0.36%, and the 10-year Treasury yield was up 0.6 basis points to 4.938%. The dollar and yield moves temper the signal from stronger tech futures. If participation broadens after the 09:30 ET cash open while yields stabilize, the rebound would have more support. If gains remain concentrated in a few chip stocks and yields extend their rise, conviction stays limited.",
+      "zh": "盘前信号分化。纳指100期货较上一参考价上涨0.60%，标普500期货上涨0.19%。美元指数上涨0.36%，10年期美债收益率上升0.6个基点至4.938%。美元和收益率走强，使科技股期货上涨带来的信号打了折扣。若美东09:30现货开盘后，上涨范围扩大且收益率企稳，反弹会有更多支撑。若涨势仍集中在少数芯片股，且收益率继续上升，则应谨慎看待涨势。"
     }
   },
   "asOf": "2026-11-30T14:00:00.518Z",
