@@ -1,30 +1,28 @@
 {
   "date": "2026-12-01",
   "summary": {
-    "en": "US equity futures point to a modest gain ahead of the cash open, following a mixed prior session where the S&P 500 closed up 0.47% but ended November with a 3.1% monthly loss. The 10-year Treasury yield rose to 5.004% in premarket trading, while Brent crude futures climbed 3.19% to $90.97. Emerging market stocks started December higher, supported by robust Q3 GDP data from Turkey and South Africa.",
-    "zh": "美股期货在现金开盘前指向小幅上涨，此前一个交易日标普500收盘上涨0.47%，但11月全月下跌3.1%。10年期美债收益率在盘前升至5.004%，布伦特原油期货上涨3.19%至90.97美元。受土耳其和南非第三季度GDP数据强劲支撑，新兴市场股票在12月开局走高。"
+    "en": "US equity futures rose before the cash open, following a 0.65% S&P 500 gain on Monday and a 3.1% loss for November. The 10-year Treasury yield rose 8.1 basis points to 5.004%, and Brent futures gained 3.19% to $90.97. US manufacturing and job-openings data are due at 10:00 ET.",
+    "zh": "美股期货在现货开盘前走高。标普500周一收涨0.65%，11月累计下跌3.1%。盘前10年期美债收益率上升8.1个基点至5.004%，布伦特原油期货上涨3.19%至90.97美元。美国制造业和职位空缺数据定于美东10:00发布。"
   },
   "topNews": [
     {
       "title": {
-        "en": "US stocks end rough November on positive note as Nvidia faces Senate scrutiny",
-        "zh": "美股在11月艰难行情后以积极姿态收官，英伟达面临参议院审查"
+        "en": "S&P 500 rises on Monday as Nvidia faces congressional scrutiny",
+        "zh": "标普500周一收涨，英伟达面临国会审查"
       },
       "impact": {
-        "en": "The S&P 500 closed up 0.47% on Monday, capping a 3.1% monthly loss, while Nvidia announced new chip-tracking measures ahead of CEO Jensen Huang's scheduled Senate testimony on Blackwell export controls.",
-        "zh": "标普500指数周一收盘上涨0.47%，结束了3.1%的月度跌幅；在CEO黄仁勋就Blackwell出口管制出席参议院听证会前，英伟达宣布部署新的芯片追踪措施。"
+        "en": "The S&P 500 gained 0.65% Monday and fell 3.1% in November. Reuters reported that Nvidia announced new chip-tracking measures. CEO Jensen Huang is scheduled for a closed-door House interview Tuesday and a public Senate Banking Committee hearing Thursday.",
+        "zh": "标普500周一收涨0.65%，11月累计下跌3.1%。据路透社报道，英伟达宣布采取新的芯片追踪措施。首席执行官黄仁勋定于周二接受众议院闭门问询，周四出席参议院银行委员会公开听证会。"
       },
       "bullish": [
-        "Buyers stepped in to support equities after a volatile month, with the Nasdaq Composite gaining 1.29% in the prior session.",
-        "买家在波动剧烈的一个月后入场支撑股市，纳斯达克综合指数在前一交易日上涨1.29%。"
+        "The Nasdaq Composite gained 1.45% Monday, leading the three major US indices. / 纳斯达克综合指数周一收涨1.45%，领涨美股三大指数。"
       ],
       "bearish": [
-        "Nvidia shares posted a 25% drop for November amid governance concerns and S&P downgrade watch, despite a 20% rally last week.",
-        "英伟达股价11月下跌25%，尽管上周反弹20%，但因治理担忧及标普降级观察而承压。"
+        "Reuters reported that Nvidia shares fell 25% in November. / 据路透社报道，英伟达股价11月累计下跌25%。"
       ],
       "macroRisk": {
-        "en": "Nvidia's Senate testimony on Tuesday and Thursday could impact AI sector sentiment and broader market risk appetite.",
-        "zh": "英伟达周二和周四的参议院听证会可能影响AI板块情绪及更广泛的市场风险偏好。"
+        "en": "New details about Blackwell chip exports could affect sentiment toward AI stocks.",
+        "zh": "有关Blackwell芯片出口的新消息可能影响人工智能板块情绪。"
       },
       "url": "https://www.fidelity.com/news/article/international/202611301645RTRSNEWSCOMBINED_L1N47B0QG_1"
     },
@@ -38,8 +36,7 @@
         "zh": "MSCI新兴市场指数周二上涨0.2%，受土耳其第三季度GDP同比增长3%和南非环比增长0.4%支撑，同时印尼通胀放缓至3.01%。"
       },
       "bullish": [
-        "Turkish equities rose 1.8% and South African bond yields dipped as demand picked up following S&P's restoration of investment grade status.",
-        "土耳其股票上涨1.8%，南非债券收益率在标普恢复投资级评级后需求增加而小幅下降。"
+        "Turkish stocks rose 1.8%. South Africa’s 10-year government yield slipped 1 basis point after S&P restored the country’s local-currency credit rating to investment grade. / 土耳其股市上涨1.8%。标普恢复南非本币信用评级至投资级后，南非10年期国债收益率下降1个基点。"
       ],
       "bearish": [
         "Indonesian currency hit a record low versus the dollar, and S&P Dow Jones Indices plans to remove high-concentration Indonesian firms from its indexes later this month.",
@@ -54,8 +51,8 @@
   ],
   "sectorRadar": {
     "market": {
-      "en": "S&P 500 7,338.35 points（11/30, 16:00 EST; +0.47% versus 11/27, 13:00 EST）; Nasdaq Composite 24,461.77 points（11/30, 16:00 EST; +1.29% versus 11/27, 13:00 EST）; Dow Jones Industrial Average 50,798.69 points（11/30, 16:00 EST; -0.02% versus 11/27, 13:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
-      "zh": "标普500 7,338.35点（11/30, 16:00 EST；较11/27, 13:00 EST +0.47%）；纳斯达克综合指数 24,461.77点（11/30, 16:00 EST；较11/27, 13:00 EST +1.29%）；道琼斯工业指数 50,798.69点（11/30, 16:00 EST；较11/27, 13:00 EST -0.02%）。来源：Yahoo Finance延时五分钟行情。"
+      "en": "S&P 500 7,344.73 points（11/30, 16:00 EST; +0.65% versus 11/27, 13:00 EST） (daily close); Nasdaq Composite 24,479.21 points（11/30, 16:00 EST; +1.45% versus 11/27, 13:00 EST） (daily close); Dow Jones Industrial Average 50,823.73 points（11/30, 16:00 EST; +0.10% versus 11/27, 13:00 EST） (daily close). Source: Yahoo Finance.",
+      "zh": "标普500 7,344.73点（11/30, 16:00 EST；较11/27, 13:00 EST +0.65%）（日收盘价）；纳斯达克综合指数 24,479.21点（11/30, 16:00 EST；较11/27, 13:00 EST +1.45%）（日收盘价）；道琼斯工业指数 50,823.73点（11/30, 16:00 EST；较11/27, 13:00 EST +0.10%）（日收盘价）。来源：Yahoo Finance。"
     },
     "preciousMetals": {
       "en": "COMEX gold futures 3,675.40 USD/oz（12/01, 08:55 EST; +0.65% versus 11/30, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
@@ -66,30 +63,30 @@
       "zh": "WTI原油期货 84.90美元/桶（12/01, 08:55 EST；较11/30, 16:00 EST +2.81%）；布伦特原油期货 90.97美元/桶（12/01, 08:55 EST；较11/30, 16:00 EST +3.19%）。来源：Yahoo Finance延时五分钟行情。"
     },
     "ai": {
-      "en": "Global X Artificial Intelligence & Technology ETF 56.31 USD/share（11/30, 16:00 EST; +1.66% versus 11/27, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "AIQ人工智能及科技ETF 56.31美元/份（11/30, 16:00 EST；较11/27, 13:00 EST +1.66%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+      "en": "Global X Artificial Intelligence & Technology ETF 56.27 USD/share（11/30, 16:00 EST; +1.42% versus 11/27, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "AIQ人工智能及科技ETF 56.27美元/份（11/30, 16:00 EST；较11/27, 13:00 EST +1.42%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
     },
     "semiconductor": {
-      "en": "iShares Semiconductor ETF 137.81 USD/share（11/30, 16:00 EST; +2.81% versus 11/27, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "SOXX半导体ETF 137.81美元/份（11/30, 16:00 EST；较11/27, 13:00 EST +2.81%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+      "en": "iShares Semiconductor ETF 137.91 USD/share（11/30, 16:00 EST; +2.86% versus 11/27, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "SOXX半导体ETF 137.91美元/份（11/30, 16:00 EST；较11/27, 13:00 EST +2.86%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
     },
     "bigTech": {
-      "en": "Nasdaq-100 ETF (QQQ) 657.97 USD/share（11/30, 16:00 EST; +1.11% versus 11/27, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "QQQ纳指100ETF 657.97美元/份（11/30, 16:00 EST；较11/27, 13:00 EST +1.11%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+      "en": "Nasdaq-100 ETF (QQQ) 658.15 USD/share（11/30, 16:00 EST; +1.10% versus 11/27, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "QQQ纳指100ETF 658.15美元/份（11/30, 16:00 EST；较11/27, 13:00 EST +1.10%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
     },
     "energy": {
-      "en": "Energy Select Sector SPDR 62.20 USD/share（11/30, 16:00 EST; +0.81% versus 11/27, 12:50 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "XLE能源ETF 62.20美元/份（11/30, 16:00 EST；较11/27, 12:50 EST +0.81%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+      "en": "Energy Select Sector SPDR 62.22 USD/share（11/30, 16:00 EST; +0.89% versus 11/27, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "XLE能源ETF 62.22美元/份（11/30, 16:00 EST；较11/27, 13:00 EST +0.89%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
     },
     "ev": {
-      "en": "Global X Autonomous & Electric Vehicles ETF 27.27 USD/share（11/30, 16:00 EST; +1.79% versus 11/27, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "DRIV自动驾驶及电动车ETF 27.27美元/份（11/30, 16:00 EST；较11/27, 13:00 EST +1.79%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+      "en": "Global X Autonomous & Electric Vehicles ETF 27.28 USD/share（11/30, 16:00 EST; +1.55% versus 11/27, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "DRIV自动驾驶及电动车ETF 27.28美元/份（11/30, 16:00 EST；较11/27, 13:00 EST +1.55%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
     }
   },
   "premarketFocus": {
     "keyRisk": {
-      "en": "Watch for Nvidia's Senate testimony on Blackwell chip exports and the upcoming US jobs report, which could shift Fed rate expectations currently pricing in a December hike.",
-      "zh": "关注英伟达关于Blackwell芯片出口的参议院听证会及即将发布的美国就业报告，这可能改变目前定价12月加息的联邦基金利率预期。"
+      "en": "The November ISM manufacturing PMI and October JOLTS job openings are due at 10:00 ET. The November jobs report follows Friday at 08:30 ET. These releases could shift expectations for the December 8–9 Fed meeting. Marvell’s earnings call is scheduled today at 16:30 ET.",
+      "zh": "美东10:00将公布11月ISM制造业PMI和10月JOLTS职位空缺数据，周五美东08:30将公布11月就业报告。这些数据可能影响市场对美联储12月8日至9日会议的预期。迈威尔科技定于今日美东16:30举行财报电话会。"
     },
     "futures": {
       "en": "E-mini S&P 500 7,387.00 points（12/01, 08:55 EST; +0.55% versus 11/30, 16:00 EST）; E-mini Nasdaq-100 27,258.00 points（12/01, 08:55 EST; +0.65% versus 11/30, 16:00 EST）; E-mini Dow 50,938.00 points（12/01, 08:55 EST; +0.24% versus 11/30, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
@@ -115,8 +112,8 @@
       "zh": "中"
     },
     "note": {
-      "en": "Equity futures suggest a modest rebound, with E-mini S&P 500 up 0.55% and E-mini Nasdaq-100 up 0.65% versus prior references. However, the 10-year Treasury yield rose 8.1 basis points to 5.004%, and Brent crude futures climbed 3.19% to $90.97, signaling inflationary pressures that could constrain risk appetite. The strongest conflicting signal is the rising yield, which may offset equity gains if it persists. If participation broadens after the 09:30 ET open while yields stabilize, the rebound has stronger support; otherwise, the yield rise may cap upside.",
-      "zh": "股指期货暗示温和反弹，E-mini标普500较前参考值上涨0.55%，E-mini纳斯达克100上涨0.65%。然而，10年期美债收益率上升8.1个基点至5.004%，布伦特原油期货上涨3.19%至90.97美元，显示通胀压力可能制约风险偏好。最强冲突信号是收益率上升，若持续可能抵消股票涨幅。若09:30 ET开盘后参与度扩大且收益率企稳，反弹支撑更强；否则，收益率上升可能限制上行空间。"
+      "en": "Equity futures suggest a firmer open. S&P 500 futures gained 0.55% and Nasdaq-100 futures rose 0.65% versus their own prior reference prices. The strongest counterweight is the 10-year Treasury yield, up 8.1 basis points to 5.004%, which may limit appetite for more rate-sensitive stocks. Brent futures rose 3.19%, making higher energy costs another risk to watch. If gains broaden after the 09:30 ET cash open while yields stabilize, the equity rebound would have more support. Watch whether that pattern holds after the 10:00 ET data releases.",
+      "zh": "股指期货走强，标普500和纳指100期货分别较各自上一参考价上涨0.55%和0.65%。最大的制约是10年期美债收益率上升8.1个基点至5.004%，可能抑制市场对利率敏感股票的需求。布伦特原油期货上涨3.19%，能源成本也是需要观察的风险。若美东09:30现货开盘后上涨范围扩大且收益率企稳，反弹会有更多支撑。关注这一走势能否延续到美东10:00的数据公布之后。"
     }
   },
   "asOf": "2026-12-01T14:00:00.489Z",
@@ -128,15 +125,16 @@
       {
         "id": "ai",
         "symbol": "AIQ",
-        "price": 56.310001373291016,
-        "barStart": "2026-11-30T20:55:00.000Z",
+        "price": 56.27,
         "observedAt": "2026-11-30T21:00:00.000Z",
         "reference": {
-          "price": 55.38999938964844,
+          "price": 55.48,
           "observedAt": "2026-11-27T18:00:00.000Z"
         },
         "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/AIQ?interval=5m&period1=1795716000&period2=1796133600&includePrePost=true&events=splits",
-        "delayed": true
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-11-30T21:00:01.000Z"
       },
       {
         "id": "brent",
@@ -154,15 +152,16 @@
       {
         "id": "dow",
         "symbol": "^DJI",
-        "price": 50798.69140625,
-        "barStart": "2026-11-30T20:55:00.000Z",
+        "price": 50823.73,
         "observedAt": "2026-11-30T21:00:00.000Z",
         "reference": {
-          "price": 50807.390625,
+          "price": 50774.94,
           "observedAt": "2026-11-27T18:00:00.000Z"
         },
         "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=5m&period1=1795716000&period2=1796133600&includePrePost=true&events=splits",
-        "delayed": true
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-11-30T21:43:07.000Z"
       },
       {
         "id": "dxy",
@@ -180,15 +179,16 @@
       {
         "id": "energy",
         "symbol": "XLE",
-        "price": 62.20000076293945,
-        "barStart": "2026-11-30T20:55:00.000Z",
+        "price": 62.22,
         "observedAt": "2026-11-30T21:00:00.000Z",
         "reference": {
-          "price": 61.70000076293945,
-          "observedAt": "2026-11-27T17:50:00.000Z"
+          "price": 61.67,
+          "observedAt": "2026-11-27T18:00:00.000Z"
         },
         "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?interval=5m&period1=1795716000&period2=1796133600&includePrePost=true&events=splits",
-        "delayed": true
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-11-30T21:00:00.000Z"
       },
       {
         "id": "es",
@@ -206,15 +206,16 @@
       {
         "id": "ev",
         "symbol": "DRIV",
-        "price": 27.270000457763672,
-        "barStart": "2026-11-30T20:55:00.000Z",
+        "price": 27.275,
         "observedAt": "2026-11-30T21:00:00.000Z",
         "reference": {
-          "price": 26.790000915527344,
+          "price": 26.86,
           "observedAt": "2026-11-27T18:00:00.000Z"
         },
         "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/DRIV?interval=5m&period1=1795716000&period2=1796133600&includePrePost=true&events=splits",
-        "delayed": true
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-11-30T21:00:00.000Z"
       },
       {
         "id": "gold",
@@ -232,15 +233,16 @@
       {
         "id": "nasdaq",
         "symbol": "^IXIC",
-        "price": 24461.771484375,
-        "barStart": "2026-11-30T20:55:00.000Z",
+        "price": 24479.207,
         "observedAt": "2026-11-30T21:00:00.000Z",
         "reference": {
-          "price": 24149.0859375,
+          "price": 24129.5,
           "observedAt": "2026-11-27T18:00:00.000Z"
         },
         "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=5m&period1=1795716000&period2=1796133600&includePrePost=true&events=splits",
-        "delayed": true
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-11-30T22:15:59.000Z"
       },
       {
         "id": "nq",
@@ -258,41 +260,44 @@
       {
         "id": "semi",
         "symbol": "SOXX",
-        "price": 137.80999755859375,
-        "barStart": "2026-11-30T20:55:00.000Z",
+        "price": 137.91,
         "observedAt": "2026-11-30T21:00:00.000Z",
         "reference": {
-          "price": 134.0399932861328,
+          "price": 134.07,
           "observedAt": "2026-11-27T18:00:00.000Z"
         },
         "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=5m&period1=1795716000&period2=1796133600&includePrePost=true&events=splits",
-        "delayed": true
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-11-30T21:00:00.000Z"
       },
       {
         "id": "spx",
         "symbol": "^GSPC",
-        "price": 7338.35009765625,
-        "barStart": "2026-11-30T20:55:00.000Z",
+        "price": 7344.73,
         "observedAt": "2026-11-30T21:00:00.000Z",
         "reference": {
-          "price": 7304.10009765625,
+          "price": 7297.49,
           "observedAt": "2026-11-27T18:00:00.000Z"
         },
         "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=5m&period1=1795716000&period2=1796133600&includePrePost=true&events=splits",
-        "delayed": true
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-11-30T21:41:30.000Z"
       },
       {
         "id": "tech",
         "symbol": "QQQ",
-        "price": 657.969970703125,
-        "barStart": "2026-11-30T20:55:00.000Z",
+        "price": 658.15,
         "observedAt": "2026-11-30T21:00:00.000Z",
         "reference": {
-          "price": 650.760009765625,
+          "price": 650.99,
           "observedAt": "2026-11-27T18:00:00.000Z"
         },
         "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=5m&period1=1795716000&period2=1796133600&includePrePost=true&events=splits",
-        "delayed": true
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-11-30T21:00:01.000Z"
       },
       {
         "id": "tnx",
