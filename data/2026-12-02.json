@@ -1,49 +1,72 @@
 {
   "date": "2026-12-02",
   "summary": {
-    "en": "US stocks open mixed as Nasdaq futures dip while AI and energy ETFs advance. The Federal Reserve faces pricing for a January rate hike after hawkish data. Investors weigh November jobs data due Friday against potential policy tightening.",
-    "zh": "美股开盘分化，纳斯达克期货下跌而人工智能和能源ETF上涨。美联储面临一月份加息定价，鹰派数据加剧了收紧预期。投资者在周五发布的11月就业数据与潜在的政策紧缩之间权衡。"
+    "en": "US equity futures were mixed before the cash open. Nasdaq-100 futures fell 0.40%, while S&P 500 and Dow futures gained 0.14% and 0.57% versus their prior references. Marvell raised its fiscal 2028 sales outlook, but the stock fell in premarket trading amid concerns about its pending Lumentum acquisition. Citi now expects a January Fed hike as well as a likely December increase.",
+    "zh": "美股期货盘前分化。纳指100期货较上一参考价下跌0.40%，标普500和道指期货分别上涨0.14%和0.57%。迈威尔科技上调2028财年营收展望，但市场担忧其尚未完成的Lumentum收购，股价盘前下跌。花旗认为，美联储可能在12月加息，并预计明年1月还会再加息。"
   },
   "topNews": [
     {
       "title": {
-        "en": "Nasdaq futures fall as AI rebound stalls",
-        "zh": "纳斯达克期货下跌人工智能反弹停滞"
+        "en": "Nasdaq-100 futures lag as AI stocks weaken before the open",
+        "zh": "人工智能股盘前走弱，纳指100期货落后"
       },
       "impact": {
-        "en": "Marvell Technology slides on Lumentum deal concerns, Okta profit forecast misses estimates.",
-        "zh": "美光科技因Lumentum交易担忧而下滑，Okta利润预测低于预期。"
+        "en": "Nasdaq-100 futures fell 0.40% in the later premarket snapshot while Dow futures gained 0.57%. In an earlier report, Reuters said Nvidia fell 1.7% ahead of CEO Jensen Huang’s Thursday Senate hearing and Okta lost 7.3% after projecting fourth-quarter profit slightly below expectations.",
+        "zh": "较晚的盘前快照显示，纳指100期货下跌0.40%，道指期货上涨0.57%。路透社稍早报道，英伟达在首席执行官黄仁勋周四出席参议院听证会前下跌1.7%，Okta因第四季度利润指引略低于预期而下跌7.3%。"
       },
-      "bullish": [],
+      "bullish": [
+        "Reuters reported Chevron and ExxonMobil each rose more than 1% before the open. / 路透社报道，雪佛龙和埃克森美孚盘前均上涨逾1%。"
+      ],
       "bearish": [
-        "Marvell Technology (MRVL) slides 7.1% on Lumentum deal concerns.",
-        "Okta (OKTA) drops 7.3% after Q4 profit forecast falls short."
+        "Reuters reported Marvell shares fell 7.1% premarket as investors focused on the pending Lumentum acquisition. / 路透社报道，投资者关注尚未完成的Lumentum收购，迈威尔科技股价盘前下跌7.1%。"
       ],
       "macroRisk": {
-        "en": "AI sector volatility may persist as policy tightening odds rise.",
-        "zh": "随着加息概率上升，人工智能板块波动可能持续。"
+        "en": "A rebound led by only a few large stocks would leave the broader technology trade vulnerable.",
+        "zh": "若反弹只由少数大型股带动，科技板块涨势仍容易回落。"
       },
       "url": "https://www.fidelity.com/news/article/us-markets/202612020744RTRSNEWSCOMBINED_L4N47D0W8_1"
     },
     {
       "title": {
-        "en": "Citigroup adds January Fed hike expectation",
-        "zh": "花旗集团增加一月份美联储加息预期"
+        "en": "Citi adds a January Fed hike to its forecast",
+        "zh": "花旗新增对美联储明年1月加息的预测"
       },
       "impact": {
-        "en": "CME FedWatch shows 91.2% chance of 25-bps hike next week.",
-        "zh": "CME FedWatch显示下周加息25个基点的概率为91.2%。"
+        "en": "Citi expects a 25-basis-point hike in January following a likely December increase. For the December meeting, Reuters cited CME FedWatch pricing of 91.2% for a 25-basis-point increase and 8.8% for a 50-basis-point increase.",
+        "zh": "花旗预计，美联储可能在12月加息，并在明年1月再加息25个基点。对于12月会议，路透社援引芝商所FedWatch显示，加息25个基点的市场定价概率为91.2%，加息50个基点的概率为8.8%。"
       },
-      "bullish": [],
+      "bullish": [
+        "Resilient job openings and factory activity supported Citi’s view of firmer demand. / 职位空缺和制造业活动保持韧性，支撑花旗对需求较强的判断。"
+      ],
       "bearish": [
-        "Higher rates raise borrowing costs for AI infrastructure build-out.",
-        "Traders price 8.8% probability of an outsized 50-bps increase."
+        "Citi said higher borrowing costs could slow spending on AI infrastructure. / 花旗认为，借贷成本上升可能放慢人工智能基础设施投资。"
       ],
       "macroRisk": {
-        "en": "Policy tightening could temper borrowing for AI infrastructure.",
-        "zh": "政策收紧可能抑制人工智能基础设施的借贷。"
+        "en": "Friday’s employment data could shift market pricing for the December 8–9 Fed meeting.",
+        "zh": "周五的就业数据可能改变市场对美联储12月8日至9日会议的定价。"
       },
       "url": "https://www.fidelity.com/news/article/us-economy/202612020839RTRSNEWSCOMBINED_KBN3X71RY-OUSBS_1"
+    },
+    {
+      "title": {
+        "en": "Marvell posts record quarterly sales and raises fiscal 2028 outlook",
+        "zh": "迈威尔科技季度营收创纪录，上调2028财年展望"
+      },
+      "impact": {
+        "en": "Marvell’s fiscal 2027 third-quarter revenue rose 52% year over year to $3.155 billion. Data-center revenue rose 75%. The company raised its fiscal 2028 sales outlook and projected fiscal 2027 fourth-quarter revenue of $3.9 billion, plus or minus 5%.",
+        "zh": "迈威尔科技2027财年第三季度营收同比增长52%，至31.55亿美元。数据中心营收同比增长75%。公司上调2028财年营收展望，预计2027财年第四季度营收为39亿美元，上下浮动5%。"
+      },
+      "bullish": [
+        "Data-center revenue growth and stronger sales guidance point to sustained demand for connectivity products. / 数据中心营收增长和上调后的指引显示，互连产品需求持续。"
+      ],
+      "bearish": [
+        "The company listed dilution and integration among the risks of the proposed deal. / 公司列出的收购风险包括股权稀释与业务整合。"
+      ],
+      "macroRisk": {
+        "en": "The proposed all-stock deal still faces regulatory and closing conditions.",
+        "zh": "这笔拟议的全股票收购仍须满足监管审批和交割条件。"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm"
     }
   ],
   "sectorRadar": {
@@ -82,8 +105,8 @@
   },
   "premarketFocus": {
     "keyRisk": {
-      "en": "November jobs report due Friday and potential 50-bps hike probability remain key uncertainties.",
-      "zh": "周五发布的11月就业数据和潜在的50个基点加息概率仍是关键不确定性。"
+      "en": "Watch semiconductor breadth after the 09:30 ET cash open. November ISM services PMI is scheduled for Thursday at 10:00 ET, and the November US jobs report is due Friday at 08:30 ET.",
+      "zh": "美东09:30现货开盘后，关注半导体股有多少能跟随反弹。11月ISM服务业PMI定于周四美东10:00公布，11月美国就业报告定于周五美东08:30公布。"
     },
     "futures": {
       "en": "E-mini S&P 500 7,428.50 points（12/02, 08:54 EST; +0.14% versus 12/01, 16:00 EST）; E-mini Nasdaq-100 27,460.50 points（12/02, 08:54 EST; -0.40% versus 12/01, 16:00 EST）; E-mini Dow 51,283.00 points（12/02, 08:54 EST; +0.57% versus 12/01, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
@@ -109,8 +132,8 @@
       "zh": "中"
     },
     "note": {
-      "en": "If participation broadens after the open while yields stabilize, the rebound has stronger support. Mixed evidence in tech and energy suggests medium confidence. A gold rise alone does not establish investor motives or a new macro shock. The strongest conflicting signal is the Nasdaq futures decline against the prior cash close gain. Traders price a 91.2% chance of a 25-basis-point hike next week, while an outsized 50-basis-point increase carries an 8.8% probability.",
-      "zh": "若开盘后参与度扩大且收益率稳定，反弹将得到更强支撑。科技与能源的混合证据表明信心中等。金价上涨本身不能确立投资者动机或新的宏观冲击。最强的冲突信号是纳斯达克期货下跌与前日现金收盘上涨之间的背离。交易员定价一月份加息25个基点的概率为91.2%，而大幅加息50个基点的概率为8.8%。"
+      "en": "Risk appetite looks uneven. Nasdaq-100 futures fell 0.40% from their prior reference, while Dow futures rose 0.57%. The 10-year Treasury yield was up 1.0 basis point to 5.064%, which may limit a recovery in rate-sensitive technology stocks. Brent futures rose 0.83%, leaving energy costs on the watchlist. If semiconductor shares stabilize and gains broaden after the 09:30 ET cash open, the technology selloff may stay contained. If yields extend their rise and chip stocks stay weak, the firmer Dow signal would offer less reassurance for the broader market.",
+      "zh": "风险偏好分化。纳指100期货较上一参考价下跌0.40%，道指期货上涨0.57%。10年期美债收益率上升1.0个基点至5.064%，可能限制对利率敏感的科技股修复。布伦特原油期货上涨0.83%，能源成本也值得关注。若美东09:30现货开盘后半导体企稳、上涨范围扩大，科技股抛压可能得到控制。若收益率继续走高且芯片股仍疲弱，道指期货偏强对大盘的参考意义就会减弱。"
     }
   },
   "asOf": "2026-12-02T14:00:00.140Z",
