@@ -1,52 +1,72 @@
 {
   "date": "2026-12-03",
   "summary": {
-    "en": "US futures slip as Nvidia hearing risks and rate hike bets weigh on mood, while jobless claims fall to 181,000. Gold rallies on safe-haven demand despite mixed equity signals.",
-    "zh": "美股期货下跌，英伟达听证会风险与加息押注拖累情绪，初请失业金人数降至181,000。黄金在避险需求下上涨，尽管股市信号混杂。"
+    "en": "US equity futures fell before the cash open. S&P 500 futures were down 0.79%, the 10-year Treasury yield fell 4.8 basis points to 5.028%, and gold futures gained 2.48%. Weekly initial jobless claims fell to 181,000, while Challenger reported a rise in planned job cuts in November.",
+    "zh": "美股期货在现货开盘前走低。标普500期货下跌0.79%，10年期美债收益率下降4.8个基点至5.028%，黄金期货上涨2.48%。美国单周初请失业金人数降至181,000，Challenger的报告同时显示11月企业公布的裁员计划增加。"
   },
   "topNews": [
     {
       "title": {
-        "en": "S&P futures slip as Nvidia hearing risks and rate hike bets weigh on mood",
-        "zh": "标普期货下跌，英伟达听证会风险与加息押注拖累情绪"
+        "en": "US futures retreat before Nvidia’s Senate hearing",
+        "zh": "英伟达参议院听证会前，美股期货走低"
       },
       "impact": {
-        "en": "Tech sector weakness offsets broader Asian gains; policy uncertainty around AI chips remains a key headwind.",
-        "zh": "科技板块疲软抵消了亚洲市场的广泛上涨；围绕AI芯片的政策不确定性仍是主要逆风。"
+        "en": "S&P 500 and Nasdaq-100 futures fell 0.79% and 0.65% versus their prior references in the premarket snapshot. Earlier in Asia, Reuters reported that the MSCI Asia-Pacific index excluding Japan was up 1%. Nvidia CEO Jensen Huang is scheduled to appear publicly before the Senate Banking Committee at 10:00 ET.",
+        "zh": "盘前快照显示，标普500期货和纳指100期货较各自上一参考价分别下跌0.79%和0.65%。路透社较早报道，MSCI亚太（除日本）指数上涨1%。英伟达首席执行官黄仁勋定于美东10:00出席参议院银行委员会的公开听证会。"
       },
-      "bullish": [],
+      "bullish": [
+        "Reuters reported that Japan’s Nikkei 225 rose 1.6% during the Asian session. / 路透社报道，日经225指数在亚洲交易时段上涨1.6%。"
+      ],
       "bearish": [
-        "Nvidia shares fell 1% after-hours amid congressional scrutiny over AI chip exports.",
-        "标普500期货下跌0.79%，纳斯达克期货下跌0.65%。"
+        "Reuters reported that Nvidia shares fell 1% in Wednesday’s US after-hours trading. / 路透社报道，英伟达股价在周三美国盘后交易下跌1%。"
       ],
       "macroRisk": {
-        "en": "FedWatch pricing a 92.1% probability of a 25-basis-point hike after the Dec 9 meeting.",
-        "zh": "CME FedWatch工具显示，美联储在12月9日会议后加息25个基点的概率为92.1%。"
+        "en": "In its earlier report, Reuters cited CME FedWatch pricing of a 92.1% probability of a 25-basis-point hike at the December 9 Fed decision.",
+        "zh": "路透社较早援引芝商所FedWatch数据称，市场定价显示，美联储12月9日加息25个基点的概率为92.1%。"
       },
       "url": "https://www.fidelity.com/news/article/international/202612030123RTRSNEWSCOMBINED_L6N47E0AP_1"
     },
     {
       "title": {
-        "en": "Initial jobless claims fall to 181,000 in week ending November 28",
-        "zh": "截至11月28日当周初请失业金人数降至181,000"
+        "en": "Initial US jobless claims fall to 181,000",
+        "zh": "美国初请失业金人数降至181,000"
       },
       "impact": {
-        "en": "Labor market resilience supports the case for continued policy tightening despite inflation concerns.",
-        "zh": "劳动力市场韧性支持继续收紧政策的理由，尽管存在通胀担忧。"
+        "en": "Seasonally adjusted initial claims fell by 10,000 to 181,000 in the week ending November 28. The prior week was revised up to 191,000. The four-week average fell by 2,500 to 194,000.",
+        "zh": "截至11月28日当周，经季节调整的初请失业金人数减少10,000至181,000，前一周数据上修至191,000。四周移动平均值减少2,500至194,000。"
       },
       "bullish": [
-        "Initial claims decreased by 10,000 from the revised prior week's level of 191,000.",
-        "初请人数较前一周修订值191,000减少10,000。"
+        "Both the weekly initial claims count and the four-week average declined. / 当周初请人数和四周移动平均值均下降。"
       ],
       "bearish": [
-        "Insured unemployment rate held at 1.1 percent for the week ending Nov 21.",
-        "截至11月21日当周，受保失业率维持在1.1%。"
+        "Continuing claims rose by 44,000 to 1.73 million in the week ending November 21. / 截至11月21日当周，续请失业金人数增加44,000至173万。"
       ],
       "macroRisk": {
-        "en": "Strong hiring data may limit Fed flexibility to cut rates in 2027 as forecast by Citi.",
-        "zh": "强劲的就业数据可能限制美联储在2027年降息的灵活性，正如花旗银行所预测。"
+        "en": "Friday’s payrolls report will provide a broader read on hiring ahead of the Fed meeting.",
+        "zh": "周五的非农就业报告将为美联储议息前判断招聘情况提供更全面的依据。"
       },
-      "url": "https://www.dol.gov/ui/data.pdf"
+      "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf"
+    },
+    {
+      "title": {
+        "en": "Challenger says planned US job cuts rose to 75,321 in November",
+        "zh": "Challenger称美国企业11月公布的裁员计划增至75,321人"
+      },
+      "impact": {
+        "en": "Challenger, Gray & Christmas reported that US employers announced plans for 75,321 job cuts in November, up 71% from October and 6% from a year earlier.",
+        "zh": "Challenger, Gray & Christmas报告显示，美国雇主11月宣布计划裁减75,321个岗位，较10月增加71%，同比增加6%。"
+      },
+      "bullish": [
+        "Announced cuts through November were down 41% from the same period in 2025. / 今年前11个月公布的计划裁员人数同比减少41%。"
+      ],
+      "bearish": [
+        "November had the most announced cuts for that month since 2022. / 这是自2022年以来11月公布的计划裁员人数最高的一次。"
+      ],
+      "macroRisk": {
+        "en": "Challenger tracks employer announcements. Weekly claims measure applications for unemployment benefits.",
+        "zh": "Challenger统计企业公告，每周失业金数据则统计失业救济申请。"
+      },
+      "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf"
     }
   ],
   "sectorRadar": {
@@ -85,8 +105,8 @@
   },
   "premarketFocus": {
     "keyRisk": {
-      "en": "Watch for breadth at the 09:30 ET open and yield stability. Nvidia policy implications could escalate.",
-      "zh": "关注09:30 ET开盘时的广度及收益率稳定性。英伟达政策影响可能升级。"
+      "en": "Watch whether the futures decline broadens after the 09:30 ET cash open. At 10:00 ET, the Senate hearing, November ISM services PMI, and October factory orders are scheduled. The November jobs report is due Friday at 08:30 ET.",
+      "zh": "美东09:30现货开盘后，关注跌势是否扩散。美东10:00将举行参议院听证会，同时公布11月ISM服务业PMI及10月工厂订单。11月就业报告定于周五美东08:30公布。"
     },
     "futures": {
       "en": "E-mini S&P 500 7,355.25 points（12/03, 08:55 EST; -0.79% versus 12/02, 16:00 EST）; E-mini Nasdaq-100 27,237.75 points（12/03, 08:55 EST; -0.65% versus 12/02, 16:00 EST）; E-mini Dow 50,870.00 points（12/03, 08:55 EST; -0.88% versus 12/02, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
@@ -112,8 +132,8 @@
       "zh": "中"
     },
     "note": {
-      "en": "Equity futures (ES, NQ) are down while gold rallies, indicating risk-off sentiment. The conflicting signal is the slight yield decline despite high Fed hike probability. If participation broadens after the open while yields stabilize, the rebound has stronger support.",
-      "zh": "股票期货（标普、纳指）下跌而黄金上涨，表明避险情绪。冲突信号是尽管加息概率高但收益率小幅下降。如果开盘后参与度扩大且收益率稳定，反弹将得到更强支持。"
+      "en": "Futures suggest a cautious start to the cash session. S&P 500 futures fell 0.79% and Nasdaq-100 futures fell 0.65% versus their prior references. Gold futures gained 2.48%, while the 10-year Treasury yield fell 4.8 basis points to 5.028%. Falling yields can ease valuation pressure, but the equity futures decline shows that support has yet to reach stocks. If the number of advancing stocks expands after the 09:30 ET cash open as yields stabilize, the selloff could stay contained. Continued weakness across sectors would reinforce the cautious reading.",
+      "zh": "盘前信号偏谨慎。标普500和纳指100期货较各自上一参考价分别下跌0.79%和0.65%。黄金期货上涨2.48%，10年期美债收益率下降4.8个基点至5.028%。收益率下降有助于缓解估值压力，但股指期货走弱，说明这一支撑尚未反映在股票上。若美东09:30现货开盘后上涨个股增多、收益率企稳，跌势可能得到控制。若多个板块继续走弱，则维持谨慎判断。"
     }
   },
   "asOf": "2026-12-03T14:00:00.433Z",
