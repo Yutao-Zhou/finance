@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-04",
+  "summary": {
+    "en": "US nonfarm payrolls were essentially unchanged in November, with the unemployment rate holding at 4.0%, while average hourly earnings rose 0.2% to $38.10. The market backdrop is defined by the upcoming Federal Reserve meeting, where a rate hike is widely expected, and the S&P 500 is on track for a second consecutive weekly gain. Investors are focused on the Fed's dot plot and comments from Chair Kevin Warsh for signals on the 2027 rate path.",
+    "zh": "11月美国非农就业人数基本持平，失业率为4.0%，平均时薪上涨0.2%至38.10美元。市场背景由即将举行的美联储会议主导，市场普遍预期加息，标普500指数有望连续第二周上涨。投资者关注美联储点阵图和主席凯文·沃什的评论，以获取2027年利率路径的信号。"
+  },
+  "topNews": [
+    {
+      "title": {
+        "en": "US Stock Market Rebound Faces Test from Fed Rate Hike Expectations",
+        "zh": "美联储加息预期考验美股反弹"
+      },
+      "impact": {
+        "en": "The S&P 500 is on track for its second straight week of gains, but the upcoming Fed meeting is expected to test this recovery. The Fed is widely expected to raise rates by 25 basis points on Wednesday, with some pricing in a larger 50-basis point hike. Investors are focused on the dot plot and Chair Kevin Warsh's comments for signals on the 2027 rate path, as rising rates could pressure stock prices and reignite volatility.",
+        "zh": "标普500指数有望连续第二周上涨，但即将举行的美联储会议预计将考验这一复苏。市场普遍预期美联储周三将加息25个基点，部分定价预期加息50个基点。投资者关注点阵图和主席凯文·沃什的评论，以获取2027年利率路径的信号，因为利率上升可能压低股价并重新引发波动。"
+      },
+      "bullish": [
+        "S&P 500 on track for second straight weekly gain",
+        "AI-related shares have rebounded from recent lows"
+      ],
+      "bearish": [
+        "Fed expected to raise rates, pressuring stock prices",
+        "Worries persist about sustainability of AI theme"
+      ],
+      "macroRisk": {
+        "en": "A hawkish Fed outlook could reignite volatility and pressure equity valuations.",
+        "zh": "美联储鹰派立场可能重新引发波动并压低股票估值。"
+      },
+      "url": "https://www.fidelity.com/news/article/us-markets/202612040500RTRSNEWSCOMBINED_L6N47E0WE_1"
+    },
+    {
+      "title": {
+        "en": "US Nonfarm Payrolls Essentially Unchanged in November, Unemployment Rate at 4.0%",
+        "zh": "11月美国非农就业人数基本持平，失业率为4.0%"
+      },
+      "impact": {
+        "en": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent. Average hourly earnings increased by 0.2 percent to $38.10. Employment in all major industries showed little or no change over the month, with health care and manufacturing continuing to trend up but at a slower pace.",
+        "zh": "11月非农就业人数基本持平（-6,000），失业率变化不大，为4.0%。平均时薪上涨0.2%至38.10美元。所有主要行业的就业人数在当月变化不大或没有变化，医疗保健和制造业继续呈上升趋势，但速度放缓。"
+      },
+      "bullish": [
+        "Unemployment rate remains low at 4.0%",
+        "Average hourly earnings continue to rise"
+      ],
+      "bearish": [
+        "Nonfarm payrolls essentially unchanged, indicating weak hiring",
+        "Revisions to September and October data show lower employment gains"
+      ],
+      "macroRisk": {
+        "en": "Weak hiring data could signal economic slowdown, impacting consumer spending and corporate earnings.",
+        "zh": "疲弱的招聘数据可能预示经济放缓，影响消费支出和企业盈利。"
+      },
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    }
+  ],
+  "sectorRadar": {
+    "market": {
+      "en": "S&P 500 7,405.98 points（12/03, 16:00 EST; +0.06% versus 12/02, 16:00 EST） (daily close); Nasdaq Composite 24,773.02 points（12/03, 16:00 EST; +0.34% versus 12/02, 16:00 EST） (daily close); Dow Jones Industrial Average 51,156.87 points（12/03, 16:00 EST; -0.20% versus 12/02, 16:00 EST） (daily close). Source: Yahoo Finance.",
+      "zh": "标普500 7,405.98点（12/03, 16:00 EST；较12/02, 16:00 EST +0.06%）（日收盘价）；纳斯达克综合指数 24,773.02点（12/03, 16:00 EST；较12/02, 16:00 EST +0.34%）（日收盘价）；道琼斯工业指数 51,156.87点（12/03, 16:00 EST；较12/02, 16:00 EST -0.20%）（日收盘价）。来源：Yahoo Finance。"
+    },
+    "preciousMetals": {
+      "en": "COMEX gold futures 3,729.00 USD/oz（12/04, 08:55 EST; -1.01% versus 12/03, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "COMEX黄金期货 3,729.00美元/盎司（12/04, 08:55 EST；较12/03, 16:00 EST -1.01%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "oil": {
+      "en": "WTI futures 82.26 USD/bbl（12/04, 08:55 EST; -2.33% versus 12/03, 16:00 EST）; Brent futures 87.98 USD/bbl（12/04, 08:54 EST; -2.34% versus 12/03, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "WTI原油期货 82.26美元/桶（12/04, 08:55 EST；较12/03, 16:00 EST -2.33%）；布伦特原油期货 87.98美元/桶（12/04, 08:54 EST；较12/03, 16:00 EST -2.34%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "ai": {
+      "en": "Global X Artificial Intelligence & Technology ETF 57.90 USD/share（12/03, 16:00 EST; +1.08% versus 12/02, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "AIQ人工智能及科技ETF 57.90美元/份（12/03, 16:00 EST；较12/02, 16:00 EST +1.08%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "semiconductor": {
+      "en": "iShares Semiconductor ETF 147.30 USD/share（12/03, 16:00 EST; +4.35% versus 12/02, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "SOXX半导体ETF 147.30美元/份（12/03, 16:00 EST；较12/02, 16:00 EST +4.35%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "bigTech": {
+      "en": "Nasdaq-100 ETF (QQQ) 672.16 USD/share（12/03, 16:00 EST; +0.89% versus 12/02, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "QQQ纳指100ETF 672.16美元/份（12/03, 16:00 EST；较12/02, 16:00 EST +0.89%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "energy": {
+      "en": "Energy Select Sector SPDR 62.83 USD/share（12/03, 16:00 EST; -1.27% versus 12/02, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "XLE能源ETF 62.83美元/份（12/03, 16:00 EST；较12/02, 16:00 EST -1.27%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "ev": {
+      "en": "Global X Autonomous & Electric Vehicles ETF 27.82 USD/share（12/03, 16:00 EST; +1.61% versus 12/02, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "DRIV自动驾驶及电动车ETF 27.82美元/份（12/03, 16:00 EST；较12/02, 16:00 EST +1.61%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    }
+  },
+  "premarketFocus": {
+    "keyRisk": {
+      "en": "The Fed's rate decision and dot plot on Wednesday are the primary risks, as a hawkish outlook could pressure equity valuations. The monthly CPI release next Thursday is also a key watchpoint for inflation trends.",
+      "zh": "周三美联储的利率决定和点阵图是主要风险，鹰派立场可能压低股票估值。下周四的月度CPI发布也是通胀趋势的关键观察点。"
+    },
+    "futures": {
+      "en": "E-mini S&P 500 7,386.75 points（12/04, 08:55 EST; -0.37% versus 12/03, 16:00 EST）; E-mini Nasdaq-100 27,239.50 points（12/04, 08:55 EST; -1.49% versus 12/03, 16:00 EST）; E-mini Dow 51,415.00 points（12/04, 08:54 EST; +0.35% versus 12/03, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "标普500 E-mini期货 7,386.75点（12/04, 08:55 EST；较12/03, 16:00 EST -0.37%）；纳指100 E-mini期货 27,239.50点（12/04, 08:55 EST；较12/03, 16:00 EST -1.49%）；道指E-mini期货 51,415.00点（12/04, 08:54 EST；较12/03, 16:00 EST +0.35%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "treasury10Y": {
+      "en": "10-year Treasury yield 5.032%（12/04, 08:49 EST; -4.4 bp versus 12/03, 15:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "10年期美债收益率 5.032%（12/04, 08:49 EST；较12/03, 15:00 EST -4.4 bp）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "dxy": {
+      "en": "US Dollar Index 104.82 points（12/04, 08:55 EST; -0.25% versus 12/03, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "美元指数DXY 104.82点（12/04, 08:55 EST；较12/03, 16:00 EST -0.25%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "oil": {
+      "en": "WTI futures 82.26 USD/bbl（12/04, 08:55 EST; -2.33% versus 12/03, 16:00 EST）; Brent futures 87.98 USD/bbl（12/04, 08:54 EST; -2.34% versus 12/03, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "WTI原油期货 82.26美元/桶（12/04, 08:55 EST；较12/03, 16:00 EST -2.33%）；布伦特原油期货 87.98美元/桶（12/04, 08:54 EST；较12/03, 16:00 EST -2.34%）。来源：Yahoo Finance延时五分钟行情。"
+    }
+  },
+  "judgment": {
+    "type": "mixed",
+    "confidence": {
+      "en": "medium",
+      "zh": "中"
+    },
+    "note": {
+      "en": "The market is in a fragile state, with the S&P 500 on track for a second weekly gain but facing a hawkish Fed. The 10-year Treasury yield is down 0.87% to 5.032%, and the US Dollar Index is down 0.25% to 104.82, suggesting some easing of rate pressure. However, the E-mini Nasdaq-100 is down 1.49%, indicating tech sector weakness. If participation broadens after the open while yields stabilize, the rebound has stronger support.",
+      "zh": "市场处于脆弱状态，标普500有望连续第二周上涨，但面临鹰派美联储。10年期美债收益率下降0.87%至5.032%，美元指数下降0.25%至104.82，表明利率压力有所缓解。然而，E-mini纳斯达克100指数下跌1.49%，显示科技板块疲软。如果开盘后参与度扩大且收益率稳定，反弹将更有支撑。"
+    }
+  },
+  "asOf": "2026-12-04T14:00:00.417Z",
+  "marketData": {
+    "asOf": "2026-12-04T14:00:00.417Z",
+    "provider": "Yahoo Finance",
+    "interval": "5m",
+    "quotes": [
+      {
+        "id": "ai",
+        "symbol": "AIQ",
+        "price": 57.9,
+        "observedAt": "2026-12-03T21:00:00.000Z",
+        "reference": {
+          "price": 57.28,
+          "observedAt": "2026-12-02T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/AIQ?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-03T21:00:01.000Z"
+      },
+      {
+        "id": "brent",
+        "symbol": "BZ=F",
+        "price": 87.9800033569336,
+        "barStart": "2026-12-04T13:49:44.000Z",
+        "observedAt": "2026-12-04T13:54:44.000Z",
+        "reference": {
+          "price": 90.08999633789062,
+          "observedAt": "2026-12-03T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "dow",
+        "symbol": "^DJI",
+        "price": 51156.87,
+        "observedAt": "2026-12-03T21:00:00.000Z",
+        "reference": {
+          "price": 51257.3,
+          "observedAt": "2026-12-02T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-03T21:39:20.000Z"
+      },
+      {
+        "id": "dxy",
+        "symbol": "DX-Y.NYB",
+        "price": 104.81600189208984,
+        "barStart": "2026-12-04T13:50:00.000Z",
+        "observedAt": "2026-12-04T13:55:00.000Z",
+        "reference": {
+          "price": 105.08300018310547,
+          "observedAt": "2026-12-03T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "energy",
+        "symbol": "XLE",
+        "price": 62.83,
+        "observedAt": "2026-12-03T21:00:00.000Z",
+        "reference": {
+          "price": 63.64,
+          "observedAt": "2026-12-02T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-03T21:00:00.000Z"
+      },
+      {
+        "id": "es",
+        "symbol": "ES=F",
+        "price": 7386.75,
+        "barStart": "2026-12-04T13:50:01.000Z",
+        "observedAt": "2026-12-04T13:55:01.000Z",
+        "reference": {
+          "price": 7414,
+          "observedAt": "2026-12-03T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/ES%3DF?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "ev",
+        "symbol": "DRIV",
+        "price": 27.82,
+        "observedAt": "2026-12-03T21:00:00.000Z",
+        "reference": {
+          "price": 27.38,
+          "observedAt": "2026-12-02T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/DRIV?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-03T21:00:01.000Z"
+      },
+      {
+        "id": "gold",
+        "symbol": "GC=F",
+        "price": 3729,
+        "barStart": "2026-12-04T13:50:00.000Z",
+        "observedAt": "2026-12-04T13:55:00.000Z",
+        "reference": {
+          "price": 3767.199951171875,
+          "observedAt": "2026-12-03T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "nasdaq",
+        "symbol": "^IXIC",
+        "price": 24773.02,
+        "observedAt": "2026-12-03T21:00:00.000Z",
+        "reference": {
+          "price": 24689.012,
+          "observedAt": "2026-12-02T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-03T22:15:59.000Z"
+      },
+      {
+        "id": "nq",
+        "symbol": "NQ=F",
+        "price": 27239.5,
+        "barStart": "2026-12-04T13:50:01.000Z",
+        "observedAt": "2026-12-04T13:55:01.000Z",
+        "reference": {
+          "price": 27652.25,
+          "observedAt": "2026-12-03T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "semi",
+        "symbol": "SOXX",
+        "price": 147.3,
+        "observedAt": "2026-12-03T21:00:00.000Z",
+        "reference": {
+          "price": 141.16,
+          "observedAt": "2026-12-02T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-03T21:00:00.000Z"
+      },
+      {
+        "id": "spx",
+        "symbol": "^GSPC",
+        "price": 7405.98,
+        "observedAt": "2026-12-03T21:00:00.000Z",
+        "reference": {
+          "price": 7401.26,
+          "observedAt": "2026-12-02T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-03T21:39:21.000Z"
+      },
+      {
+        "id": "tech",
+        "symbol": "QQQ",
+        "price": 672.16,
+        "observedAt": "2026-12-03T21:00:00.000Z",
+        "reference": {
+          "price": 666.26,
+          "observedAt": "2026-12-02T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-03T21:00:00.000Z"
+      },
+      {
+        "id": "tnx",
+        "symbol": "^TNX",
+        "price": 5.0320000648498535,
+        "barStart": "2026-12-04T13:44:54.000Z",
+        "observedAt": "2026-12-04T13:49:54.000Z",
+        "reference": {
+          "price": 5.075999736785889,
+          "observedAt": "2026-12-03T20:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "wti",
+        "symbol": "CL=F",
+        "price": 82.26000213623047,
+        "barStart": "2026-12-04T13:50:01.000Z",
+        "observedAt": "2026-12-04T13:55:01.000Z",
+        "reference": {
+          "price": 84.22000122070312,
+          "observedAt": "2026-12-03T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "ym",
+        "symbol": "YM=F",
+        "price": 51415,
+        "barStart": "2026-12-04T13:49:58.000Z",
+        "observedAt": "2026-12-04T13:54:58.000Z",
+        "reference": {
+          "price": 51236,
+          "observedAt": "2026-12-03T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/YM%3DF?interval=5m&period1=1796158800&period2=1796392800&includePrePost=true&events=splits",
+        "delayed": true
+      }
+    ]
+  }
+}
