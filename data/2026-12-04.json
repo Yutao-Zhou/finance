@@ -1,53 +1,49 @@
 {
   "date": "2026-12-04",
   "summary": {
-    "en": "US nonfarm payrolls were essentially unchanged in November, with the unemployment rate holding at 4.0%, while average hourly earnings rose 0.2% to $38.10. The market backdrop is defined by the upcoming Federal Reserve meeting, where a rate hike is widely expected, and the S&P 500 is on track for a second consecutive weekly gain. Investors are focused on the Fed's dot plot and comments from Chair Kevin Warsh for signals on the 2027 rate path.",
-    "zh": "11月美国非农就业人数基本持平，失业率为4.0%，平均时薪上涨0.2%至38.10美元。市场背景由即将举行的美联储会议主导，市场普遍预期加息，标普500指数有望连续第二周上涨。投资者关注美联储点阵图和主席凯文·沃什的评论，以获取2027年利率路径的信号。"
+    "en": "US payrolls were little changed in November, falling by 6,000. The unemployment rate was 4.0%, and average hourly earnings rose 0.2% to $38.10. In the premarket snapshot, Nasdaq-100 futures fell 1.49% while Dow futures rose 0.35% against their respective prior references. The 10-year Treasury yield fell 4.4 basis points to 5.032%.",
+    "zh": "美国11月非农就业人数减少6,000，整体变化不大。失业率为4.0%，平均时薪上涨0.2%至38.10美元。盘前快照显示，纳指100期货较上一参考价下跌1.49%，道指期货上涨0.35%。10年期美债收益率下降4.4个基点至5.032%。"
   },
   "topNews": [
     {
       "title": {
-        "en": "US Stock Market Rebound Faces Test from Fed Rate Hike Expectations",
-        "zh": "美联储加息预期考验美股反弹"
+        "en": "Fed outlook in focus as Nasdaq-100 futures lag",
+        "zh": "纳指100期货盘前领跌，下周关注美联储利率路径"
       },
       "impact": {
-        "en": "The S&P 500 is on track for its second straight week of gains, but the upcoming Fed meeting is expected to test this recovery. The Fed is widely expected to raise rates by 25 basis points on Wednesday, with some pricing in a larger 50-basis point hike. Investors are focused on the dot plot and Chair Kevin Warsh's comments for signals on the 2027 rate path, as rising rates could pressure stock prices and reignite volatility.",
-        "zh": "标普500指数有望连续第二周上涨，但即将举行的美联储会议预计将考验这一复苏。市场普遍预期美联储周三将加息25个基点，部分定价预期加息50个基点。投资者关注点阵图和主席凯文·沃什的评论，以获取2027年利率路径的信号，因为利率上升可能压低股价并重新引发波动。"
+        "en": "S&P 500 futures fell 0.37% and Nasdaq-100 futures fell 1.49% in the premarket snapshot. The Fed is scheduled to announce its decision on December 9. Reuters reported that Thursday’s CME FedWatch pricing heavily favored a 25-basis-point increase, with a smaller chance of a 50-basis-point move.",
+        "zh": "盘前快照显示，标普500期货下跌0.37%，纳指100期货下跌1.49%。美联储定于12月9日公布利率决议。路透社援引芝商所FedWatch的周四定价称，市场主要押注加息25个基点，也计入了小幅概率的50个基点加息。"
       },
       "bullish": [
-        "S&P 500 on track for second straight weekly gain",
-        "AI-related shares have rebounded from recent lows"
+        "Dow futures rose 0.35% versus their previous reference. / 道指期货较上一参考价上涨0.35%。"
       ],
       "bearish": [
-        "Fed expected to raise rates, pressuring stock prices",
-        "Worries persist about sustainability of AI theme"
+        "The Nasdaq-100 futures decline points to a weaker start for rate-sensitive technology stocks. / 纳指100期货下跌，显示对利率敏感的科技股开盘可能偏弱。"
       ],
       "macroRisk": {
-        "en": "A hawkish Fed outlook could reignite volatility and pressure equity valuations.",
-        "zh": "美联储鹰派立场可能重新引发波动并压低股票估值。"
+        "en": "The Fed’s rate projections and Chair Kevin Warsh’s press conference could shift expectations for 2027.",
+        "zh": "美联储利率预测和主席凯文·沃什的新闻发布会可能改变市场对2027年利率路径的预期。"
       },
       "url": "https://www.fidelity.com/news/article/us-markets/202612040500RTRSNEWSCOMBINED_L6N47E0WE_1"
     },
     {
       "title": {
-        "en": "US Nonfarm Payrolls Essentially Unchanged in November, Unemployment Rate at 4.0%",
-        "zh": "11月美国非农就业人数基本持平，失业率为4.0%"
+        "en": "US payrolls little changed in November, unemployment at 4.0%",
+        "zh": "美国11月非农就业人数变化不大，失业率为4.0%"
       },
       "impact": {
-        "en": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent. Average hourly earnings increased by 0.2 percent to $38.10. Employment in all major industries showed little or no change over the month, with health care and manufacturing continuing to trend up but at a slower pace.",
-        "zh": "11月非农就业人数基本持平（-6,000），失业率变化不大，为4.0%。平均时薪上涨0.2%至38.10美元。所有主要行业的就业人数在当月变化不大或没有变化，医疗保健和制造业继续呈上升趋势，但速度放缓。"
+        "en": "Nonfarm payrolls fell by 6,000 in November. The unemployment rate was 4.0%. Health care added 17,000 jobs, below its average gain over the prior 12 months. Manufacturing employment rose by 13,000.",
+        "zh": "11月非农就业人数减少6,000，失业率为4.0%。医疗保健行业新增17,000个岗位，低于过去12个月的平均增量。制造业就业人数增加13,000。"
       },
       "bullish": [
-        "Unemployment rate remains low at 4.0%",
-        "Average hourly earnings continue to rise"
+        "Average hourly earnings rose 0.2% on the month and 3.0% over the past year. / 平均时薪环比上涨0.2%，同比上涨3.0%。"
       ],
       "bearish": [
-        "Nonfarm payrolls essentially unchanged, indicating weak hiring",
-        "Revisions to September and October data show lower employment gains"
+        "September and October payroll gains were revised down by a combined 78,000. / 9月和10月的非农就业增量合计下修78,000。"
       ],
       "macroRisk": {
-        "en": "Weak hiring data could signal economic slowdown, impacting consumer spending and corporate earnings.",
-        "zh": "疲弱的招聘数据可能预示经济放缓，影响消费支出和企业盈利。"
+        "en": "The softer payroll figures add uncertainty ahead of next week’s Fed decision and policy projections.",
+        "zh": "疲软的非农数据为下周美联储利率决议和政策预测增添了不确定性。"
       },
       "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
     }
@@ -88,8 +84,8 @@
   },
   "premarketFocus": {
     "keyRisk": {
-      "en": "The Fed's rate decision and dot plot on Wednesday are the primary risks, as a hawkish outlook could pressure equity valuations. The monthly CPI release next Thursday is also a key watchpoint for inflation trends.",
-      "zh": "周三美联储的利率决定和点阵图是主要风险，鹰派立场可能压低股票估值。下周四的月度CPI发布也是通胀趋势的关键观察点。"
+      "en": "Watch equity breadth following the 09:30 ET cash open. The University of Michigan’s preliminary December consumer sentiment survey is due at 10:00 ET today. The Fed’s decision is due December 9, and November CPI follows December 10.",
+      "zh": "美东09:30现货开盘后，关注上涨和下跌范围。密歇根大学12月消费者信心初值将于今天美东10:00发布。美联储定于12月9日公布利率决议，11月CPI将于12月10日发布。"
     },
     "futures": {
       "en": "E-mini S&P 500 7,386.75 points（12/04, 08:55 EST; -0.37% versus 12/03, 16:00 EST）; E-mini Nasdaq-100 27,239.50 points（12/04, 08:55 EST; -1.49% versus 12/03, 16:00 EST）; E-mini Dow 51,415.00 points（12/04, 08:54 EST; +0.35% versus 12/03, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
@@ -115,8 +111,8 @@
       "zh": "中"
     },
     "note": {
-      "en": "The market is in a fragile state, with the S&P 500 on track for a second weekly gain but facing a hawkish Fed. The 10-year Treasury yield is down 0.87% to 5.032%, and the US Dollar Index is down 0.25% to 104.82, suggesting some easing of rate pressure. However, the E-mini Nasdaq-100 is down 1.49%, indicating tech sector weakness. If participation broadens after the open while yields stabilize, the rebound has stronger support.",
-      "zh": "市场处于脆弱状态，标普500有望连续第二周上涨，但面临鹰派美联储。10年期美债收益率下降0.87%至5.032%，美元指数下降0.25%至104.82，表明利率压力有所缓解。然而，E-mini纳斯达克100指数下跌1.49%，显示科技板块疲软。如果开盘后参与度扩大且收益率稳定，反弹将更有支撑。"
+      "en": "The premarket picture leans cautious. Nasdaq-100 futures fell 1.49% while Dow futures gained 0.35% versus their own prior references. The 10-year Treasury yield fell 4.4 basis points to 5.032%, and the dollar index fell 0.25%. Softer yields may ease valuation pressure, though the tech-heavy futures decline suggests that support has yet to reach growth stocks. If advancing shares become more numerous after the 09:30 ET cash open while yields remain contained, the pullback may stay narrow. A broader decline would reinforce the cautious reading.",
+      "zh": "盘前信号偏谨慎。纳指100期货较上一参考价下跌1.49%，道指期货则上涨0.35%。10年期美债收益率下降4.4个基点至5.032%，美元指数下跌0.25%。收益率回落可能缓解估值压力，但科技股占比较大的纳指期货走低，显示成长股尚未获得明显支撑。若美东09:30现货开盘后上涨个股增多且收益率保持平稳，回调可能局限于部分板块。若跌势扩散，则维持谨慎判断。"
     }
   },
   "asOf": "2026-12-04T14:00:00.417Z",
