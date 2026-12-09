@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
   "summary": {
-    "en": "US stock index futures slipped in premarket trading ahead of the Federal Reserve's scheduled rate decision, with the market widely expecting a 25-basis-point hike. ASML warned of unintended consequences from a US bill that could restrict its sales of less advanced chip-making equipment to China. The 10-year Treasury yield eased to 4.975% while the US Dollar Index held near 104.58, reflecting a cautious tone ahead of the central bank's meeting.",
-    "zh": "在美国联邦储备委员会（美联储）定于当日举行利率决议之前，美股股指期货在盘前交易中小幅走低，市场普遍预期美联储将加息25个基点。ASML警告称，美国国会正在审议的一项法案可能会限制其向中国销售较不先进的芯片制造设备，并带来“意外后果”。10年期美国国债收益率回落至4.975%，美元指数维持在104.58附近，反映出在央行会议前夕市场情绪谨慎。"
+    "en": "US stock index futures edged lower after Tuesday’s technology-led rebound. Investors were watching Wednesday’s Fed decision, with a 25-basis-point increase widely expected. ASML warned about a proposed US expansion of chip-equipment export controls. After Tuesday’s close, Synopsys reported higher revenue and adjusted earnings, while Lululemon lowered its full-year sales outlook and announced plans to exit footwear.",
+    "zh": "美股在周二由科技股带动反弹后，股指期货盘前小幅走低。市场普遍预期美联储将在周三加息25个基点。ASML就美国拟扩大芯片设备出口管制的法案发出警告。周二收盘后，新思科技公布收入和调整后利润增长，露露乐檬则下调全年销售指引并宣布拟退出鞋类业务。"
   },
   "topNews": [
     {
@@ -11,16 +11,16 @@
         "zh": "科技股反弹后，华尔街期货走低；美联储成为焦点"
       },
       "impact": {
-        "en": "The Federal Reserve is widely expected to raise interest rates by 25 basis points, marking its second hike this year. Market focus is on Chair Kevin Warsh's news conference for clues on future rate direction, as recent data shows resilient labor markets and inflation driven by elevated oil prices from the US-Israeli conflict with Iran. StoneX analysts expect the December projections to reveal that most Fed officials anticipate one or two more rate increases next year.",
-        "zh": "美联储被普遍预期将加息25个基点，这将是其今年第二次加息。市场焦点集中在主席凯文·沃什（Kevin Warsh）的新闻发布会上，以寻找未来利率方向的线索，因为近期数据显示劳动力市场具有韧性，且受美国-以色列与伊朗冲突导致油价高企的影响，通胀有所上升。StoneX分析师预计，12月的预测将显示大多数美联储官员预计明年还将进行一到两次加息。"
+        "en": "Reuters reported that markets widely expected a 25-basis-point increase, which would be the Fed’s second hike this year. The policy statement and new economic projections are scheduled for 14:00 ET, followed by Chair Kevin Warsh’s press conference at 14:30 ET. StoneX expects the projections to show that most officials anticipate one or two further rate increases in 2027. That is the firm’s forecast.",
+        "zh": "路透社报道称，市场普遍预计美联储将加息25个基点。若兑现，这将是美联储今年第二次加息。政策声明和新一轮经济预测定于美东时间14:00发布，主席凯文·沃什将在14:30召开新闻发布会。StoneX预计，预测表将显示多数官员预期2027年还会加息一到两次。"
       },
       "bullish": [
         "Technology-led rebound in the previous session provided support, with the Nasdaq Composite closing 0.84% higher on Tuesday.",
         "Synopsys shares gained 4% after forecasting 2027 adjusted profit and revenue above expectations."
       ],
       "bearish": [
-        "Nvidia is down 0.9% in premarket trading as it faces a Wednesday deadline to file a delayed 10-Q report while evaluating internal controls.",
-        "Other chip stocks slipped before the bell, with Advanced Micro Devices down 1.9%, Micron Technology off 2%, and Broadcom 1.8% lower."
+        "Reuters reported that Nvidia fell 0.9% earlier in premarket trading. Wednesday is the deadline for its delayed 10-Q, which the company postponed while evaluating internal controls.",
+        "据路透社较早的盘前报道，英伟达下跌0.9%。公司在评估内部控制期间推迟提交10-Q，延后的申报截止日为周三。"
       ],
       "macroRisk": {
         "en": "The Fed's decision and subsequent press conference could shift market expectations for the 2027 rate path, particularly if the Summary of Economic Projections indicates a more hawkish stance on inflation.",
@@ -34,12 +34,12 @@
         "zh": "ASML警告美国法案可能限制其在中国的销售"
       },
       "impact": {
-        "en": "ASML warned of the \"unintended consequences\" of the MATCH Act, which has been incorporated into a US defense authorization bill. The provisions could force US allies, including the Netherlands and Japan, to adopt tighter export controls or face unilateral US restrictions. While ASML's most advanced EUV machines are already restricted, the bill could limit sales of less advanced deep ultraviolet machines, which account for around 20% of its sales in China.",
-        "zh": "ASML警告称，《多边硬件技术管制协调法案》（MATCH法案）可能带来“意外后果”，该法案已被纳入美国国防授权法案。该条款可能迫使包括荷兰和日本在内的美国盟友采取更严格的出口管制，否则将面临美国的单方面限制。虽然ASML最先进的极紫外（EUV）光刻机已被限制出口，但该法案可能会限制其较不先进的深紫外（DUV）光刻机的销售，这部分约占其在中国销售额的20%。"
+        "en": "The proposed MATCH Act provisions have been incorporated into a US defense authorization bill. They could press allies, including the Netherlands and Japan, to adopt tighter export controls. ASML’s most advanced extreme ultraviolet equipment already cannot be shipped to China. The proposal could also affect some deep ultraviolet equipment still eligible for export. China accounts for roughly 20% of ASML’s total sales. The share of total sales exposed to the proposed equipment restrictions depends on the final rules.",
+        "zh": "拟议中的《MATCH法案》条款已纳入美国国防授权法案，可能促使荷兰、日本等盟友收紧出口管制。ASML最先进的极紫外光刻设备已无法对华出口。提案还可能影响目前仍可对华出口的部分深紫外光刻设备。中国约占ASML总销售额的20%，拟议设备限制涉及多少销售额取决于最终规则。"
       },
       "bullish": [
-        "ASML is working with relevant authorities to share its concerns about the expansion of export controls.",
-        "The Dutch government is actively lobbying against the legislation, with the trade minister in Washington and the Prime Minister planning to raise the issue at the G20 summit."
+        "Any business impact depends on the final scope, effective dates and implementation. ASML is raising its concerns with the relevant authorities.",
+        "实际业务影响取决于最终适用范围、生效时间和实施细则。ASML正向相关主管部门表达关切。"
       ],
       "bearish": [
         "The MATCH Act could restrict sales of less advanced deep ultraviolet machines that ASML can still legally export to China.",
@@ -50,6 +50,52 @@
         "zh": "出口管制的升级可能会扰乱全球半导体供应链并影响更广泛的AI硬件生态系统，从而可能影响对芯片制造设备的需求。"
       },
       "url": "https://www.fidelity.com/news/article/company-news/202612090822RTRSNEWSCOMBINED_KBN3XE1O1-OUSBS_1"
+    },
+    {
+      "title": {
+        "en": "Synopsys posts $2.612 billion in Q4 revenue as adjusted earnings rise",
+        "zh": "新思科技第四财季收入达26.12亿美元，调整后每股收益上升"
+      },
+      "impact": {
+        "en": "Fiscal fourth-quarter revenue rose to $2.612 billion from $2.255 billion. Adjusted diluted earnings per share rose to $4.42 from $2.90, while GAAP diluted earnings per share fell to $0.84 from $2.39. The company projected fiscal 2027 revenue of $11.10 billion to $11.20 billion, with the midpoint matching its Investor Day guidance.",
+        "zh": "第四财季收入从22.55亿美元增至26.12亿美元。调整后摊薄每股收益由2.90美元升至4.42美元，按美国会计准则计算的摊薄每股收益则由2.39美元降至0.84美元。公司预计2027财年收入为111.0亿至112.0亿美元，区间中点与投资者日给出的指引一致。"
+      },
+      "bullish": [
+        "Backlog ended the fiscal year at about $14 billion, up more than $3 billion from the prior quarter.",
+        "财年末积压订单约为140亿美元，较前一财季增加超过30亿美元。"
+      ],
+      "bearish": [
+        "GAAP earnings per share fell year over year despite the rise in adjusted earnings per share.",
+        "尽管调整后每股收益同比上升，按美国会计准则计算的每股收益同比下降。"
+      ],
+      "macroRisk": {
+        "en": "The company’s fiscal 2027 targets assume current US export controls stay in place. Additional limits could change the outlook for chip-design software sales.",
+        "zh": "公司2027财年指引以美国现行出口管制维持不变为前提。进一步限制可能改变芯片设计软件的销售前景。"
+      },
+      "url": "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html"
+    },
+    {
+      "title": {
+        "en": "Lululemon lowers full-year sales outlook and plans to exit footwear",
+        "zh": "露露乐檬下调全年销售指引，计划退出鞋类业务"
+      },
+      "impact": {
+        "en": "Fiscal third-quarter revenue fell 9% to $2.34 billion. Diluted earnings per share fell to $1.74 from $2.59 and included $0.56 from tariff refunds and associated interest, net of tax. The company lowered its fiscal 2026 revenue outlook to $10.260 billion to $10.360 billion after softer sales during the holiday shopping weekend.",
+        "zh": "第三财季收入下降9%至23.4亿美元，摊薄每股收益从2.59美元降至1.74美元，其中包括关税退款和相关利息带来的每股税后收益0.56美元。节日购物周末销售偏弱后，公司将2026财年收入指引下调至102.60亿至103.60亿美元。"
+      },
+      "bullish": [
+        "International revenue rose 8% even as total sales declined.",
+        "国际市场收入增长8%，同期公司整体销售下降。"
+      ],
+      "bearish": [
+        "Americas revenue fell 16%. Lululemon plans to stop selling footwear in the first half of 2027 and estimates $30 million to $35 million in fourth-quarter charges.",
+        "美洲收入下降16%。公司计划在2027年上半年停止销售鞋类，并预计第四财季产生3000万至3500万美元的相关费用。"
+      ],
+      "macroRisk": {
+        "en": "The weaker holiday sales make premium discretionary demand worth watching. Footwear exit costs add a company-specific risk to fourth-quarter earnings.",
+        "zh": "假日销售偏弱，值得观察消费者对高端可选商品的需求。退出鞋类的费用也会给公司第四财季盈利带来额外压力。"
+      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm"
     }
   ],
   "sectorRadar": {
@@ -88,8 +134,8 @@
   },
   "premarketFocus": {
     "keyRisk": {
-      "en": "The Federal Reserve's interest rate decision later in the day is the primary risk, with markets expecting a 25-basis-point hike. The outcome of the press conference and the Summary of Economic Projections will be critical for gauging the Fed's policy bias. Additionally, the deadline for Nvidia to file its delayed quarterly report looms, which could impact sentiment in the technology sector.",
-      "zh": "当日稍晚举行的美联储利率决议是主要风险，市场普遍预期将加息25个基点。新闻发布会的结果及经济预测摘要对于判断美联储的政策倾向至关重要。此外，英伟达（Nvidia）提交延迟季度报告的截止日期临近，这可能影响科技板块的情绪。"
+      "en": "The Fed’s policy decision and updated economic projections are scheduled for 14:00 ET, with Chair Kevin Warsh speaking at 14:30 ET. A 25-basis-point hike was widely expected. Watch the rate projections and vote split for indications of the path in 2027. The November consumer price index is scheduled for Thursday at 08:30 ET.",
+      "zh": "美联储定于美东时间14:00公布利率决定和最新经济预测，主席凯文·沃什于14:30召开新闻发布会。市场普遍预期加息25个基点，可关注利率预测与投票分歧所传递的2027年政策信号。11月消费者价格指数定于周四美东时间08:30公布。"
     },
     "futures": {
       "en": "E-mini S&P 500 7,252.50 points（12/09, 08:55 EST; -0.14% versus 12/08, 16:00 EST）; E-mini Nasdaq-100 26,633.75 points（12/09, 08:55 EST; -0.31% versus 12/08, 16:00 EST）; E-mini Dow 50,648.00 points（12/09, 08:55 EST; -0.26% versus 12/08, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
@@ -115,8 +161,8 @@
       "zh": "中"
     },
     "note": {
-      "en": "The market is in a cautious stance ahead of the Fed's rate decision, with futures slipping despite a previous tech-led rebound. The 10-year Treasury yield eased to 4.975%, suggesting some relief in bond markets, while the US Dollar Index held near 104.58, indicating persistent dollar strength. The strongest conflicting signal is the divergence between the easing yields and the hawkish Fed expectations, which could lead to volatility if the Fed's guidance is more aggressive than anticipated. If participation broadens after the 09:30 ET cash open while yields stabilize, the rebound has stronger support; otherwise, the risk of a pullback remains elevated.",
-      "zh": "在美联储利率决议前夕，市场情绪谨慎，尽管此前有科技股领涨的反弹，但期货仍在走低。10年期美国国债收益率回落至4.975%，表明债券市场有所缓解，而美元指数维持在104.58附近，显示美元依然坚挺。最强的矛盾信号在于收益率回落与美联储鹰派预期之间的分歧，如果美联储的指引比预期更激进，可能会引发波动。如果在美东时间09:30现金开盘后参与度扩大且收益率保持稳定，则反弹有更强的支撑；否则，回调风险依然较高。"
+      "en": "The early pullback leaves Tuesday’s rebound vulnerable. Nasdaq-100 futures slipped 0.31% against their prior reference, compared with a 0.14% decline in S&P 500 futures. The 10-year Treasury yield fell 2.9 basis points to 4.975% and the dollar index slipped 0.13% to 104.58. Lower yields and a softer dollar may ease pressure on equity valuations, partly offsetting the weaker tone in futures. If participation broadens after the 09:30 ET cash open and yields stay near their premarket levels, Tuesday’s rebound has a better chance of extending. Continued weakness in chipmakers would argue for caution ahead of the Fed.",
+      "zh": "盘前回落让周二的反弹面临考验。纳指100期货较前一参考报价下跌0.31%，跌幅大于标普500期货的0.14%。10年期美债收益率下降2.9个基点至4.975%，美元指数下跌0.13%至104.58。收益率和美元走低可能减轻股票估值压力，部分抵消期指走弱。如果美东时间09:30现货开盘后涨势扩大，收益率维持在盘前附近，周二的反弹更有望延续。芯片股若继续走弱，则在美联储决议前仍需保持谨慎。"
     }
   },
   "asOf": "2026-12-09T14:00:00.409Z",
