@@ -1,14 +1,14 @@
 {
   "date": "2026-12-10",
   "summary": {
-    "en": "US stock index futures fell after Nvidia’s delayed filing raised questions about financing for AI data centers. The Fed raised rates by 25 basis points on December 9 and projected a higher rate in 2027. On Thursday, November consumer prices fell 0.1% from October and rose 3.7% from a year earlier. Initial jobless claims rose to 193,000. Broadcom reported strong AI chip sales after Wednesday’s close.",
-    "zh": "英伟达延迟提交的财报披露了AI数据中心融资风险，美股期货走低。美联储12月9日加息25个基点，并预计2027年底利率进一步上升。周四公布的数据显示，11月消费者价格环比下降0.1%、同比上涨3.7%，初请失业金人数升至19.3万。博通在周三收盘后公布财报，AI芯片收入大幅增长。"
+    "en": "US stock index futures fell as investors weighed Nvidia’s warning on AI financing and the Fed’s December 9 rate increase. November headline CPI fell 0.1% from October and rose 3.7% from a year earlier. Initial jobless claims rose to 193,000. Broadcom disclosed higher quarterly sales and forecast about $38.7 billion in first-quarter revenue.",
+    "zh": "投资者评估英伟达披露的AI融资风险以及美联储12月9日加息的影响，美股股指期货走低。11月整体CPI环比下降0.1%、同比上涨3.7%，初请失业金人数升至19.3万。博通公布季度销售增长，预计下一财季收入约为387亿美元。"
   },
   "topNews": [
     {
       "title": {
-        "en": "US stock futures fall as investors weigh Nvidia financing risks and the Fed outlook",
-        "zh": "投资者评估英伟达融资风险及美联储政策前景，美股期货走低"
+        "en": "US stock futures fall as investors assess hawkish Fed and Nvidia AI financing risks",
+        "zh": "投资者评估鹰派美联储及英伟达AI融资风险，美股期货下跌"
       },
       "impact": {
         "en": "Nvidia’s delayed quarterly filing warned that some customers may struggle to finance large AI infrastructure projects. Reuters reported that Nvidia-backed Nscale was winding down construction at a West Virginia data center and expected a temporary pause while it sought financing. On December 9, the Fed raised its target range by 25 basis points to 4.00%–4.25% and published a 4.6% median rate projection for the end of 2027.",
@@ -76,8 +76,8 @@
     },
     {
       "title": {
-        "en": "Broadcom reports $35.4 billion in quarterly revenue as AI chip sales rise",
-        "zh": "博通公布季度收入354亿美元，AI芯片销售增长"
+        "en": "Broadcom guides to $38.7 billion in fiscal first-quarter revenue as AI chip sales rise",
+        "zh": "博通预计第一财季收入达387亿美元，AI芯片销售增长"
       },
       "impact": {
         "en": "Broadcom said fiscal fourth-quarter revenue rose 97% year over year to $35.4 billion. AI semiconductor revenue rose 245% to $22.3 billion. For the first quarter of fiscal 2027, the company projected about $38.7 billion in total revenue, including $26.0 billion in AI semiconductor revenue.",
@@ -134,8 +134,8 @@
   },
   "premarketFocus": {
     "keyRisk": {
-      "en": "At the cutoff, investors had both the 08:30 ET inflation and weekly claims releases and Wednesday’s rate decision. Core consumer prices rose despite the decline in the headline index. Higher Treasury yields and a firmer dollar could add pressure to the early equity weakness. Watch whether selling spreads beyond chipmakers and AI infrastructure names at the opening bell.",
-      "zh": "截至盘前信息截点，市场已看到美东时间08:30公布的通胀与每周失业金数据，以及周三的利率决议。尽管整体CPI下降，核心价格仍在上涨。美债收益率和美元走强，可能加剧股指期货走弱的压力。开盘时观察抛售是否从芯片和AI基础设施股票扩大到其他板块。"
+      "en": "The 08:30 ET CPI and claims figures are already available. Core consumer prices rose despite the headline decline. With Nasdaq-100 futures down more than S&P 500 futures and the dollar higher, watch whether selling extends beyond chipmakers and AI infrastructure at the cash open.",
+      "zh": "美东时间08:30的CPI和初请失业金数据已公布。整体CPI下降，但核心价格仍上涨。纳指100期货跌幅大于标普500期货，美元走强，开盘后可观察抛售是否从芯片和AI基础设施股扩展至其他板块。"
     },
     "futures": {
       "en": "E-mini S&P 500 7,192.50 points（12/10, 08:55 EST; -0.99% versus 12/09, 16:00 EST）; E-mini Nasdaq-100 26,526.00 points（12/10, 08:54 EST; -1.34% versus 12/09, 16:00 EST）; E-mini Dow 50,136.00 points（12/10, 08:55 EST; -1.29% versus 12/09, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
@@ -161,8 +161,8 @@
       "zh": "中"
     },
     "note": {
-      "en": "The premarket balance favors a cautious opening. Nasdaq-100 futures fell 1.34% and S&P 500 futures fell 0.99% versus their respective prior reference quotes. The 10-year Treasury yield rose 1.2 basis points to 4.949% and the dollar index gained 0.32% to 104.92, adding pressure on rate-sensitive shares. Lower headline inflation and Broadcom’s guidance could help limit losses, especially if weakness stays concentrated in AI infrastructure names. If market breadth improves after the 09:30 ET cash open and Treasury yields retreat, the pullback would look more contained. Broader selling with yields still rising would strengthen the cautious view.",
-      "zh": "盘前信号指向偏谨慎的开盘。纳指100期货和标普500期货较各自前一参考报价分别下跌1.34%和0.99%。10年期美债收益率上升1.2个基点至4.949%，美元指数上涨0.32%至104.92，加大了利率敏感股票的压力。整体通胀回落和博通的业绩指引有望限制跌幅，尤其是在弱势集中于AI基础设施股的情况下。如果美东时间09:30现货开盘后市场广度改善且美债收益率回落，说明这轮回调较为局部。若抛售扩大且收益率继续上升，则更支持谨慎判断。"
+      "en": "Nasdaq-100 futures fell 1.34% and S&P 500 futures fell 0.99% against their prior references. The 10-year Treasury yield rose 1.2 basis points to 4.949% and the dollar index gained 0.32% to 104.92. Higher yields and a firmer dollar can add to pressure on rate-sensitive shares. The decline in headline CPI and Broadcom’s guidance provide possible offsets, although core consumer prices still rose. If participation broadens after the 09:30 ET cash open while yields stabilize, the market has a better chance of recovering. Wider selling alongside continued yield increases would reinforce the cautious view.",
+      "zh": "纳指100和标普500期货较各自前一参考报价分别下跌1.34%和0.99%。10年期美债收益率上升1.2个基点至4.949%，美元指数上涨0.32%至104.92%。收益率和美元上涨可能加大利率敏感股票的压力。整体CPI下降和博通指引可能提供一定缓冲，但核心消费者价格仍上涨。若美东时间09:30现货开盘后涨势扩散且收益率趋稳，市场修复的机会将提高。若抛售扩大且收益率继续上升，则更支持谨慎判断。"
     }
   },
   "asOf": "2026-12-10T14:00:00.421Z",
