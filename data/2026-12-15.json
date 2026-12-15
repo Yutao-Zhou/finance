@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-15",
+  "summary": {
+    "en": "US stock index futures rose after Monday’s decline, led by Nasdaq-100 futures. November US producer prices dipped 0.1% on the month, while the New York Fed’s December manufacturing index rose to 15.9. Oracle reported faster cloud growth alongside a cash outflow, and Reuters reported that Nvidia suspended shipments of some AI chips to China.",
+    "zh": "周一美股下跌后，三大股指期货盘前回升，纳指100期货涨幅居首。美国11月生产者价格环比下降0.1%，纽约联储12月制造业指数升至15.9。甲骨文公布云业务加速增长，同时录得现金净流出。路透社报道称，英伟达暂停向中国交付部分AI芯片。"
+  },
+  "topNews": [
+    {
+      "url": "https://www.fidelity.com/news/article/international/202612150449RTRSNEWSCOMBINED_L6N47Q0EO_1",
+      "title": {
+        "en": "US futures rebound as Nvidia’s reported China shipment pause tests chip demand",
+        "zh": "美股期货反弹，英伟达据报暂停部分对华交付"
+      },
+      "impact": {
+        "en": "Nasdaq-100 futures rose 0.81%, ahead of S&P 500 at 0.60% and Dow futures at 0.36% against their respective reference quotes. Reuters reported that Nvidia told Chinese customers it would suspend shipments of several AI chip products that met US export rules, which could reduce its accessible market in China if the pause persists.",
+        "zh": "纳指100期货较前一参考价上涨0.81%，高于标普500期货的0.60%和道指期货的0.36%。路透社报道称，英伟达告知中国客户将暂停交付数款符合美国出口规定的AI芯片。若暂停延续，其可服务的中国市场可能收窄。"
+      },
+      "bullish": [
+        "All three index futures rose against their own reference quotes after the prior cash session’s decline.",
+        "前一交易日现货下跌后，三大股指期货均较各自参考价上涨。"
+      ],
+      "bearish": [
+        "Monday’s semiconductor ETF fell 3.28% at the cash close. The futures recovery leaves chip stock participation to be confirmed at the open.",
+        "半导体ETF周一现货收盘下跌3.28%。期货回升后，仍需在开盘观察芯片股能否跟上。"
+      ],
+      "macroRisk": {
+        "en": "The earnings impact depends on the products and customers affected and whether orders can move to other markets.",
+        "zh": "盈利影响取决于涉及哪些产品和客户，以及相关订单能否转向其他市场。"
+      }
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html",
+      "title": {
+        "en": "Oracle reports $22.1 billion in quarterly revenue as infrastructure sales rise 146%",
+        "zh": "甲骨文季度收入221亿美元，云基础设施收入增长146%"
+      },
+      "impact": {
+        "en": "Oracle reported fiscal second-quarter revenue of $22.1 billion, up 38% year over year, with cloud infrastructure sales up 146% to $10.0 billion. Earlier delivery of data-center capacity accelerated both revenue and capital spending, which left quarterly free cash flow negative $24.4 billion. If customer payments lag, capacity growth could keep weighing on cash generation.",
+        "zh": "甲骨文第二财季收入同比增长38%至221亿美元，其中云基础设施收入增长146%至100亿美元。数据中心产能提前交付加快了营收确认和资本支出，当季自由现金流为负244亿美元。若客户回款滞后，扩产可能继续拖累现金流。"
+      },
+      "bullish": [
+        "New cloud infrastructure contracts totaled $42 billion in the quarter. Remaining performance obligations stood at $638 billion, up $115 billion year over year.",
+        "当季新签云基础设施合同420亿美元。剩余履约义务为6380亿美元，同比增加1150亿美元。"
+      ],
+      "bearish": [
+        "The company reaffirmed fiscal 2027 capital spending guidance of $90 billion to $95 billion.",
+        "公司重申2027财年资本支出指引为900亿至950亿美元。"
+      ],
+      "macroRisk": {
+        "en": "Watch payment and delivery schedules. Delayed customer cash receipts would prolong the gap between booked sales and free cash flow.",
+        "zh": "关注回款与交付进度。客户回款延迟会拉长收入确认与自由现金流改善之间的时间差。"
+      }
+    },
+    {
+      "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+      "title": {
+        "en": "US producer prices fall 0.1% in November as services prices rise 0.5%",
+        "zh": "美国11月PPI下降0.1%，服务价格上升0.5%"
+      },
+      "impact": {
+        "en": "The 08:30 ET release put November final-demand PPI down 0.1% on the month, seasonally adjusted, and up 5.7% on the unadjusted 12-month measure. Energy prices fell 6.8% while services prices rose 0.5%, so easing fuel costs may benefit some firms even as service costs stay firm.",
+        "zh": "美东时间08:30公布的数据显示，美国11月最终需求PPI经季调环比下降0.1%，未经季调同比上涨5.7%。能源价格下降6.8%，服务价格上涨0.5%。燃料成本回落可能让部分企业受益，服务成本仍偏强。"
+      },
+      "bullish": [
+        "Final-demand goods prices fell 1.4% on the month. Gasoline was down 15.6%.",
+        "最终需求商品价格环比下降1.4%，汽油价格下降15.6%。"
+      ],
+      "bearish": [
+        "Final demand excluding food, energy and trade services rose 0.4% on the month and 4.9% year over year.",
+        "剔除食品、能源和贸易服务的最终需求价格环比上涨0.4%，同比上涨4.9%。"
+      ],
+      "macroRisk": {
+        "en": "If service prices keep rising, cheaper energy alone may offer limited relief to businesses with high service expenses.",
+        "zh": "若服务价格持续上涨，能源走低给服务支出较高的企业带来的缓冲可能有限。"
+      }
+    },
+    {
+      "url": "https://www.newyorkfed.org/survey/empire/empiresurvey_overview.htm",
+      "title": {
+        "en": "New York Fed’s December manufacturing index rises to 15.9",
+        "zh": "纽约联储12月制造业指数升至15.9"
+      },
+      "impact": {
+        "en": "The New York Fed’s regional survey showed general business conditions at 15.9, up from 7.8 in November, with new orders at 9.0 and shipments at 12.1. Better order flow could support local industrial revenue, but delivery times lengthened and supply availability fell.",
+        "zh": "纽约联储地区调查显示，12月总体商业状况指数由11月的7.8升至15.9，新订单指数为9.0，出货指数为12.1。订单改善可能支撑当地工业企业收入，但交付时间延长，供应可得性下降。"
+      },
+      "bullish": [
+        "The survey employment index reached 25.0, a series high for this regional survey.",
+        "调查就业指数升至25.0，创该地区调查序列新高。"
+      ],
+      "bearish": [
+        "The prices paid index rose to 58.0 and the prices received index to 35.5.",
+        "投入价格指数升至58.0，销售价格指数升至35.5。"
+      ],
+      "macroRisk": {
+        "en": "Watch whether orders turn into shipments while input costs rise. The survey covers New York manufacturers.",
+        "zh": "关注投入成本上升时，新订单能否转化为实际出货。这项调查覆盖纽约州制造商。"
+      }
+    },
+    {
+      "url": "https://www.fidelity.com/news/article/company-news/202612150717RTRSNEWSCOMBINED_L3N47Q0Z0_1",
+      "title": {
+        "en": "Pfizer forecasts 2027 revenue of $58 billion to $61 billion",
+        "zh": "辉瑞预计2027年收入为580亿至610亿美元"
+      },
+      "impact": {
+        "en": "Pfizer forecast 2027 sales of $58 billion to $61 billion and adjusted earnings of $2.70 to $2.90 per share. The company expects roughly $5 billion in lost sales from expiring patents, increasing the pressure on newer drugs and cost savings to support margins.",
+        "zh": "辉瑞预计2027年收入为580亿至610亿美元，调整后每股收益为2.70至2.90美元。公司预计专利到期将造成约50亿美元销售损失，利润率将更依赖新药表现和成本节省。"
+      },
+      "bullish": [
+        "Cost reductions and new products could cushion some of the sales loss.",
+        "降本和新产品可能缓冲部分销售损失。"
+      ],
+      "bearish": [
+        "Generic competition will rise as some older products lose protection.",
+        "部分老产品失去专利保护后，仿制药竞争将增加。"
+      ],
+      "macroRisk": {
+        "en": "The outlook improves if newer treatments replace lost revenue faster than expected. Watch their contribution as exclusivity expires.",
+        "zh": "若新疗法更快弥补销售缺口，前景会改善。关注相关专利到期后新产品的收入贡献。"
+      }
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-rebounds-lower-oil-prices-101127289.html",
+      "title": {
+        "en": "Brent futures fall while gold recovers against their own prior quotes",
+        "zh": "布伦特期货走低，黄金期货较前一参考价回升"
+      },
+      "impact": {
+        "en": "Brent futures fell 2.39% to $82.65 and WTI futures fell 0.61% to $76.94, while COMEX gold futures rose 0.65% to $3,707.10. Lower crude prices could improve fuel economics for airlines and freight operators while pressuring oil producers’ realized prices if the weakness continues.",
+        "zh": "布伦特期货下跌2.39%至82.65美元，WTI期货下跌0.61%至76.94美元，COMEX黄金期货上涨0.65%至3707.10美元。若油价继续偏弱，航空和货运企业的燃料成本可能改善，上游油企的实际销售价格则可能承压。"
+      },
+      "bullish": [
+        "The commodity report emphasized expected surplus supply.",
+        "这份商品市场报道提到，市场预期供应可能过剩。"
+      ],
+      "bearish": [
+        "A firmer dollar could limit demand for dollar-priced gold from overseas buyers.",
+        "美元偏强可能限制海外买家对美元计价黄金的需求。"
+      ],
+      "macroRisk": {
+        "en": "A supply disruption could reverse the oil move. Fuel hedges also influence how quickly lower prices reach transport operators.",
+        "zh": "供应中断可能扭转油价走势。燃料套保也会影响油价下跌传导至运输企业的速度。"
+      }
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "title": {
+        "en": "Tesla says EU vote backs assisted driving rollout",
+        "zh": "特斯拉称欧盟投票支持其推广辅助驾驶"
+      },
+      "impact": {
+        "en": "Tesla said an EU vote backed use of its supervised driving-assistance software across the bloc. The company said rollout would begin once the European Commission publishes approval, which could expand the software’s potential paid user base.",
+        "zh": "特斯拉称，欧盟投票支持在成员国使用其需要驾驶员监督的辅助驾驶软件。公司表示，将在欧盟委员会发布批准文件后开始推广，这可能扩大软件的潜在付费用户范围。"
+      },
+      "bullish": [
+        "A wider deployment could spread software development costs across more eligible vehicles.",
+        "扩大部署范围有助于在更多适用车辆之间分摊软件开发成本。"
+      ],
+      "bearish": [
+        "The system still requires continuous driver supervision. Publication and local deployment will determine when customers gain access.",
+        "该系统仍要求驾驶员全程监督。何时可用取决于批准文件发布和实际落地进度。"
+      ],
+      "macroRisk": {
+        "en": "The sales contribution depends on the number of eligible vehicles, launch terms and paid adoption.",
+        "zh": "销售贡献取决于适用车型数量、上线条款和付费使用率。"
+      }
+    }
+  ],
+  "sectorRadar": {
+    "ai": {
+      "en": "Oracle brought data-center capacity online early. Watch customer prepayments and vendor financing to see whether deployment can continue without a comparable cash drain. Global X Artificial Intelligence & Technology ETF 54.90 USD/share（12/14, 16:00 EST; -0.96% versus 12/11, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "甲骨文提前交付数据中心产能。关注客户预付款及供应商融资能否支持后续部署，并减轻现金流压力。AIQ人工智能及科技ETF 54.90美元/份（12/14, 16:00 EST；较12/11, 16:00 EST -0.96%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "semiconductor": {
+      "en": "Nvidia’s reported pause applies to some China shipments. Chip suppliers’ outlook depends on whether demand outside China can replace affected orders. iShares Semiconductor ETF 129.36 USD/share（12/14, 16:00 EST; -3.28% versus 12/11, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "英伟达据报暂停部分对华供货。芯片供应商的前景取决于其他市场的需求能否弥补受影响订单。SOXX半导体ETF 129.36美元/份（12/14, 16:00 EST；较12/11, 16:00 EST -3.28%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "bigTech": {
+      "en": "Oracle’s $42 billion of new infrastructure contracts include Google and Meta. Check when capacity becomes billable and whether it supports cloud margins. Nasdaq-100 ETF (QQQ) 631.80 USD/share（12/14, 16:00 EST; -1.37% versus 12/11, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "甲骨文新签420亿美元基础设施合同的客户包含谷歌和Meta。关注产能何时开始计费、能否支撑云业务利润率。QQQ纳指100ETF 631.80美元/份（12/14, 16:00 EST；较12/11, 16:00 EST -1.37%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "energy": {
+      "en": "If crude stays weak, check realized prices at producers and fuel bills at carriers. Hedging delays some of the cost benefits. Energy Select Sector SPDR 58.28 USD/share（12/14, 16:00 EST; -0.92% versus 12/11, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "若油价延续弱势，关注上游企业实现售价和运输企业燃料支出。套保可能延后成本下降的收益。XLE能源ETF 58.28美元/份（12/14, 16:00 EST；较12/11, 16:00 EST -0.92%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "ev": {
+      "en": "Tesla’s European software opportunity depends on the final notice and launch terms. Track paid adoption before drawing conclusions about vehicle margins. Global X Autonomous & Electric Vehicles ETF 25.80 USD/share（12/14, 16:00 EST; -1.04% versus 12/11, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "特斯拉在欧洲的软件业务机会取决于正式公告和上线条款。判断整车利润率前，可先关注付费转化率。DRIV自动驾驶及电动车ETF 25.80美元/份（12/14, 16:00 EST；较12/11, 16:00 EST -1.04%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "market": {
+      "en": "S&P 500 6,984.58 points（12/14, 16:00 EST; -1.15% versus 12/11, 16:00 EST） (daily close); Nasdaq Composite 23,308.75 points（12/14, 16:00 EST; -1.18% versus 12/11, 16:00 EST） (daily close); Dow Jones Industrial Average 48,499.55 points（12/14, 16:00 EST; -1.01% versus 12/11, 16:00 EST） (daily close). Source: Yahoo Finance.",
+      "zh": "标普500 6,984.58点（12/14, 16:00 EST；较12/11, 16:00 EST -1.15%）（日收盘价）；纳斯达克综合指数 23,308.75点（12/14, 16:00 EST；较12/11, 16:00 EST -1.18%）（日收盘价）；道琼斯工业指数 48,499.55点（12/14, 16:00 EST；较12/11, 16:00 EST -1.01%）（日收盘价）。来源：Yahoo Finance。"
+    },
+    "preciousMetals": {
+      "en": "COMEX gold futures 3,707.10 USD/oz（12/15, 08:55 EST; +0.65% versus 12/14, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "COMEX黄金期货 3,707.10美元/盎司（12/15, 08:55 EST；较12/14, 16:00 EST +0.65%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "oil": {
+      "en": "WTI futures 76.94 USD/bbl（12/15, 08:54 EST; -0.61% versus 12/14, 16:00 EST）; Brent futures 82.65 USD/bbl（12/15, 08:54 EST; -2.39% versus 12/14, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "WTI原油期货 76.94美元/桶（12/15, 08:54 EST；较12/14, 16:00 EST -0.61%）；布伦特原油期货 82.65美元/桶（12/15, 08:54 EST；较12/14, 16:00 EST -2.39%）。来源：Yahoo Finance延时五分钟行情。"
+    }
+  },
+  "premarketFocus": {
+    "keyRisk": {
+      "en": "Wednesday’s retail sales and industrial production will test consumer demand and factory output. Thursday’s Micron earnings will show whether memory demand and margins support the recovery in technology stocks.",
+      "zh": "周三的零售销售和工业产出将检验消费需求和工厂产量。美光周四的财报将有助于判断存储芯片需求和利润率能否支撑科技股修复。"
+    },
+    "futures": {
+      "en": "E-mini S&P 500 7,091.75 points（12/15, 08:55 EST; +0.60% versus 12/14, 16:00 EST）; E-mini Nasdaq-100 26,450.00 points（12/15, 08:54 EST; +0.81% versus 12/14, 16:00 EST）; E-mini Dow 49,092.00 points（12/15, 08:54 EST; +0.36% versus 12/14, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "标普500 E-mini期货 7,091.75点（12/15, 08:55 EST；较12/14, 16:00 EST +0.60%）；纳指100 E-mini期货 26,450.00点（12/15, 08:54 EST；较12/14, 16:00 EST +0.81%）；道指E-mini期货 49,092.00点（12/15, 08:54 EST；较12/14, 16:00 EST +0.36%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "treasury10Y": {
+      "en": "10-year Treasury yield 4.867%（12/15, 08:49 EST; +0.8 bp versus 12/14, 15:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "10年期美债收益率 4.867%（12/15, 08:49 EST；较12/14, 15:00 EST +0.8 bp）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "dxy": {
+      "en": "US Dollar Index 106.02 points（12/15, 08:54 EST; +0.11% versus 12/14, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "美元指数DXY 106.02点（12/15, 08:54 EST；较12/14, 16:00 EST +0.11%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "oil": {
+      "en": "WTI futures 76.94 USD/bbl（12/15, 08:54 EST; -0.61% versus 12/14, 16:00 EST）; Brent futures 82.65 USD/bbl（12/15, 08:54 EST; -2.39% versus 12/14, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "WTI原油期货 76.94美元/桶（12/15, 08:54 EST；较12/14, 16:00 EST -0.61%）；布伦特原油期货 82.65美元/桶（12/15, 08:54 EST；较12/14, 16:00 EST -2.39%）。来源：Yahoo Finance延时五分钟行情。"
+    }
+  },
+  "judgment": {
+    "type": "mixed",
+    "confidence": {
+      "en": "medium",
+      "zh": "中"
+    },
+    "note": {
+      "en": "The rebound looks tentative. Nasdaq-100 futures gained 0.81%, S&P 500 futures 0.60%, and Dow futures 0.36% against their own prior quotes. The 10-year Treasury yield ticked up 0.8 basis point to 4.867%, and the dollar index rose 0.11% to 106.02. Lower crude and a weaker headline PPI reading may offer some cost relief, while stronger service prices and a firmer dollar can still pressure margins. At the 09:30 ET cash open, watch whether gains spread from large technology stocks to industrials and consumer shares. If market breadth improves and the dollar stops rising, the rebound has more support. Gains concentrated in technology would leave the broader recovery unconfirmed.",
+      "zh": "盘前回升仍是试探性的。纳指100、标普500和道指期货较各自参考报价分别上涨0.81%、0.60%和0.36%。10年期美债收益率上升0.8个基点至4.867%，美元指数上涨0.11%至106.02。原油走低和整体PPI下降可能缓解部分成本，但服务价格上涨和美元走强仍可能挤压利润率。美东时间09:30现货开盘后，观察涨势能否从大型科技股扩展至工业和消费板块。若市场广度改善且美元停止走强，反弹更有支撑。若涨势集中在科技股，大盘修复仍有待确认。"
+    }
+  },
+  "asOf": "2026-12-15T14:00:00.490Z",
+  "sectorAnalysis": {
+    "bigTech": {
+      "en": "Oracle’s $42 billion of new infrastructure contracts include Google and Meta. Check when capacity becomes billable and whether it supports cloud margins.",
+      "zh": "甲骨文新签420亿美元基础设施合同的客户包含谷歌和Meta。关注产能何时开始计费、能否支撑云业务利润率。",
+      "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
+      ]
+    },
+    "energy": {
+      "en": "If crude stays weak, check realized prices at producers and fuel bills at carriers. Hedging delays some of the cost benefits.",
+      "zh": "若油价延续弱势，关注上游企业实现售价和运输企业燃料支出。套保可能延后成本下降的收益。",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-rebounds-lower-oil-prices-101127289.html",
+      "urls": [
+        "https://finance.yahoo.com/markets/commodities/articles/gold-rebounds-lower-oil-prices-101127289.html"
+      ]
+    },
+    "ev": {
+      "en": "Tesla’s European software opportunity depends on the final notice and launch terms. Track paid adoption before drawing conclusions about vehicle margins.",
+      "zh": "特斯拉在欧洲的软件业务机会取决于正式公告和上线条款。判断整车利润率前，可先关注付费转化率。",
+      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "urls": [
+        "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+      ]
+    },
+    "ai": {
+      "en": "Oracle brought data-center capacity online early. Watch customer prepayments and vendor financing to see whether deployment can continue without a comparable cash drain.",
+      "zh": "甲骨文提前交付数据中心产能。关注客户预付款及供应商融资能否支持后续部署，并减轻现金流压力。",
+      "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
+      ]
+    },
+    "semiconductor": {
+      "en": "Nvidia’s reported pause applies to some China shipments. Chip suppliers’ outlook depends on whether demand outside China can replace affected orders.",
+      "zh": "英伟达据报暂停部分对华供货。芯片供应商的前景取决于其他市场的需求能否弥补受影响订单。",
+      "url": "https://www.fidelity.com/news/article/international/202612150449RTRSNEWSCOMBINED_L6N47Q0EO_1",
+      "urls": [
+        "https://www.fidelity.com/news/article/international/202612150449RTRSNEWSCOMBINED_L6N47Q0EO_1"
+      ]
+    }
+  },
+  "marketData": {
+    "asOf": "2026-12-15T14:00:00.490Z",
+    "provider": "Yahoo Finance",
+    "interval": "5m",
+    "quotes": [
+      {
+        "id": "ai",
+        "symbol": "AIQ",
+        "price": 54.9,
+        "observedAt": "2026-12-14T21:00:00.000Z",
+        "reference": {
+          "price": 55.43,
+          "observedAt": "2026-12-11T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/AIQ?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-14T21:00:00.000Z"
+      },
+      {
+        "id": "brent",
+        "symbol": "BZ=F",
+        "price": 82.6500015258789,
+        "barStart": "2026-12-15T13:49:53.000Z",
+        "observedAt": "2026-12-15T13:54:53.000Z",
+        "reference": {
+          "price": 84.66999816894531,
+          "observedAt": "2026-12-14T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "dow",
+        "symbol": "^DJI",
+        "price": 48499.55,
+        "observedAt": "2026-12-14T21:00:00.000Z",
+        "reference": {
+          "price": 48993.9,
+          "observedAt": "2026-12-11T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-14T21:53:36.000Z"
+      },
+      {
+        "id": "dxy",
+        "symbol": "DX-Y.NYB",
+        "price": 106.02400207519531,
+        "barStart": "2026-12-15T13:49:59.000Z",
+        "observedAt": "2026-12-15T13:54:59.000Z",
+        "reference": {
+          "price": 105.91200256347656,
+          "observedAt": "2026-12-14T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "energy",
+        "symbol": "XLE",
+        "price": 58.28,
+        "observedAt": "2026-12-14T21:00:00.000Z",
+        "reference": {
+          "price": 58.82,
+          "observedAt": "2026-12-11T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-14T21:00:00.000Z"
+      },
+      {
+        "id": "es",
+        "symbol": "ES=F",
+        "price": 7091.75,
+        "barStart": "2026-12-15T13:50:01.000Z",
+        "observedAt": "2026-12-15T13:55:01.000Z",
+        "reference": {
+          "price": 7049.75,
+          "observedAt": "2026-12-14T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/ES%3DF?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "ev",
+        "symbol": "DRIV",
+        "price": 25.8,
+        "observedAt": "2026-12-14T21:00:00.000Z",
+        "reference": {
+          "price": 26.07,
+          "observedAt": "2026-12-11T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/DRIV?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-14T21:00:00.000Z"
+      },
+      {
+        "id": "gold",
+        "symbol": "GC=F",
+        "price": 3707.10009765625,
+        "barStart": "2026-12-15T13:50:01.000Z",
+        "observedAt": "2026-12-15T13:55:01.000Z",
+        "reference": {
+          "price": 3683.199951171875,
+          "observedAt": "2026-12-14T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "nasdaq",
+        "symbol": "^IXIC",
+        "price": 23308.75,
+        "observedAt": "2026-12-14T21:00:00.000Z",
+        "reference": {
+          "price": 23587.96,
+          "observedAt": "2026-12-11T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-14T22:15:59.000Z"
+      },
+      {
+        "id": "nq",
+        "symbol": "NQ=F",
+        "price": 26450,
+        "barStart": "2026-12-15T13:49:59.000Z",
+        "observedAt": "2026-12-15T13:54:59.000Z",
+        "reference": {
+          "price": 26237.25,
+          "observedAt": "2026-12-14T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "semi",
+        "symbol": "SOXX",
+        "price": 129.36,
+        "observedAt": "2026-12-14T21:00:00.000Z",
+        "reference": {
+          "price": 133.75,
+          "observedAt": "2026-12-11T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-14T21:00:01.000Z"
+      },
+      {
+        "id": "spx",
+        "symbol": "^GSPC",
+        "price": 6984.58,
+        "observedAt": "2026-12-14T21:00:00.000Z",
+        "reference": {
+          "price": 7066.17,
+          "observedAt": "2026-12-11T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-14T21:53:31.000Z"
+      },
+      {
+        "id": "tech",
+        "symbol": "QQQ",
+        "price": 631.8,
+        "observedAt": "2026-12-14T21:00:00.000Z",
+        "reference": {
+          "price": 640.57,
+          "observedAt": "2026-12-11T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-14T21:00:00.000Z"
+      },
+      {
+        "id": "tnx",
+        "symbol": "^TNX",
+        "price": 4.866999626159668,
+        "barStart": "2026-12-15T13:44:54.000Z",
+        "observedAt": "2026-12-15T13:49:54.000Z",
+        "reference": {
+          "price": 4.859000205993652,
+          "observedAt": "2026-12-14T20:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "wti",
+        "symbol": "CL=F",
+        "price": 76.94000244140625,
+        "barStart": "2026-12-15T13:49:58.000Z",
+        "observedAt": "2026-12-15T13:54:58.000Z",
+        "reference": {
+          "price": 77.41000366210938,
+          "observedAt": "2026-12-14T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "ym",
+        "symbol": "YM=F",
+        "price": 49092,
+        "barStart": "2026-12-15T13:49:55.000Z",
+        "observedAt": "2026-12-15T13:54:55.000Z",
+        "reference": {
+          "price": 48918,
+          "observedAt": "2026-12-14T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/YM%3DF?interval=5m&period1=1796936400&period2=1797343200&includePrePost=true&events=splits",
+        "delayed": true
+      }
+    ]
+  }
+}
