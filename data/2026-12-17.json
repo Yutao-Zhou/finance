@@ -1,75 +1,72 @@
 {
   "date": "2026-12-17",
-  "summary": {
-    "en": "US stock futures advanced in premarket trading, led by a 1.53% gain in E-mini Nasdaq-100 contracts, following a chip-led rally that extended into a second session. Official data released at 08:30 ET showed initial jobless claims falling to 181,000 and November housing starts declining 7.1% to a seasonally adjusted annual rate of 1,191,000. Import prices rose 0.8% in November, with the 12-month increase reaching 9.7%, the largest since mid-2022.",
-    "zh": "美股期货在盘前交易中上涨，E-mini Nasdaq-100合约领涨，涨幅达1.53%，芯片股领涨的行情延续至第二个交易日。美国东部时间08:30发布的官方数据显示，初请失业金人数降至181,000人，11月新屋开工率同比下降7.1%至1,191,000套。11月进口价格环比上涨0.8%，12个月累计涨幅达9.7%，为2022年中以来最大。"
-  },
+  "asOf": "2026-12-17T14:00:00.545Z",
   "topNews": [
     {
       "title": {
-        "en": "US Stock Futures Advance as Chip Rally Extends; Micron Results Awaited",
-        "zh": "芯片股领涨行情延续，美股期货上涨；美光财报待公布"
+        "en": "Nasdaq-100 futures lead ahead of Micron’s results",
+        "zh": "纳指100期货领涨，市场关注美光盘后财报"
       },
       "macroRisk": {
-        "en": "If lawmakers tighten export controls following the reported chip theft, Nvidia's revenue from Asian supply chains could face immediate disruption.",
-        "zh": "如果立法者在报告称芯片被盗后收紧出口管制，英伟达来自亚洲供应链的收入可能面临即时中断。"
+        "en": "A pricing outlook that trails investor expectations could put pressure on memory shares after the results.",
+        "zh": "如果美光对存储芯片价格的展望低于市场预期，财报发布后存储板块可能承压。"
       },
       "bullish": [],
       "bearish": [],
       "impact": {
-        "en": "US stock index futures extended gains on Thursday as a chip-led rally spilled into a second day, with E-mini Nasdaq-100 up 1.53% and E-mini S&P 500 up 1.01% in premarket trading. If the rally in semiconductor stocks continues, it could support revenue expectations for AI infrastructure providers and cloud service providers that rely on advanced chip capacity.",
-        "zh": "周四美股股指期货延续涨势，芯片股领涨的行情延续至第二个交易日，盘前交易中E-mini Nasdaq-100上涨1.53%，E-mini S&P 500上涨1.01%。如果半导体股票的涨势持续，可能会支持依赖先进芯片产能的AI基础设施提供商和云服务提供商的收入预期。"
+        "en": "At the frozen snapshot, Nasdaq-100, S&P 500 and Dow futures were up 1.53%, 1.01% and 0.40% against their respective reference prices. Thursday’s follow-through in the chip trade tests whether Wednesday’s rebound can persist. Micron reports after the close, and its comments on memory pricing and demand could change revenue expectations for chip suppliers.",
+        "zh": "以盘前截点的报价计算，纳指100、标普500和道指期货较各自参考价分别上涨1.53%、1.01%和0.40%。周四芯片交易能否延续，可检验周三的反弹是否站得住。美光将在收盘后公布财报，其对存储芯片价格和需求的判断可能改变市场对芯片供应商的营收预期。"
       },
       "url": "https://www.fidelity.com/news/article/us-markets/202612170643RTRSNEWSCOMBINED_L3N47S0SG_1"
     },
     {
-      "title": {
-        "en": "General Mills Maintains Annual Forecasts, Cites High Costs",
-        "zh": "通用磨坊维持年度预测，称高成本影响利润"
-      },
-      "macroRisk": {
-        "en": "A shift in consumer spending patterns away from branded products could further pressure revenue for packaged-food companies.",
-        "zh": "消费者支出模式从品牌产品转向其他选择可能会进一步给包装食品公司的收入带来压力。"
-      },
+      "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
       "bullish": [],
       "bearish": [],
-      "impact": {
-        "en": "General Mills maintained its annual forecasts on Thursday but said it expects profit at the lower end of its outlook as the company grapples with cautious consumer spending and higher input costs amid persistent inflation. If input costs remain elevated, packaged-food makers may face limited room to raise prices, potentially compressing margins for competitors in the sector.",
-        "zh": "通用磨坊周四维持其年度预测，但表示由于谨慎的消费支出和持续通胀下的高投入成本，公司预计利润将处于其展望区间的低端。如果投入成本保持高位，包装食品制造商可能缺乏提价空间，可能会压缩该行业竞争对手的利润率。"
+      "title": {
+        "en": "Accenture books $21.5 billion and keeps its full-year sales outlook",
+        "zh": "埃森哲新增订单额达215亿美元，维持全年营收展望"
       },
-      "url": "https://www.fidelity.com/news/article/company-news/202612170711RTRSNEWSCOMBINED_KCN3XM1IA-OUSBS_1"
+      "impact": {
+        "en": "Accenture reported $21.5 billion in new fiscal first-quarter bookings, up 4% in local currency, while keeping its full-year local-currency revenue growth forecast at 3% to 6%. More large implementation contracts could support consulting revenue as work begins. The test is whether bookings convert into billable work while margins hold.",
+        "zh": "埃森哲第一财季新增订单额为215亿美元，按当地货币计增长4%，维持全年按当地货币计营收增长3%至6%的预期。更多大型实施合同开工后，有望支撑咨询收入。接下来要看订单能否转化为可计费的项目，同时维持利润率。"
+      },
+      "macroRisk": {
+        "en": "If clients phase projects more slowly, today’s bookings could take longer to translate into revenue.",
+        "zh": "如果客户放慢分阶段实施的进度，目前的订单可能需要更长时间才能转化为收入。"
+      }
     },
     {
       "title": {
-        "en": "November Housing Starts Fall 7.1% to 1,191,000 SAAR",
-        "zh": "11月新屋开工率同比下降7.1%至1,191,000套"
+        "en": "November US housing starts fell an estimated 7.1% from October",
+        "zh": "美国11月新屋开工估计环比下降7.1%"
       },
       "macroRisk": {
-        "en": "Higher mortgage rates could further suppress housing demand, limiting the recovery in construction activity.",
-        "zh": "较高的抵押贷款利率可能会进一步抑制住房需求，限制建设活动的复苏。"
+        "en": "If weakness persists in single-family permits, suppliers exposed to that category could face a longer order slowdown.",
+        "zh": "如果独栋住宅许可持续疲弱，依赖这类项目的供应商可能面临更长时间的订单放缓。"
       },
       "bullish": [],
       "bearish": [],
       "impact": {
-        "en": "Privately-owned housing starts in November were at a seasonally adjusted annual rate of 1,191,000, a 7.1 percent decline from the revised October estimate of 1,282,000. If housing construction activity remains weak, it could reduce demand for building materials and labor in the construction sector.",
-        "zh": "11月私人住宅开工率为经季节调整的年化1,191,000套，较10月修订后的1,282,000套下降7.1%。如果住房建设活动持续疲软，可能会减少建筑部门对建筑材料和劳动力的需求。"
+        "en": "November housing starts were estimated at a seasonally adjusted annual rate of 1.191 million, down 7.1% from revised October and 9.7% from a year earlier. Both starts comparisons have margins of error that include zero, but permits also fell 8.2% from October. If permits stay weak, builders and building-material suppliers could see fewer projects enter the pipeline.",
+        "zh": "美国11月新屋开工按季节调整后的年化估计为119.1万套，较修订后的10月下降7.1%，较上年同期下降9.7%。开工环比和同比估计的误差范围均包含零，同月建筑许可数量也较10月下降8.2%。如果许可持续疲弱，住宅开发商和建材供应商未来可承接的项目可能减少。"
       },
       "url": "https://www.census.gov/construction/nrc/pdf/newresconst.pdf"
     },
     {
       "title": {
-        "en": "US Import Prices Rise 0.8% in November; 12-Month Gain Hits 9.7%",
-        "zh": "11月美国进口价格环比上涨0.8%；12个月累计涨幅达9.7%"
+        "en": "US import prices rise 0.8% in November as nonfuel prices climb",
+        "zh": "美国11月进口价格环比涨0.8%，非燃料进口价格上涨"
       },
       "macroRisk": {
-        "en": "Persistent inflation from rising import prices could reinforce bets on rate hikes from the Fed next year.",
-        "zh": "进口价格上升带来的持续通胀可能会强化市场对美联储明年加息的预期。"
+        "en": "Firms that reset supplier prices before they can reprice customer contracts could absorb a near-term cost increase.",
+        "zh": "如果供应商先上调报价，而企业来不及调整客户合同价格，企业短期内可能需要自行消化成本上涨。"
       },
       "bullish": [],
       "bearish": [],
       "impact": {
-        "en": "U.S. import prices increased 0.8 percent in November, following a 1.1-percent rise in October, with the 12-month advance reaching 9.7 percent, the largest since the index advanced 10.7 percent for the year ended June 2022. If import prices continue to rise, it could increase input costs for manufacturers and retailers, potentially squeezing profit margins.",
-        "zh": "11月美国进口价格环比上涨0.8%，10月环比上涨1.1%，12个月累计涨幅达9.7%，为2022年6月年度涨幅10.7%以来最大。如果进口价格持续上涨，可能会增加制造商和零售商的投入成本，可能会压缩利润率。"
+        "en": "US import prices rose 0.8% in November and nonfuel import prices increased 0.9%. Higher costs for imported capital goods and autos could squeeze margins at US buyers with limited pricing power. Contract terms and the mix of imported inputs will determine how quickly those costs show up in earnings.",
+        "zh": "美国11月进口价格环比上涨0.8%，其中非燃料进口价格上涨0.9%。进口资本品和汽车相关产品涨价，可能挤压定价能力有限的美国采购企业的利润率。成本多快反映到盈利，取决于采购合同条款和进口投入品的构成。"
       },
       "url": "https://www.bls.gov/news.release/ximpim.nr0.htm"
     },
@@ -79,16 +76,50 @@
         "zh": "截至12月12日当周初请失业金人数降至181,000"
       },
       "macroRisk": {
-        "en": "A sudden increase in jobless claims could signal a weakening labor market, potentially impacting consumer spending.",
-        "zh": "初请失业金人数突然增加可能表明劳动力市场疲软，可能会影响消费者支出。"
+        "en": "If people take longer to find work, demand for discretionary purchases could weaken even with few new claims.",
+        "zh": "如果失业者找到新工作的时间变长，即便初请人数偏低，可选消费需求也可能走弱。"
       },
       "bullish": [],
       "bearish": [],
       "impact": {
-        "en": "In the week ending December 12, the advance figure for seasonally adjusted initial claims was 181,000, a decrease of 14,000 from the previous week's revised level. If labor market conditions remain stable, it could support consumer spending and business confidence in the near term.",
-        "zh": "截至12月12日当周，经季节调整的初请失业金人数初步数据为181,000人，较前一周修订后的水平减少14,000人。如果劳动力市场状况保持稳定，短期内可能会支持消费者支出和商业信心。"
+        "en": "Initial claims fell to 181,000 in the week ended December 12, while continuing claims rose by 30,000 to 1.683 million in the prior week. Fewer new claims can support household income if the trend persists, though higher continuing claims may indicate slower re-employment. The four-week averages are a better test of persistence.",
+        "zh": "截至12月12日的一周，初请失业金人数降至18.1万；前一周续请人数增加3万至168.3万。如果新增申领持续偏低，有利于支撑家庭收入，但续请人数增加可能意味着再就业速度偏慢。判断趋势能否持续，更适合看四周移动平均值。"
       },
       "url": "https://www.dol.gov/ui/data.pdf"
+    },
+    {
+      "url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12",
+      "bullish": [],
+      "bearish": [],
+      "title": {
+        "en": "Philadelphia Fed factory activity eases as new orders improve",
+        "zh": "费城联储制造业调查显示当前活动放缓，新订单改善"
+      },
+      "impact": {
+        "en": "The Philadelphia Fed’s December regional manufacturing activity index fell from 6.3 to 2.3, while new orders rose from minus 0.4 to 21.5. If orders turn into shipments, suppliers in the region could see better sales even after a softer activity reading. The next test is whether the order pickup holds and carries through to deliveries.",
+        "zh": "费城联储12月地区制造业活动指数从6.3降至2.3，新订单指数则从负0.4升至21.5。如果新订单转化为出货，尽管当前活动偏弱，当地供应商的销售仍可能改善。下一步要看订单回升能否持续并带动交付。"
+      },
+      "macroRisk": {
+        "en": "If orders are delayed or canceled, the rise in the orders index may overstate eventual gains in factory output.",
+        "zh": "如果订单推迟或取消，新订单指数的回升可能高估最终产量的增幅。"
+      }
+    },
+    {
+      "title": {
+        "en": "General Mills keeps guidance as quarterly gross margin narrows",
+        "zh": "通用磨坊维持全年指引，季度毛利率下滑"
+      },
+      "macroRisk": {
+        "en": "Promotions may support unit sales while eroding the gross margin recovery.",
+        "zh": "促销可能支撑销量，却拖慢毛利率修复。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "General Mills kept its fiscal-year forecast and indicated adjusted earnings would land near the low end. Quarterly adjusted gross margin fell 150 basis points to 33.3%. If customers continue trading down to store brands, higher input and freight costs could be harder to pass through without losing volume.",
+        "zh": "通用磨坊维持财年指引，并预计调整后盈利接近区间下端。季度调整后毛利率下降150个基点至33.3%。如果消费者继续转向价格较低的零售商自有品牌，公司可能难以在不损失销量的情况下转嫁更高的投入和运费。"
+      },
+      "url": "https://www.fidelity.com/news/article/company-news/202612170711RTRSNEWSCOMBINED_KCN3XM1IA-OUSBS_1"
     },
     {
       "title": {
@@ -96,64 +127,34 @@
         "zh": "埃克森美孚、道达尔能源、桑托斯批准140亿美元巴布亚LNG投资"
       },
       "macroRisk": {
-        "en": "Further delays or cost overruns in the project could reduce its financial viability and impact the returns for the developers.",
-        "zh": "项目的进一步延迟或成本超支可能会降低其财务可行性，并影响开发者的回报。"
+        "en": "Construction delays or cost overruns could defer returns while capital remains tied up.",
+        "zh": "建设延期或成本超支可能拖延回报，同时让已投入资本继续被占用。"
       },
       "bullish": [],
       "bearish": [],
       "impact": {
-        "en": "ExxonMobil, France's TotalEnergies and Australia's Santos have given final approval for a roughly $14 billion investment in the long-delayed Papua LNG project in Papua New Guinea. If the project begins shipping in 2031 as expected, it could supplement global LNG supplies and benefit energy majors looking to diversify their portfolios.",
-        "zh": "埃克森美孚、法国道达尔能源和澳大利亚桑托斯已最终批准对巴布亚新几内亚长期延迟的巴布亚LNG项目约140亿美元的投资。如果该项目如预期在2031年开始运输，可能会补充全球LNG供应，并有利于寻求多元化投资组合的能源巨头。"
+        "en": "ExxonMobil, TotalEnergies and Santos approved roughly $14 billion of investment in Papua LNG, which the partners expect to start shipping in 2031. ExxonMobil operates the project and owns a 34.1% stake, giving it long-term LNG exposure as construction advances. The cash-flow benefit will depend on capital spending, realized prices and commissioning progress.",
+        "zh": "埃克森美孚、道达尔能源和桑托斯批准向巴布亚液化天然气项目投资约140亿美元，合作方预计2031年开始发运。埃克森美孚负责运营，持有34.1%权益。项目建设推进有望扩大其长期液化天然气业务，现金流贡献取决于资本开支、实际售价和投产进度。"
       },
       "url": "https://www.fidelity.com/news/article/company-news/202612170824RTRSNEWSCOMBINED_L6N47S0MB_1"
-    },
-    {
-      "title": {
-        "en": "Naitiv Acquires MavenNext, Secures Funding from M|C Partners",
-        "zh": "Naitiv收购MavenNext，获得M|C Partners融资"
-      },
-      "macroRisk": {
-        "en": "Integration challenges or failure to meet growth targets could limit the benefits of the acquisition for Naitiv.",
-        "zh": "整合挑战或未能实现增长目标可能会限制收购对Naitiv的好处。"
-      },
-      "bullish": [],
-      "bearish": [],
-      "impact": {
-        "en": "Naitiv, the AI-native ServiceNow consultancy, announced the acquisition of MavenNext, a leading ServiceNow consulting firm, and funding from M|C Partners. If the combined company achieves its goal of Elite partner status in 2027, it could expand its market share in the ServiceNow ecosystem.",
-        "zh": "AI原生ServiceNow咨询公司Naitiv宣布收购领先的ServiceNow咨询公司MavenNext，并获得M|C Partners的融资。如果合并后的公司在2027年实现精英合作伙伴地位的目标，可能会扩大其在ServiceNow生态系统中的市场份额。"
-      },
-      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612170800PRIMZONEFULLFEED9893980"
-    },
-    {
-      "title": {
-        "en": "Foxconn Cooperates with Police After Reported Nvidia Chip Theft",
-        "zh": "富士康在报告称英伟达芯片被盗后与警方合作"
-      },
-      "macroRisk": {
-        "en": "Increased regulatory scrutiny could lead to stricter export controls, potentially impacting the global supply chain for advanced chips.",
-        "zh": "监管审查的加强可能导致更严格的出口管制，可能会影响先进芯片的全球供应链。"
-      },
-      "bullish": [],
-      "bearish": [],
-      "impact": {
-        "en": "Foxconn said on Thursday it had reported irregularities to police and dismissed staff after a Taiwanese media report that nearly 100 Nvidia chips had been stolen from a subsidiary's factory. If the theft is confirmed, it could heighten US scrutiny of potential export-control breaches involving Asian intermediaries and supply-chain partners.",
-        "zh": "富士康周四表示，在台湾媒体报道其子公司工厂近100块英伟达芯片被盗后，已向警方报告异常情况并解雇了员工。如果盗窃事件得到确认，可能会加剧美国对涉及亚洲中间商和供应链合作伙伴的潜在出口管制违规行为的审查。"
-      },
-      "url": "https://www.fidelity.com/news/article/company-news/202612170649RTRSNEWSCOMBINED_KCN3XM1FQ-OUSBS_1"
     }
   ],
+  "summary": {
+    "en": "Nasdaq-100 futures led at 1.53% above their reference price as Micron’s after-close earnings approached. At 08:30 ET, housing starts were estimated to have fallen 7.1% from October, import prices rose 0.8% in November, and initial claims fell to 181,000. The Philadelphia Fed reported softer regional factory activity alongside stronger new orders.",
+    "zh": "纳指100期货较参考价上涨1.53%，领涨三大股指期货，市场关注美光盘后财报。美东08:30公布的数据显示，11月新屋开工估计环比下降7.1%，进口价格环比上涨0.8%，初请失业金人数降至18.1万。费城联储调查显示，地区制造业活动放缓，新订单则有所改善。"
+  },
   "sectorRadar": {
-    "ai": {
-      "en": "If capacity spending continues, it could support revenue for AI infrastructure providers, but rising interest rates may limit returns on debt-financed projects. Global X Artificial Intelligence & Technology ETF 55.75 USD/share（12/16, 16:00 EST; +1.94% versus 12/15, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "如果产能支出持续，可能会支持AI基础设施提供商的收入，但利率上升可能会限制债务融资项目的回报。AIQ人工智能及科技ETF 55.75美元/份（12/16, 16:00 EST；较12/15, 16:00 EST +1.94%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
-    },
     "semiconductor": {
-      "en": "The alleged diversion of Nvidia chips through Singapore-based Megaspeed has heightened US scrutiny of potential export-control breaches. If export restrictions tighten, it could limit access to advanced chips for Asian intermediaries and supply-chain partners. iShares Semiconductor ETF 136.84 USD/share（12/16, 16:00 EST; +6.57% versus 12/15, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "据称通过新加坡Megaspeed转移英伟达芯片的行为加剧了美国对潜在出口管制违规行为的审查。如果出口限制收紧，可能会限制亚洲中间商和供应链合作伙伴获取先进芯片的能力。SOXX半导体ETF 136.84美元/份（12/16, 16:00 EST；较12/15, 16:00 EST +6.57%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+      "en": "Micron’s after-close outlook will test whether firm memory pricing is translating into stronger gross margins. Watch the balance between new demand and added capacity. iShares Semiconductor ETF 136.84 USD/share（12/16, 16:00 EST; +6.57% versus 12/15, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "美光盘后的展望可检验坚挺的存储芯片价格能否转化为更高毛利率。关注新增需求能否吸收扩充的产能。SOXX半导体ETF 136.84美元/份（12/16, 16:00 EST；较12/15, 16:00 EST +6.57%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "ai": {
+      "en": "Accenture’s larger bookings could support revenue from deploying AI and modernizing clients’ systems if projects move into implementation. Watch consulting growth and utilization as that work ramps. Global X Artificial Intelligence & Technology ETF 55.75 USD/share（12/16, 16:00 EST; +1.94% versus 12/15, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "如果客户的AI部署与系统升级项目进入实施阶段，埃森哲增加的订单有望支撑收入。项目启动后关注咨询业务增速和人员利用率。AIQ人工智能及科技ETF 55.75美元/份（12/16, 16:00 EST；较12/15, 16:00 EST +1.94%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
     },
     "energy": {
-      "en": "The approval of the $14 billion Papua LNG project could supplement global LNG supplies by 2031. If the project proceeds as planned, it could benefit energy majors by diversifying their portfolios and reducing reliance on Middle East output. Energy Select Sector SPDR 57.19 USD/share（12/16, 16:00 EST; +0.40% versus 12/15, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "140亿美元巴布亚LNG项目的批准可能在2031年前补充全球LNG供应。如果项目按计划推进，可能会通过多元化投资组合和减少对中东产量的依赖来惠及能源巨头。XLE能源ETF 57.19美元/份（12/16, 16:00 EST；较12/15, 16:00 EST +0.40%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+      "en": "Papua LNG adds long-dated production exposure for ExxonMobil. Check construction milestones and capital commitments before assuming shipments will begin in 2031. Energy Select Sector SPDR 57.19 USD/share（12/16, 16:00 EST; +0.40% versus 12/15, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "巴布亚项目为埃克森美孚增加远期液化天然气产能。关注施工里程碑和资本投入承诺，以判断2031年能否开始发运。XLE能源ETF 57.19美元/份（12/16, 16:00 EST；较12/15, 16:00 EST +0.40%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
     },
     "market": {
       "en": "S&P 500 6,969.90 points（12/16, 16:00 EST; +1.10% versus 12/15, 16:00 EST） (five-minute bar); Nasdaq Composite 23,448.50 points（12/16, 16:00 EST; +1.48% versus 12/15, 16:00 EST） (daily close); Dow Jones Industrial Average 47,899.12 points（12/16, 16:00 EST; +0.38% versus 12/15, 16:00 EST） (five-minute bar). Source: Yahoo Finance.",
@@ -178,8 +179,8 @@
   },
   "premarketFocus": {
     "keyRisk": {
-      "en": "Rising interest rates could fuel concerns over debt-financed spending in the AI sector, limiting the sustainability of the current rally.",
-      "zh": "利率上升可能会引发对AI部门债务融资支出的担忧，限制当前行情的可持续性。"
+      "en": "The premarket rise in crude could raise fuel costs for airlines and freight companies if it persists. Watch their shares against the broader market after the open for signs that those costs are becoming a concern.",
+      "zh": "若原油守住盘前涨幅，航空和货运企业的燃油成本可能上升。开盘后可对照大盘观察这些公司，判断投资者是否开始计入成本压力。"
     },
     "futures": {
       "en": "E-mini S&P 500 7,102.50 points（12/17, 08:55 EST; +1.01% versus 12/16, 16:00 EST）; E-mini Nasdaq-100 26,918.75 points（12/17, 08:54 EST; +1.53% versus 12/16, 16:00 EST）; E-mini Dow 48,502.00 points（12/17, 08:55 EST; +0.40% versus 12/16, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
@@ -205,34 +206,33 @@
       "zh": "中"
     },
     "note": {
-      "en": "The strongest signal is the 1.53% gain in E-mini Nasdaq-100 futures, indicating continued strength in tech stocks. However, the 0.4% rise in E-mini Dow futures suggests a narrower rally. The 10-year Treasury yield at 4.943% (up 4.8 bps) and the 0.38% decline in the US Dollar Index suggest mixed macro signals. If the Nasdaq-100 futures fail to hold gains at the 09:30 ET cash open, it could weaken the thesis of a broad tech-led rally.",
-      "zh": "最强的信号是E-mini Nasdaq-100期货上涨1.53%，表明科技股持续强劲。然而，E-mini道琼斯期货上涨0.4%表明涨势较为狭窄。10年期国债收益率4.943%（上升4.8个基点）和美元指数下跌0.38%表明宏观信号混合。如果Nasdaq-100期货在09:30 ET现货开盘时未能守住涨幅，可能会削弱科技股领涨的论点。"
+      "en": "Nasdaq-100 futures rose 1.53% against a 0.40% gain in Dow futures, even as the 10-year Treasury yield rose 4.8 basis points. That mix points to willingness to buy chip exposure despite higher discount rates. Another possibility is that investors are covering positions before Micron’s earnings, with little demand beyond the chip trade. If semiconductor stocks hold their early gains after the 09:30 ET open and industrial and bank shares participate, the rebound has broader support. If chip stocks give back their gains while participation stays narrow, the positioning explanation gains weight.",
+      "zh": "纳指100期货上涨1.53%，道指期货上涨0.40%，同时10年期美债收益率上升4.8个基点。这表明即使折现率上行，资金仍愿承担芯片股风险。另一种可能是，美光财报前的回补集中在芯片交易上，其他板块买盘有限。若美东09:30开盘后半导体股守住早盘涨幅，工业股和银行股也跟涨，就说明反弹得到更广泛的支持。若芯片股回吐涨幅、跟涨范围仍窄，则更支持仓位回补的解释。"
     }
   },
-  "asOf": "2026-12-17T14:00:00.545Z",
   "sectorAnalysis": {
-    "semiconductor": {
-      "en": "The alleged diversion of Nvidia chips through Singapore-based Megaspeed has heightened US scrutiny of potential export-control breaches. If export restrictions tighten, it could limit access to advanced chips for Asian intermediaries and supply-chain partners.",
-      "zh": "据称通过新加坡Megaspeed转移英伟达芯片的行为加剧了美国对潜在出口管制违规行为的审查。如果出口限制收紧，可能会限制亚洲中间商和供应链合作伙伴获取先进芯片的能力。",
-      "url": "https://www.fidelity.com/news/article/company-news/202612170649RTRSNEWSCOMBINED_KCN3XM1FQ-OUSBS_1",
-      "urls": [
-        "https://www.fidelity.com/news/article/company-news/202612170649RTRSNEWSCOMBINED_KCN3XM1FQ-OUSBS_1"
-      ]
-    },
     "energy": {
-      "en": "The approval of the $14 billion Papua LNG project could supplement global LNG supplies by 2031. If the project proceeds as planned, it could benefit energy majors by diversifying their portfolios and reducing reliance on Middle East output.",
-      "zh": "140亿美元巴布亚LNG项目的批准可能在2031年前补充全球LNG供应。如果项目按计划推进，可能会通过多元化投资组合和减少对中东产量的依赖来惠及能源巨头。",
+      "en": "Papua LNG adds long-dated production exposure for ExxonMobil. Check construction milestones and capital commitments before assuming shipments will begin in 2031.",
+      "zh": "巴布亚项目为埃克森美孚增加远期液化天然气产能。关注施工里程碑和资本投入承诺，以判断2031年能否开始发运。",
       "url": "https://www.fidelity.com/news/article/company-news/202612170824RTRSNEWSCOMBINED_L6N47S0MB_1",
       "urls": [
         "https://www.fidelity.com/news/article/company-news/202612170824RTRSNEWSCOMBINED_L6N47S0MB_1"
       ]
     },
-    "ai": {
-      "en": "If capacity spending continues, it could support revenue for AI infrastructure providers, but rising interest rates may limit returns on debt-financed projects.",
-      "zh": "如果产能支出持续，可能会支持AI基础设施提供商的收入，但利率上升可能会限制债务融资项目的回报。",
+    "semiconductor": {
+      "en": "Micron’s after-close outlook will test whether firm memory pricing is translating into stronger gross margins. Watch the balance between new demand and added capacity.",
+      "zh": "美光盘后的展望可检验坚挺的存储芯片价格能否转化为更高毛利率。关注新增需求能否吸收扩充的产能。",
       "url": "https://www.fidelity.com/news/article/us-markets/202612170643RTRSNEWSCOMBINED_L3N47S0SG_1",
       "urls": [
         "https://www.fidelity.com/news/article/us-markets/202612170643RTRSNEWSCOMBINED_L3N47S0SG_1"
+      ]
+    },
+    "ai": {
+      "en": "Accenture’s larger bookings could support revenue from deploying AI and modernizing clients’ systems if projects move into implementation. Watch consulting growth and utilization as that work ramps.",
+      "zh": "如果客户的AI部署与系统升级项目进入实施阶段，埃森哲增加的订单有望支撑收入。项目启动后关注咨询业务增速和人员利用率。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
       ]
     }
   },
