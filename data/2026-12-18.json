@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-18",
+  "summary": {
+    "en": "US equity futures point to a modest decline following Thursday's sharp semiconductor-led rally, as Micron's warning on export controls and China demand tempers AI optimism. The 10-year Treasury yield sits at 4.979%, reflecting persistent inflation concerns highlighted by Fed officials regarding AI-driven price pressures. Oil futures remain elevated near $80.87 for WTI as Iran expands attacks on shipping, adding a geopolitical risk premium to energy costs.",
+    "zh": "美股期货在周四半导体领涨的强劲反弹后指向小幅下跌，美光科技关于出口管制和中国需求的警告抑制了AI乐观情绪。10年期美债收益率处于4.979%，反映了美联储官员强调的AI驱动通胀压力带来的持续担忧。随着伊朗扩大对航运的袭击，WTI原油期货维持在80.87美元附近的高位，为能源成本增加了地缘政治风险溢价。"
+  },
+  "topNews": [
+    {
+      "title": {
+        "en": "US Futures Edge Lower After Chip Rally; Micron Slides on Demand Warnings",
+        "zh": "芯片股反弹后美股期货小幅走低；美光因需求警告下跌"
+      },
+      "macroRisk": {
+        "en": "A broader slowdown in AI infrastructure spending could invalidate the recent rally in tech stocks.",
+        "zh": "AI基础设施支出的更广泛放缓可能会使近期科技股的反弹失效。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Micron Technology sank 5.3% in premarket trading after flagging headwinds from US export controls, softening consumer demand in China, and stricter data center regulations. If these demand headwinds persist, memory chip suppliers may face reduced pricing power and lower utilization rates, impacting margins for the broader semiconductor sector.",
+        "zh": "美光科技在盘前交易中下跌5.3%，此前该公司指出美国出口管制、中国消费者需求疲软以及更严格的数据中心法规构成了逆风。如果这些需求逆风持续，内存芯片供应商可能面临定价权下降和利用率降低，从而影响更广泛半导体行业的利润率。"
+      },
+      "url": "https://www.fidelity.com/news/article/us-markets/202612180738RTRSNEWSCOMBINED_L3N47T0UL_1"
+    },
+    {
+      "title": {
+        "en": "Nvidia Volatility Highlights Persistent Congressional Scrutiny of AI Chip Exports",
+        "zh": "英伟达波动凸显国会持续审查AI芯片出口"
+      },
+      "macroRisk": {
+        "en": "Escalating geopolitical tensions could disrupt supply chains and increase costs for US technology firms.",
+        "zh": "地缘政治紧张局势升级可能会扰乱供应链并增加美国科技公司的成本。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Nvidia's share price hit a record $243.37 on October 6 but has since declined more than 50% from that peak amid congressional scrutiny and CEO turmoil. If regulatory uncertainty continues, US chipmakers may face higher compliance costs and restricted market access, affecting their global revenue growth.",
+        "zh": "英伟达股价在10月6日创下243.37美元的历史新高，但随后在国会审查和CEO动荡中从该峰值下跌超过50%。如果监管不确定性持续，美国芯片制造商可能面临更高的合规成本和受限的市场准入，影响其全球收入增长。"
+      },
+      "url": "https://www.fidelity.com/news/article/international/202612180641RTRSNEWSCOMBINED_L6N47R138_1"
+    },
+    {
+      "title": {
+        "en": "Fed Officials Warn AI Buildout Is Driving Demand-Side Inflation",
+        "zh": "美联储官员警告AI建设正在推动需求侧通胀"
+      },
+      "macroRisk": {
+        "en": "Persistent inflation could lead to more aggressive rate hikes, potentially slowing economic growth.",
+        "zh": "持续的通胀可能导致更激进的加息，从而可能减缓经济增长。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Chicago Fed President Austan Goolsbee stated that inflation is transitioning into overheating, with demand-driven inflation coming from AI data center build-out. If the Fed tightens policy further in response to AI-driven inflation, higher interest rates could increase borrowing costs for US businesses and consumers.",
+        "zh": "芝加哥联储主席奥斯坦·古尔斯比表示，通胀正在转变为过热，需求驱动的通胀来自AI数据中心的建设。如果美联储因AI驱动的通胀进一步收紧政策，较高的利率可能会增加美国企业和消费者的借贷成本。"
+      },
+      "url": "https://finance.yahoo.com/economy/article/the-feds-warnings-about-ai-inflation-are-getting-louder-110000813.html"
+    },
+    {
+      "title": {
+        "en": "ECB and BoJ Rate Hikes Provide Fleeting Support to Euro and Yen",
+        "zh": "欧洲央行和日本央行加息为欧元和日元提供短暂支撑"
+      },
+      "macroRisk": {
+        "en": "Divergent monetary policies could lead to currency volatility, impacting cross-border trade and investment.",
+        "zh": "不同的货币政策可能导致货币波动，影响跨境贸易和投资。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "The Bank of Japan raised interest rates to a 31-year high of 1.5%, while the ECB brought forward expectations for a peak in its deposit rate to late 2027. If the yen remains weak, Japanese exporters may benefit from lower currency costs, but US importers of Japanese goods could face higher prices.",
+        "zh": "日本央行将利率上调至31年来的最高水平1.5%，而欧洲央行将其存款利率峰值预期提前至2027年底。如果日元保持疲软，日本出口商可能受益于较低的货币成本，但美国进口日本商品的企业可能面临更高的价格。"
+      },
+      "url": "https://www.fidelity.com/news/article/international/202612172047RTRSNEWSCOMBINED_KCN3XN04Z-OUSBS_1"
+    },
+    {
+      "title": {
+        "en": "Power Upp Holdings Acquires West Texas Site for AI Data Centers",
+        "zh": "Power Upp Holdings收购西德克萨斯州场地用于AI数据中心"
+      },
+      "macroRisk": {
+        "en": "Delays in construction or regulatory hurdles could increase costs and delay the benefits for AI operators.",
+        "zh": "建设延误或监管障碍可能会增加成本并延迟AI运营商的收益。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Power Upp Holdings announced an all-cash acquisition of a West Texas site planned for up to 200 MW to power AI data centers, with the first 150 MW planned for 2028. If the project proceeds as planned, it could reduce energy costs for AI data centers in the region, enhancing their competitiveness.",
+        "zh": "Power Upp Holdings宣布以全现金方式收购西德克萨斯州的一处场地，计划用于为AI数据中心供电，容量最高达200兆瓦，首批150兆瓦计划于2028年投运。如果项目按计划进行，可能会降低该地区AI数据中心的能源成本，增强其竞争力。"
+      },
+      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612180759RTRSNEWSCOMBINED_TUA9ZXH6P_1"
+    },
+    {
+      "title": {
+        "en": "JPMorgan and BofA to Finance $21 Billion Japan-Backed US Chip Project",
+        "zh": "摩根大通和美国银行将为日本支持的210亿美元美国芯片项目融资"
+      },
+      "macroRisk": {
+        "en": "Geopolitical risks could disrupt the project's timeline and increase costs for US manufacturers.",
+        "zh": "地缘政治风险可能会扰乱项目时间表并增加美国制造商的成本。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "JPMorgan Chase and Bank of America will join JBIC in financing a project to build two semiconductor factories worth up to $21 billion in New York state. If the financing is secured, it could ease funding constraints for US chipmakers, supporting domestic manufacturing expansion.",
+        "zh": "摩根大通和美国银行将与日本国际协力银行（JBIC）共同融资，在新纽约州建设价值高达210亿美元的两座半导体工厂。如果融资到位，可能会缓解美国芯片制造商的资金约束，支持国内制造扩张。"
+      },
+      "url": "https://www.fidelity.com/news/article/us-economy/202612180043RTRSNEWSCOMBINED_KCN3XN0JV-OUSBS_1"
+    },
+    {
+      "title": {
+        "en": "Micron's $100 Billion AI Chip Bet Transforms New York's Rust Belt",
+        "zh": "美光1000亿美元AI芯片赌注改变纽约铁锈地带"
+      },
+      "macroRisk": {
+        "en": "Boom-and-bust cycles in the memory industry could lead to job losses and economic instability in the region.",
+        "zh": "内存行业的繁荣与萧条周期可能导致该地区失业和经济不稳定。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Micron has broken ground on a planned $100 billion megafab in Clay, New York, expected to create 9,000 direct jobs and 50,000 permanent jobs overall. If the project succeeds, it could revitalize the local economy and attract further investment in the region.",
+        "zh": "美光已在纽约州克莱市动工建设计划中的1000亿美元巨型晶圆厂，预计将创造9000个直接就业岗位和总共50000个永久就业岗位。如果项目成功，可能会振兴当地经济并吸引该地区进一步的投资。"
+      },
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+    },
+    {
+      "title": {
+        "en": "Oil Prices Head for Weekly Gain as Iran Expands Attacks on Shipping",
+        "zh": "伊朗扩大对航运的袭击，油价有望实现周涨幅"
+      },
+      "macroRisk": {
+        "en": "Escalating geopolitical tensions could lead to supply disruptions and higher inflation.",
+        "zh": "地缘政治紧张局势升级可能导致供应中断和更高的通胀。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Oil prices are heading for a 5% weekly gain as Iran expands attacks against vessels, with Brent crude trading near $89.17 per barrel. If the attacks continue, higher oil prices could increase transportation and production costs for US businesses.",
+        "zh": "随着伊朗扩大对船只的袭击，油价有望实现5%的周涨幅，布伦特原油交易价格接近每桶89.17美元。如果袭击持续，较高的油价可能会增加美国企业的运输和生产成本。"
+      },
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-head-weekly-gain-130715096.html"
+    }
+  ],
+  "sectorRadar": {
+    "ai": {
+      "en": "Power Upp Holdings' acquisition of a West Texas site for AI data centers highlights the growing demand for energy infrastructure. If the project proceeds, it could reduce energy costs for AI operators, but delays could increase costs. Global X Artificial Intelligence & Technology ETF 58.15 USD/share（12/17, 16:00 EST; +4.30% versus 12/16, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "Power Upp Holdings收购西德克萨斯州场地用于AI数据中心，凸显了对能源基础设施日益增长的需求。如果项目推进，可能会降低AI运营商的能源成本，但延误可能会增加成本。AIQ人工智能及科技ETF 58.15美元/份（12/17, 16:00 EST；较12/16, 16:00 EST +4.30%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "semiconductor": {
+      "en": "Nvidia's volatility and Micron's demand warnings highlight the risks of congressional scrutiny and export controls. If regulatory uncertainty continues, US chipmakers may face higher compliance costs and restricted market access. iShares Semiconductor ETF 148.78 USD/share（12/17, 16:00 EST; +8.73% versus 12/16, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "英伟达的波动和美光的需求警告凸显了国会审查和出口管制的风险。如果监管不确定性持续，美国芯片制造商可能面临更高的合规成本和受限的市场准入。SOXX半导体ETF 148.78美元/份（12/17, 16:00 EST；较12/16, 16:00 EST +8.73%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "energy": {
+      "en": "Iran's expanded attacks on shipping are pushing oil prices higher, which could increase transportation and production costs for US businesses. If the attacks continue, higher oil prices could impact consumer spending and inflation. Energy Select Sector SPDR 58.69 USD/share（12/17, 16:00 EST; +2.62% versus 12/16, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "伊朗扩大对航运的袭击正在推高油价，这可能会增加美国企业的运输和生产成本。如果袭击持续，较高的油价可能会影响消费者支出和通胀。XLE能源ETF 58.69美元/份（12/17, 16:00 EST；较12/16, 16:00 EST +2.62%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "market": {
+      "en": "S&P 500 7,196.60 points（12/17, 16:00 EST; +3.19% versus 12/16, 16:00 EST） (daily close); Nasdaq Composite 24,420.18 points（12/17, 16:00 EST; +4.14% versus 12/16, 16:00 EST） (daily close); Dow Jones Industrial Average 48,973.79 points（12/17, 16:00 EST; +2.21% versus 12/16, 16:00 EST） (daily close). Source: Yahoo Finance.",
+      "zh": "标普500 7,196.60点（12/17, 16:00 EST；较12/16, 16:00 EST +3.19%）（日收盘价）；纳斯达克综合指数 24,420.18点（12/17, 16:00 EST；较12/16, 16:00 EST +4.14%）（日收盘价）；道琼斯工业指数 48,973.79点（12/17, 16:00 EST；较12/16, 16:00 EST +2.21%）（日收盘价）。来源：Yahoo Finance。"
+    },
+    "preciousMetals": {
+      "en": "COMEX gold futures 3,658.00 USD/oz（12/18, 08:54 EST; -1.79% versus 12/17, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "COMEX黄金期货 3,658.00美元/盎司（12/18, 08:54 EST；较12/17, 16:00 EST -1.79%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "oil": {
+      "en": "WTI futures 80.87 USD/bbl（12/18, 08:54 EST; +0.32% versus 12/17, 16:00 EST）; Brent futures 87.97 USD/bbl（12/18, 08:55 EST; +0.63% versus 12/17, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "WTI原油期货 80.87美元/桶（12/18, 08:54 EST；较12/17, 16:00 EST +0.32%）；布伦特原油期货 87.97美元/桶（12/18, 08:55 EST；较12/17, 16:00 EST +0.63%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "bigTech": {
+      "en": "Nasdaq-100 ETF (QQQ) 667.39 USD/share（12/17, 16:00 EST; +4.45% versus 12/16, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "QQQ纳指100ETF 667.39美元/份（12/17, 16:00 EST；较12/16, 16:00 EST +4.45%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "ev": {
+      "en": "Global X Autonomous & Electric Vehicles ETF 27.00 USD/share（12/17, 16:00 EST; +3.73% versus 12/16, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "DRIV自动驾驶及电动车ETF 27.00美元/份（12/17, 16:00 EST；较12/16, 16:00 EST +3.73%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    }
+  },
+  "premarketFocus": {
+    "keyRisk": {
+      "en": "The final U.Mich Consumer Sentiment Index reading due after market open could provide new insights into consumer confidence, potentially impacting equity markets.",
+      "zh": "开盘后公布的密歇根大学最终消费者信心指数读数可能会提供关于消费者信心的新见解，可能影响股市。"
+    },
+    "futures": {
+      "en": "E-mini S&P 500 7,239.50 points（12/18, 08:54 EST; -0.39% versus 12/17, 16:00 EST）; E-mini Nasdaq-100 27,480.00 points（12/18, 08:54 EST; -0.79% versus 12/17, 16:00 EST）; E-mini Dow 49,341.00 points（12/18, 08:54 EST; -0.12% versus 12/17, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "标普500 E-mini期货 7,239.50点（12/18, 08:54 EST；较12/17, 16:00 EST -0.39%）；纳指100 E-mini期货 27,480.00点（12/18, 08:54 EST；较12/17, 16:00 EST -0.79%）；道指E-mini期货 49,341.00点（12/18, 08:54 EST；较12/17, 16:00 EST -0.12%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "treasury10Y": {
+      "en": "10-year Treasury yield 4.979%（12/18, 08:49 EST; +0.8 bp versus 12/17, 15:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "10年期美债收益率 4.979%（12/18, 08:49 EST；较12/17, 15:00 EST +0.8 bp）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "dxy": {
+      "en": "US Dollar Index 106.27 points（12/18, 08:54 EST; +0.22% versus 12/17, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "美元指数DXY 106.27点（12/18, 08:54 EST；较12/17, 16:00 EST +0.22%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "oil": {
+      "en": "WTI futures 80.87 USD/bbl（12/18, 08:54 EST; +0.32% versus 12/17, 16:00 EST）; Brent futures 87.97 USD/bbl（12/18, 08:55 EST; +0.63% versus 12/17, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "WTI原油期货 80.87美元/桶（12/18, 08:54 EST；较12/17, 16:00 EST +0.32%）；布伦特原油期货 87.97美元/桶（12/18, 08:55 EST；较12/17, 16:00 EST +0.63%）。来源：Yahoo Finance延时五分钟行情。"
+    }
+  },
+  "judgment": {
+    "type": "mixed",
+    "confidence": {
+      "en": "medium",
+      "zh": "中"
+    },
+    "note": {
+      "en": "The market is facing a tension between the recent semiconductor-led rally and persistent inflation concerns driven by AI buildout. The 10-year Treasury yield at 4.979% and the DXY at 106.27 suggest that inflation risks remain a key concern. The strongest conflicting signal is the decline in Nasdaq-100 futures, indicating caution among tech investors. A conditional test at the 09:30 ET cash open would be to observe if semiconductor stocks can sustain their gains despite Micron's warnings. If they fail to hold, it would weaken the thesis of a sustained tech rally.",
+      "zh": "市场正面临近期半导体领涨反弹与AI建设驱动的持续通胀担忧之间的紧张关系。10年期美债收益率4.979%和美元指数106.27表明通胀风险仍是主要关切。最强的矛盾信号是纳斯达克100期货的下跌，表明科技投资者持谨慎态度。在09:30 ET现货开盘时的条件测试是观察半导体股能否在美光警告下维持涨幅。如果未能维持，将削弱科技股持续反弹的论点。"
+    }
+  },
+  "asOf": "2026-12-18T14:00:00.477Z",
+  "sectorAnalysis": {
+    "ai": {
+      "en": "Power Upp Holdings' acquisition of a West Texas site for AI data centers highlights the growing demand for energy infrastructure. If the project proceeds, it could reduce energy costs for AI operators, but delays could increase costs.",
+      "zh": "Power Upp Holdings收购西德克萨斯州场地用于AI数据中心，凸显了对能源基础设施日益增长的需求。如果项目推进，可能会降低AI运营商的能源成本，但延误可能会增加成本。",
+      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612180759RTRSNEWSCOMBINED_TUA9ZXH6P_1",
+      "urls": [
+        "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612180759RTRSNEWSCOMBINED_TUA9ZXH6P_1"
+      ]
+    },
+    "semiconductor": {
+      "en": "Nvidia's volatility and Micron's demand warnings highlight the risks of congressional scrutiny and export controls. If regulatory uncertainty continues, US chipmakers may face higher compliance costs and restricted market access.",
+      "zh": "英伟达的波动和美光的需求警告凸显了国会审查和出口管制的风险。如果监管不确定性持续，美国芯片制造商可能面临更高的合规成本和受限的市场准入。",
+      "url": "https://www.fidelity.com/news/article/international/202612180641RTRSNEWSCOMBINED_L6N47R138_1",
+      "urls": [
+        "https://www.fidelity.com/news/article/international/202612180641RTRSNEWSCOMBINED_L6N47R138_1",
+        "https://www.fidelity.com/news/article/us-markets/202612180738RTRSNEWSCOMBINED_L3N47T0UL_1"
+      ]
+    },
+    "energy": {
+      "en": "Iran's expanded attacks on shipping are pushing oil prices higher, which could increase transportation and production costs for US businesses. If the attacks continue, higher oil prices could impact consumer spending and inflation.",
+      "zh": "伊朗扩大对航运的袭击正在推高油价，这可能会增加美国企业的运输和生产成本。如果袭击持续，较高的油价可能会影响消费者支出和通胀。",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-head-weekly-gain-130715096.html",
+      "urls": [
+        "https://finance.yahoo.com/energy/articles/oil-prices-head-weekly-gain-130715096.html"
+      ]
+    }
+  },
+  "marketData": {
+    "asOf": "2026-12-18T14:00:00.477Z",
+    "provider": "Yahoo Finance",
+    "interval": "5m",
+    "quotes": [
+      {
+        "id": "ai",
+        "symbol": "AIQ",
+        "price": 58.15,
+        "observedAt": "2026-12-17T21:00:00.000Z",
+        "reference": {
+          "price": 55.75,
+          "observedAt": "2026-12-16T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/AIQ?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-17T21:00:01.000Z"
+      },
+      {
+        "id": "brent",
+        "symbol": "BZ=F",
+        "price": 87.97000122070312,
+        "barStart": "2026-12-18T13:50:00.000Z",
+        "observedAt": "2026-12-18T13:55:00.000Z",
+        "reference": {
+          "price": 87.41999816894531,
+          "observedAt": "2026-12-17T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "dow",
+        "symbol": "^DJI",
+        "price": 48973.79,
+        "observedAt": "2026-12-17T21:00:00.000Z",
+        "reference": {
+          "price": 47916.4,
+          "observedAt": "2026-12-16T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-17T22:04:58.000Z"
+      },
+      {
+        "id": "dxy",
+        "symbol": "DX-Y.NYB",
+        "price": 106.26799774169922,
+        "barStart": "2026-12-18T13:49:59.000Z",
+        "observedAt": "2026-12-18T13:54:59.000Z",
+        "reference": {
+          "price": 106.03900146484375,
+          "observedAt": "2026-12-17T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "energy",
+        "symbol": "XLE",
+        "price": 58.69,
+        "observedAt": "2026-12-17T21:00:00.000Z",
+        "reference": {
+          "price": 57.19,
+          "observedAt": "2026-12-16T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-17T21:00:00.000Z"
+      },
+      {
+        "id": "es",
+        "symbol": "ES=F",
+        "price": 7239.5,
+        "barStart": "2026-12-18T13:49:59.000Z",
+        "observedAt": "2026-12-18T13:54:59.000Z",
+        "reference": {
+          "price": 7267.75,
+          "observedAt": "2026-12-17T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/ES%3DF?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "ev",
+        "symbol": "DRIV",
+        "price": 27,
+        "observedAt": "2026-12-17T21:00:00.000Z",
+        "reference": {
+          "price": 26.03,
+          "observedAt": "2026-12-16T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/DRIV?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-17T21:00:01.000Z"
+      },
+      {
+        "id": "gold",
+        "symbol": "GC=F",
+        "price": 3658,
+        "barStart": "2026-12-18T13:49:58.000Z",
+        "observedAt": "2026-12-18T13:54:58.000Z",
+        "reference": {
+          "price": 3724.699951171875,
+          "observedAt": "2026-12-17T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "nasdaq",
+        "symbol": "^IXIC",
+        "price": 24420.176,
+        "observedAt": "2026-12-17T21:00:00.000Z",
+        "reference": {
+          "price": 23448.498,
+          "observedAt": "2026-12-16T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-17T22:15:59.000Z"
+      },
+      {
+        "id": "nq",
+        "symbol": "NQ=F",
+        "price": 27480,
+        "barStart": "2026-12-18T13:49:59.000Z",
+        "observedAt": "2026-12-18T13:54:59.000Z",
+        "reference": {
+          "price": 27697.5,
+          "observedAt": "2026-12-17T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "semi",
+        "symbol": "SOXX",
+        "price": 148.78,
+        "observedAt": "2026-12-17T21:00:00.000Z",
+        "reference": {
+          "price": 136.84,
+          "observedAt": "2026-12-16T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-17T21:00:00.000Z"
+      },
+      {
+        "id": "spx",
+        "symbol": "^GSPC",
+        "price": 7196.6,
+        "observedAt": "2026-12-17T21:00:00.000Z",
+        "reference": {
+          "price": 6974.08,
+          "observedAt": "2026-12-16T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-17T22:04:54.000Z"
+      },
+      {
+        "id": "tech",
+        "symbol": "QQQ",
+        "price": 667.39,
+        "observedAt": "2026-12-17T21:00:00.000Z",
+        "reference": {
+          "price": 638.94,
+          "observedAt": "2026-12-16T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-17T21:00:00.000Z"
+      },
+      {
+        "id": "tnx",
+        "symbol": "^TNX",
+        "price": 4.979000091552734,
+        "barStart": "2026-12-18T13:44:54.000Z",
+        "observedAt": "2026-12-18T13:49:54.000Z",
+        "reference": {
+          "price": 4.970999717712402,
+          "observedAt": "2026-12-17T20:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "wti",
+        "symbol": "CL=F",
+        "price": 80.87000274658203,
+        "barStart": "2026-12-18T13:49:57.000Z",
+        "observedAt": "2026-12-18T13:54:57.000Z",
+        "reference": {
+          "price": 80.61000061035156,
+          "observedAt": "2026-12-17T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "ym",
+        "symbol": "YM=F",
+        "price": 49341,
+        "barStart": "2026-12-18T13:49:58.000Z",
+        "observedAt": "2026-12-18T13:54:58.000Z",
+        "reference": {
+          "price": 49400,
+          "observedAt": "2026-12-17T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/YM%3DF?interval=5m&period1=1797368400&period2=1797602400&includePrePost=true&events=splits",
+        "delayed": true
+      }
+    ]
+  }
+}
