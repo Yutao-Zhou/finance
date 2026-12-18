@@ -1,159 +1,160 @@
 {
   "date": "2026-12-18",
+  "asOf": "2026-12-18T14:00:00.477Z",
   "summary": {
-    "en": "US equity futures point to a modest decline following Thursday's sharp semiconductor-led rally, as Micron's warning on export controls and China demand tempers AI optimism. The 10-year Treasury yield sits at 4.979%, reflecting persistent inflation concerns highlighted by Fed officials regarding AI-driven price pressures. Oil futures remain elevated near $80.87 for WTI as Iran expands attacks on shipping, adding a geopolitical risk premium to energy costs.",
-    "zh": "美股期货在周四半导体领涨的强劲反弹后指向小幅下跌，美光科技关于出口管制和中国需求的警告抑制了AI乐观情绪。10年期美债收益率处于4.979%，反映了美联储官员强调的AI驱动通胀压力带来的持续担忧。随着伊朗扩大对航运的袭击，WTI原油期货维持在80.87美元附近的高位，为能源成本增加了地缘政治风险溢价。"
+    "en": "At the premarket snapshot, Nasdaq-100 futures fell 0.79%, S&P 500 futures fell 0.39%, and Dow futures fell 0.12% against their own reference prices. Micron reported record fiscal first-quarter revenue, while Nike sales fell 11%. The Bank of Japan raised its policy rate to 1.5%, and the 08:30 ET release showed the US third-quarter current-account deficit widening to $361.4 billion.",
+    "zh": "盘前截点，纳指100、标普500和道指期货较各自参考价分别下跌0.79%、0.39%和0.12%。美光第一财季营收创纪录，耐克营收同比下滑11%。日本央行将政策利率上调至1.5%，美东08:30公布的数据显示美国第三季度经常账户逆差扩大至3614亿美元。"
   },
   "topNews": [
     {
       "title": {
-        "en": "US Futures Edge Lower After Chip Rally; Micron Slides on Demand Warnings",
-        "zh": "芯片股反弹后美股期货小幅走低；美光因需求警告下跌"
+        "en": "US index futures retreat as quarterly derivatives expiration approaches",
+        "zh": "季度衍生品到期在即，美股股指期货回落"
       },
       "macroRisk": {
-        "en": "A broader slowdown in AI infrastructure spending could invalidate the recent rally in tech stocks.",
-        "zh": "AI基础设施支出的更广泛放缓可能会使近期科技股的反弹失效。"
+        "en": "Thin liquidity around expiration could exaggerate price changes and make an early index move less informative.",
+        "zh": "合约到期附近的流动性不足可能放大价格波动，降低早盘指数走势的信息含量。"
       },
       "bullish": [],
       "bearish": [],
       "impact": {
-        "en": "Micron Technology sank 5.3% in premarket trading after flagging headwinds from US export controls, softening consumer demand in China, and stricter data center regulations. If these demand headwinds persist, memory chip suppliers may face reduced pricing power and lower utilization rates, impacting margins for the broader semiconductor sector.",
-        "zh": "美光科技在盘前交易中下跌5.3%，此前该公司指出美国出口管制、中国消费者需求疲软以及更严格的数据中心法规构成了逆风。如果这些需求逆风持续，内存芯片供应商可能面临定价权下降和利用率降低，从而影响更广泛半导体行业的利润率。"
+        "en": "Thursday’s semiconductor rally sent the Nasdaq Composite up 4.14% at the close, while Friday’s three US index futures were lower at the frozen snapshot. Quarterly options and futures expiration could amplify short-term moves as hedges are adjusted. How semiconductor shares and the wider cash market trade after those flows pass will help distinguish positioning from a change in earnings expectations.",
+        "zh": "周四半导体股反弹，纳斯达克综合指数收盘上涨4.14%；周五盘前截点三大美股股指期货下跌。季度期权和期货集中到期，调整对冲仓位可能放大短期价格波动。相关资金流过后观察半导体股及其他现货板块，可帮助区分仓位调整与盈利预期变化。"
       },
       "url": "https://www.fidelity.com/news/article/us-markets/202612180738RTRSNEWSCOMBINED_L3N47T0UL_1"
     },
     {
-      "title": {
-        "en": "Nvidia Volatility Highlights Persistent Congressional Scrutiny of AI Chip Exports",
-        "zh": "英伟达波动凸显国会持续审查AI芯片出口"
-      },
-      "macroRisk": {
-        "en": "Escalating geopolitical tensions could disrupt supply chains and increase costs for US technology firms.",
-        "zh": "地缘政治紧张局势升级可能会扰乱供应链并增加美国科技公司的成本。"
-      },
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
       "bullish": [],
       "bearish": [],
-      "impact": {
-        "en": "Nvidia's share price hit a record $243.37 on October 6 but has since declined more than 50% from that peak amid congressional scrutiny and CEO turmoil. If regulatory uncertainty continues, US chipmakers may face higher compliance costs and restricted market access, affecting their global revenue growth.",
-        "zh": "英伟达股价在10月6日创下243.37美元的历史新高，但随后在国会审查和CEO动荡中从该峰值下跌超过50%。如果监管不确定性持续，美国芯片制造商可能面临更高的合规成本和受限的市场准入，影响其全球收入增长。"
+      "title": {
+        "en": "Micron posts $63.61 billion in first-quarter sales and guides to $68 billion",
+        "zh": "美光第一财季营收636.1亿美元，指引下一季度680亿美元"
       },
-      "url": "https://www.fidelity.com/news/article/international/202612180641RTRSNEWSCOMBINED_L6N47R138_1"
+      "impact": {
+        "en": "Micron reported fiscal first-quarter revenue of $63.61 billion, compared with $13.64 billion a year earlier, and guided to $68 billion plus or minus $1.5 billion for fiscal Q2. Sustained memory orders could support its earnings and factory utilization, while uneven end-market demand may affect the product mix. The next test is whether its approximately 87% gross-margin outlook materializes.",
+        "zh": "美光第一财季营收636.1亿美元，上年同期为136.4亿美元；预计第二财季营收680亿美元，上下浮动15亿美元。存储芯片订单若能持续，将有望支撑盈利和产能利用率，终端需求分化则可能影响产品组合。接下来要看约87%的毛利率指引能否兑现。"
+      },
+      "macroRisk": {
+        "en": "If memory supply grows faster than orders, high selling prices and margins may become harder to maintain.",
+        "zh": "如果存储芯片供应增速快于订单，高售价和利润率可能更难维持。"
+      }
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "bullish": [],
+      "bearish": [],
+      "title": {
+        "en": "Nike fiscal second-quarter revenue falls 11% as its turnaround continues",
+        "zh": "耐克第二财季营收同比下降11%，业务调整仍在继续"
+      },
+      "impact": {
+        "en": "Nike reported $11.0 billion in fiscal second-quarter revenue, down 11% year over year, and operating income fell 18%. Gross margin nevertheless rose 20 basis points to 40.8%. If wholesale demand stabilizes alongside the cost improvements, Nike’s operating profit could recover; the pace of full-price sales and inventory turnover will help test that.",
+        "zh": "耐克第二财季营收110亿美元，同比下降11%，营业利润下降18%。同期毛利率上升20个基点至40.8%。如果改善成本的同时批发需求趋稳，营业利润有望修复；正价销售和库存周转速度是后续观察指标。"
+      },
+      "macroRisk": {
+        "en": "Heavy discounts to clear inventory could weaken the benefit of lower product costs.",
+        "zh": "为消化库存而大幅促销，可能削弱产品成本下降带来的收益。"
+      }
+    },
+    {
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "bullish": [],
+      "bearish": [],
+      "title": {
+        "en": "US current-account deficit widens to $361.4 billion in Q3",
+        "zh": "美国第三季度经常账户逆差扩大至3614亿美元"
+      },
+      "impact": {
+        "en": "The BEA put the third-quarter current-account deficit at $361.4 billion, compared with the revised $260.0 billion in Q2, mostly because the goods deficit widened. Persistent strength in imports alongside weaker goods exports could pressure volumes for US manufacturers competing in those markets. Subsequent domestic orders and export volumes will show whether that pressure persists.",
+        "zh": "美国经济分析局公布，第三季度经常账户逆差为3614亿美元，第二季度修订后为2600亿美元，扩大主要来自货物贸易逆差。如果进口持续强势而货物出口偏弱，参与这些市场竞争的美国制造商销量可能承压。后续国内订单和出口量可检验压力能否持续。"
+      },
+      "macroRisk": {
+        "en": "The deficit is based on nominal cross-border flows. Price changes could obscure the underlying movement in physical volumes.",
+        "zh": "经常账户逆差基于名义跨境收支，价格变化可能掩盖实际贸易量的变化。"
+      }
     },
     {
       "title": {
-        "en": "Fed Officials Warn AI Buildout Is Driving Demand-Side Inflation",
-        "zh": "美联储官员警告AI建设正在推动需求侧通胀"
+        "en": "Bank of Japan increases its policy rate to 1.5%",
+        "zh": "日本央行将政策利率上调至1.5%"
       },
       "macroRisk": {
-        "en": "Persistent inflation could lead to more aggressive rate hikes, potentially slowing economic growth.",
-        "zh": "持续的通胀可能导致更激进的加息，从而可能减缓经济增长。"
+        "en": "A rapid yen appreciation could raise the cost of unwinding yen-funded positions for borrowers with mismatched currencies.",
+        "zh": "如果日元快速升值，存在币种错配的日元融资投资者平仓成本可能上升。"
       },
       "bullish": [],
       "bearish": [],
       "impact": {
-        "en": "Chicago Fed President Austan Goolsbee stated that inflation is transitioning into overheating, with demand-driven inflation coming from AI data center build-out. If the Fed tightens policy further in response to AI-driven inflation, higher interest rates could increase borrowing costs for US businesses and consumers.",
-        "zh": "芝加哥联储主席奥斯坦·古尔斯比表示，通胀正在转变为过热，需求驱动的通胀来自AI数据中心的建设。如果美联储因AI驱动的通胀进一步收紧政策，较高的利率可能会增加美国企业和消费者的借贷成本。"
-      },
-      "url": "https://finance.yahoo.com/economy/article/the-feds-warnings-about-ai-inflation-are-getting-louder-110000813.html"
-    },
-    {
-      "title": {
-        "en": "ECB and BoJ Rate Hikes Provide Fleeting Support to Euro and Yen",
-        "zh": "欧洲央行和日本央行加息为欧元和日元提供短暂支撑"
-      },
-      "macroRisk": {
-        "en": "Divergent monetary policies could lead to currency volatility, impacting cross-border trade and investment.",
-        "zh": "不同的货币政策可能导致货币波动，影响跨境贸易和投资。"
-      },
-      "bullish": [],
-      "bearish": [],
-      "impact": {
-        "en": "The Bank of Japan raised interest rates to a 31-year high of 1.5%, while the ECB brought forward expectations for a peak in its deposit rate to late 2027. If the yen remains weak, Japanese exporters may benefit from lower currency costs, but US importers of Japanese goods could face higher prices.",
-        "zh": "日本央行将利率上调至31年来的最高水平1.5%，而欧洲央行将其存款利率峰值预期提前至2027年底。如果日元保持疲软，日本出口商可能受益于较低的货币成本，但美国进口日本商品的企业可能面临更高的价格。"
+        "en": "The Bank of Japan raised its policy rate to a 31-year high of 1.5%. If funding in yen becomes more expensive, leveraged investors holding US equities or bonds could reduce exposure, making liquidity less reliable. Follow the yen and US long-term yields to see whether a funding adjustment is spreading into US assets.",
+        "zh": "日本央行将政策利率上调至31年来高位1.5%。如果日元融资成本进一步上升，持有美股或美债的杠杆投资者可能减少敞口，市场流动性也可能受影响。观察日元和美国长期国债收益率，判断融资调整是否扩散到美国资产。"
       },
       "url": "https://www.fidelity.com/news/article/international/202612172047RTRSNEWSCOMBINED_KCN3XN04Z-OUSBS_1"
     },
     {
       "title": {
-        "en": "Power Upp Holdings Acquires West Texas Site for AI Data Centers",
-        "zh": "Power Upp Holdings收购西德克萨斯州场地用于AI数据中心"
+        "en": "US banks join $412 million initial financing for Japan-backed chip project",
+        "zh": "美国两大银行参与日本支持的芯片项目首轮4.12亿美元融资"
       },
       "macroRisk": {
-        "en": "Delays in construction or regulatory hurdles could increase costs and delay the benefits for AI operators.",
-        "zh": "建设延误或监管障碍可能会增加成本并延迟AI运营商的收益。"
+        "en": "Later financing rounds could be delayed if lenders face higher long-dated dollar funding costs.",
+        "zh": "如果贷款机构的长期美元融资成本上升，后续融资轮次可能推迟。"
       },
       "bullish": [],
       "bearish": [],
       "impact": {
-        "en": "Power Upp Holdings announced an all-cash acquisition of a West Texas site planned for up to 200 MW to power AI data centers, with the first 150 MW planned for 2028. If the project proceeds as planned, it could reduce energy costs for AI data centers in the region, enhancing their competitiveness.",
-        "zh": "Power Upp Holdings宣布以全现金方式收购西德克萨斯州的一处场地，计划用于为AI数据中心供电，容量最高达200兆瓦，首批150兆瓦计划于2028年投运。如果项目按计划进行，可能会降低该地区AI数据中心的能源成本，增强其竞争力。"
-      },
-      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612180759RTRSNEWSCOMBINED_TUA9ZXH6P_1"
-    },
-    {
-      "title": {
-        "en": "JPMorgan and BofA to Finance $21 Billion Japan-Backed US Chip Project",
-        "zh": "摩根大通和美国银行将为日本支持的210亿美元美国芯片项目融资"
-      },
-      "macroRisk": {
-        "en": "Geopolitical risks could disrupt the project's timeline and increase costs for US manufacturers.",
-        "zh": "地缘政治风险可能会扰乱项目时间表并增加美国制造商的成本。"
-      },
-      "bullish": [],
-      "bearish": [],
-      "impact": {
-        "en": "JPMorgan Chase and Bank of America will join JBIC in financing a project to build two semiconductor factories worth up to $21 billion in New York state. If the financing is secured, it could ease funding constraints for US chipmakers, supporting domestic manufacturing expansion.",
-        "zh": "摩根大通和美国银行将与日本国际协力银行（JBIC）共同融资，在新纽约州建设价值高达210亿美元的两座半导体工厂。如果融资到位，可能会缓解美国芯片制造商的资金约束，支持国内制造扩张。"
+        "en": "JPMorgan and Bank of America will join Japan’s JBIC in an initial $412 million financing for two GlobalFoundries-operated New York fabs in a project worth up to $21 billion. Japan’s export insurance covers the US banks’ portions, which could help lower the barrier to dollar funding. The eventual manufacturing expansion depends on subsequent financing and construction milestones.",
+        "zh": "摩根大通和美国银行将与日本国际协力银行共同参与首轮4.12亿美元融资，用于纽约州两座由格芯运营的晶圆厂，项目总值最高210亿美元。日本出口保险机构为美国银行的融资份额提供担保，有望降低美元融资障碍。最终制造产能的扩张仍取决于后续融资和建设进度。"
       },
       "url": "https://www.fidelity.com/news/article/us-economy/202612180043RTRSNEWSCOMBINED_KCN3XN0JV-OUSBS_1"
     },
     {
-      "title": {
-        "en": "Micron's $100 Billion AI Chip Bet Transforms New York's Rust Belt",
-        "zh": "美光1000亿美元AI芯片赌注改变纽约铁锈地带"
-      },
-      "macroRisk": {
-        "en": "Boom-and-bust cycles in the memory industry could lead to job losses and economic instability in the region.",
-        "zh": "内存行业的繁荣与萧条周期可能导致该地区失业和经济不稳定。"
-      },
+      "url": "https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=922643",
       "bullish": [],
       "bearish": [],
-      "impact": {
-        "en": "Micron has broken ground on a planned $100 billion megafab in Clay, New York, expected to create 9,000 direct jobs and 50,000 permanent jobs overall. If the project succeeds, it could revitalize the local economy and attract further investment in the region.",
-        "zh": "美光已在纽约州克莱市动工建设计划中的1000亿美元巨型晶圆厂，预计将创造9000个直接就业岗位和总共50000个永久就业岗位。如果项目成功，可能会振兴当地经济并吸引该地区进一步的投资。"
+      "title": {
+        "en": "FDA approves Novo Nordisk’s Glemway weight-management therapy",
+        "zh": "FDA批准诺和诺德体重管理药物Glemway"
       },
-      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+      "impact": {
+        "en": "The FDA approved Novo Nordisk’s combination of semaglutide and cagrilintide under the Glemway brand on December 17, and the company expects US availability in early January. That launch could sharpen commercial competition with obesity-drug makers including Eli Lilly. Formulary coverage, net prices and the pace of prescriptions will determine how much sales move between the competing products.",
+        "zh": "FDA于12月17日批准诺和诺德将司美格鲁肽与卡格列肽组合的Glemway药物，公司预计次年1月初在美国供应。上市可能加剧与礼来等减重药厂商的商业竞争。医保用药目录覆盖、实际净售价及处方增长速度将决定不同产品之间销售额转移多少。"
+      },
+      "macroRisk": {
+        "en": "If payer coverage or distribution is limited at launch, near-term sales growth could fall short of market expectations.",
+        "zh": "如果上市初期支付方覆盖或分销受限，短期销售增长可能低于市场预期。"
+      }
     },
     {
       "title": {
-        "en": "Oil Prices Head for Weekly Gain as Iran Expands Attacks on Shipping",
-        "zh": "伊朗扩大对航运的袭击，油价有望实现周涨幅"
+        "en": "Iran expands tanker attacks beyond the Strait of Hormuz",
+        "zh": "伊朗将油轮袭击范围扩大至霍尔木兹海峡以外"
       },
       "macroRisk": {
-        "en": "Escalating geopolitical tensions could lead to supply disruptions and higher inflation.",
-        "zh": "地缘政治紧张局势升级可能导致供应中断和更高的通胀。"
+        "en": "Changes to shipping access or security arrangements could quickly change the cost of crude delivery.",
+        "zh": "航道通行或安全安排的变化可能迅速改变原油交付成本。"
       },
       "bullish": [],
       "bearish": [],
       "impact": {
-        "en": "Oil prices are heading for a 5% weekly gain as Iran expands attacks against vessels, with Brent crude trading near $89.17 per barrel. If the attacks continue, higher oil prices could increase transportation and production costs for US businesses.",
-        "zh": "随着伊朗扩大对船只的袭击，油价有望实现5%的周涨幅，布伦特原油交易价格接近每桶89.17美元。如果袭击持续，较高的油价可能会增加美国企业的运输和生产成本。"
+        "en": "Reporting identified strikes against at least eight tankers across the Middle East on Thursday, including near oil infrastructure outside the Strait of Hormuz. Persistent shipping disruption could increase insurance and transport expenses for US refiners and fuel buyers. Monitor tanker availability and delivery times to distinguish a temporary freight shock from a sustained supply constraint.",
+        "zh": "报道显示，周四中东地区至少八艘油轮受到袭击，包括霍尔木兹海峡以外的石油基础设施附近。如果航运中断持续，美国炼油企业和燃油采购者的保险与运输费用可能上升。油轮可用性和交货时间可用来区分短时运费冲击与长期供应约束。"
       },
       "url": "https://finance.yahoo.com/energy/articles/oil-prices-head-weekly-gain-130715096.html"
     }
   ],
   "sectorRadar": {
-    "ai": {
-      "en": "Power Upp Holdings' acquisition of a West Texas site for AI data centers highlights the growing demand for energy infrastructure. If the project proceeds, it could reduce energy costs for AI operators, but delays could increase costs. Global X Artificial Intelligence & Technology ETF 58.15 USD/share（12/17, 16:00 EST; +4.30% versus 12/16, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "Power Upp Holdings收购西德克萨斯州场地用于AI数据中心，凸显了对能源基础设施日益增长的需求。如果项目推进，可能会降低AI运营商的能源成本，但延误可能会增加成本。AIQ人工智能及科技ETF 58.15美元/份（12/17, 16:00 EST；较12/16, 16:00 EST +4.30%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
-    },
     "semiconductor": {
-      "en": "Nvidia's volatility and Micron's demand warnings highlight the risks of congressional scrutiny and export controls. If regulatory uncertainty continues, US chipmakers may face higher compliance costs and restricted market access. iShares Semiconductor ETF 148.78 USD/share（12/17, 16:00 EST; +8.73% versus 12/16, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "英伟达的波动和美光的需求警告凸显了国会审查和出口管制的风险。如果监管不确定性持续，美国芯片制造商可能面临更高的合规成本和受限的市场准入。SOXX半导体ETF 148.78美元/份（12/17, 16:00 EST；较12/16, 16:00 EST +8.73%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+      "en": "The first financing for the GlobalFoundries fab project helps fund a staged US capacity build. Equipment and materials suppliers could benefit when later capital is committed and construction orders are placed. iShares Semiconductor ETF 148.78 USD/share（12/17, 16:00 EST; +8.73% versus 12/16, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "格芯晶圆厂项目的首轮融资有助于分阶段扩充美国制造产能。后续资本落实、施工和设备订单下达时，设备及材料供应商可能受益。SOXX半导体ETF 148.78美元/份（12/17, 16:00 EST；较12/16, 16:00 EST +8.73%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "ai": {
+      "en": "Micron’s cloud memory business generated $20.9 billion in quarterly revenue. If hyperscalers are paying high component prices, watch the economics of deployed computing capacity and their ability to monetize that spending. Global X Artificial Intelligence & Technology ETF 58.15 USD/share（12/17, 16:00 EST; +4.30% versus 12/16, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "美光云端存储业务当季营收209亿美元。如果大型云计算厂商采购部件的成本偏高，关注已部署算力的经济回报及相关支出转化为收入的能力。AIQ人工智能及科技ETF 58.15美元/份（12/17, 16:00 EST；较12/16, 16:00 EST +4.30%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
     },
     "energy": {
-      "en": "Iran's expanded attacks on shipping are pushing oil prices higher, which could increase transportation and production costs for US businesses. If the attacks continue, higher oil prices could impact consumer spending and inflation. Energy Select Sector SPDR 58.69 USD/share（12/17, 16:00 EST; +2.62% versus 12/16, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "伊朗扩大对航运的袭击正在推高油价，这可能会增加美国企业的运输和生产成本。如果袭击持续，较高的油价可能会影响消费者支出和通胀。XLE能源ETF 58.69美元/份（12/17, 16:00 EST；较12/16, 16:00 EST +2.62%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+      "en": "Disruption beyond Hormuz could keep seaborne crude delivery costs elevated. US upstream firms may earn more if realized prices rise, while refiners face feedstock and freight costs; monitor refinery spreads. Energy Select Sector SPDR 58.69 USD/share（12/17, 16:00 EST; +2.62% versus 12/16, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "霍尔木兹海峡以外的航运中断可能使海运原油交付成本保持高位。如果实际售价上升，美国上游石油企业可能增加收益，炼油企业则面对原料和运费成本；关注炼油价差。XLE能源ETF 58.69美元/份（12/17, 16:00 EST；较12/16, 16:00 EST +2.62%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
     },
     "market": {
       "en": "S&P 500 7,196.60 points（12/17, 16:00 EST; +3.19% versus 12/16, 16:00 EST） (daily close); Nasdaq Composite 24,420.18 points（12/17, 16:00 EST; +4.14% versus 12/16, 16:00 EST） (daily close); Dow Jones Industrial Average 48,973.79 points（12/17, 16:00 EST; +2.21% versus 12/16, 16:00 EST） (daily close). Source: Yahoo Finance.",
@@ -178,8 +179,8 @@
   },
   "premarketFocus": {
     "keyRisk": {
-      "en": "The final U.Mich Consumer Sentiment Index reading due after market open could provide new insights into consumer confidence, potentially impacting equity markets.",
-      "zh": "开盘后公布的密歇根大学最终消费者信心指数读数可能会提供关于消费者信心的新见解，可能影响股市。"
+      "en": "The University of Michigan’s final consumer sentiment reading is due after the open. If households become more cautious, discretionary retailers could need more promotions to sustain sales; monitor the reading and its inflation-expectations component.",
+      "zh": "密歇根大学消费者信心终值将于开盘后公布。如果家庭消费趋于谨慎，可选消费零售商可能需要更多促销才能维持销量；关注实际读数和其中的通胀预期指标。"
     },
     "futures": {
       "en": "E-mini S&P 500 7,239.50 points（12/18, 08:54 EST; -0.39% versus 12/17, 16:00 EST）; E-mini Nasdaq-100 27,480.00 points（12/18, 08:54 EST; -0.79% versus 12/17, 16:00 EST）; E-mini Dow 49,341.00 points（12/18, 08:54 EST; -0.12% versus 12/17, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
@@ -205,35 +206,33 @@
       "zh": "中"
     },
     "note": {
-      "en": "The market is facing a tension between the recent semiconductor-led rally and persistent inflation concerns driven by AI buildout. The 10-year Treasury yield at 4.979% and the DXY at 106.27 suggest that inflation risks remain a key concern. The strongest conflicting signal is the decline in Nasdaq-100 futures, indicating caution among tech investors. A conditional test at the 09:30 ET cash open would be to observe if semiconductor stocks can sustain their gains despite Micron's warnings. If they fail to hold, it would weaken the thesis of a sustained tech rally.",
-      "zh": "市场正面临近期半导体领涨反弹与AI建设驱动的持续通胀担忧之间的紧张关系。10年期美债收益率4.979%和美元指数106.27表明通胀风险仍是主要关切。最强的矛盾信号是纳斯达克100期货的下跌，表明科技投资者持谨慎态度。在09:30 ET现货开盘时的条件测试是观察半导体股能否在美光警告下维持涨幅。如果未能维持，将削弱科技股持续反弹的论点。"
+      "en": "Nasdaq-100 futures were down 0.79%, compared with a 0.12% decline in Dow futures, and the 10-year Treasury yield rose 0.8 basis points. The extension of high financing costs may help explain the sensitivity of technology valuations after Micron’s strong results. Alternatively, quarterly derivatives expiration could be magnifying a temporary repricing. If chip shares recover and equity market breadth improves after the 09:30 ET open while yields remain near their premarket reading, the temporary-flow explanation gains support. If weakness extends from chips to other long-duration stocks, the valuation concern is more persuasive.",
+      "zh": "纳指100期货下跌0.79%，道指期货下跌0.12%，10年期美债收益率上升0.8个基点。融资成本持续高位可能解释美光业绩强劲之后科技股估值为何仍较敏感。另一种解释是季度衍生品到期放大了短时重新定价。如果美东09:30开盘后半导体股回升、市场上涨家数增加，同时收益率仍在盘前水平附近，就更支持短期资金流的解释。如果跌势从芯片股扩散到其他久期较长的股票，则更支持估值压力的判断。"
     }
   },
-  "asOf": "2026-12-18T14:00:00.477Z",
   "sectorAnalysis": {
-    "ai": {
-      "en": "Power Upp Holdings' acquisition of a West Texas site for AI data centers highlights the growing demand for energy infrastructure. If the project proceeds, it could reduce energy costs for AI operators, but delays could increase costs.",
-      "zh": "Power Upp Holdings收购西德克萨斯州场地用于AI数据中心，凸显了对能源基础设施日益增长的需求。如果项目推进，可能会降低AI运营商的能源成本，但延误可能会增加成本。",
-      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612180759RTRSNEWSCOMBINED_TUA9ZXH6P_1",
-      "urls": [
-        "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612180759RTRSNEWSCOMBINED_TUA9ZXH6P_1"
-      ]
-    },
     "semiconductor": {
-      "en": "Nvidia's volatility and Micron's demand warnings highlight the risks of congressional scrutiny and export controls. If regulatory uncertainty continues, US chipmakers may face higher compliance costs and restricted market access.",
-      "zh": "英伟达的波动和美光的需求警告凸显了国会审查和出口管制的风险。如果监管不确定性持续，美国芯片制造商可能面临更高的合规成本和受限的市场准入。",
-      "url": "https://www.fidelity.com/news/article/international/202612180641RTRSNEWSCOMBINED_L6N47R138_1",
+      "en": "The first financing for the GlobalFoundries fab project helps fund a staged US capacity build. Equipment and materials suppliers could benefit when later capital is committed and construction orders are placed.",
+      "zh": "格芯晶圆厂项目的首轮融资有助于分阶段扩充美国制造产能。后续资本落实、施工和设备订单下达时，设备及材料供应商可能受益。",
+      "url": "https://www.fidelity.com/news/article/us-economy/202612180043RTRSNEWSCOMBINED_KCN3XN0JV-OUSBS_1",
       "urls": [
-        "https://www.fidelity.com/news/article/international/202612180641RTRSNEWSCOMBINED_L6N47R138_1",
-        "https://www.fidelity.com/news/article/us-markets/202612180738RTRSNEWSCOMBINED_L3N47T0UL_1"
+        "https://www.fidelity.com/news/article/us-economy/202612180043RTRSNEWSCOMBINED_KCN3XN0JV-OUSBS_1"
       ]
     },
     "energy": {
-      "en": "Iran's expanded attacks on shipping are pushing oil prices higher, which could increase transportation and production costs for US businesses. If the attacks continue, higher oil prices could impact consumer spending and inflation.",
-      "zh": "伊朗扩大对航运的袭击正在推高油价，这可能会增加美国企业的运输和生产成本。如果袭击持续，较高的油价可能会影响消费者支出和通胀。",
+      "en": "Disruption beyond Hormuz could keep seaborne crude delivery costs elevated. US upstream firms may earn more if realized prices rise, while refiners face feedstock and freight costs; monitor refinery spreads.",
+      "zh": "霍尔木兹海峡以外的航运中断可能使海运原油交付成本保持高位。如果实际售价上升，美国上游石油企业可能增加收益，炼油企业则面对原料和运费成本；关注炼油价差。",
       "url": "https://finance.yahoo.com/energy/articles/oil-prices-head-weekly-gain-130715096.html",
       "urls": [
         "https://finance.yahoo.com/energy/articles/oil-prices-head-weekly-gain-130715096.html"
+      ]
+    },
+    "ai": {
+      "en": "Micron’s cloud memory business generated $20.9 billion in quarterly revenue. If hyperscalers are paying high component prices, watch the economics of deployed computing capacity and their ability to monetize that spending.",
+      "zh": "美光云端存储业务当季营收209亿美元。如果大型云计算厂商采购部件的成本偏高，关注已部署算力的经济回报及相关支出转化为收入的能力。",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
       ]
     }
   },
