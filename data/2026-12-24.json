@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-24",
+  "asOf": "2026-12-24T14:00:00Z",
+  "editionType": "historical-supplement",
+  "summary": {
+    "zh": "历史补刊｜美东 08:31，标普和纳指期货小幅走高，原油下跌、黄金上涨。八项关键盘前指标的五分钟行情与对照基准仍未核齐，本期采用注明时间的媒体快照。平安夜美股于 13:00 提前收盘。",
+    "en": "Historical supplement. At 08:31 ET, S&P and Nasdaq futures traded higher, oil fell and gold rose. The five-minute observations and comparison prices required for the full eight-indicator dashboard could not be verified. This edition uses a time-stamped press snapshot. US stocks were scheduled to close at 13:00 ET on Christmas Eve."
+  },
+  "topNews": [
+    {
+      "url": "https://wiseview.ai/news/pre-market-report-2026-12-24",
+      "title": {
+        "zh": "历史补刊｜08:31 的股指、原油与黄金快照",
+        "en": "Historical supplement | Equity futures, oil and gold at 08:31 ET"
+      },
+      "impact": {
+        "zh": "据 08:33 刊发的行情表，标普 500 期货报 7,461.25（+0.27%），纳斯达克 100 期货报 28,223.00（+0.29%），WTI 原油报 80.65 美元/桶（−0.79%），黄金报 3,655.00 美元/盎司（+1.01%）。观测时间均为 08:31，涨跌沿用来源的上一交易时段口径。",
+        "en": "In its 08:33 dispatch, WiseView reported S&P 500 futures at 7,461.25 (+0.27%), Nasdaq 100 futures at 28,223.00 (+0.29%), WTI at $80.65/barrel (−0.79%) and gold at $3,655.00/oz (+1.01%). All four readings were taken at 08:31 ET. Changes use the publisher’s prior-session baseline."
+      },
+      "bullish": [],
+      "bearish": []
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "title": {
+        "zh": "中美贸易休战延长六个月",
+        "en": "US and China extend trade truce by six months"
+      },
+      "impact": {
+        "zh": "延期让跨境企业多了半年的政策可见性。对半导体企业，仍需单独跟踪美国对 AI 芯片的出口政策。",
+        "en": "The extension gives companies with cross-border supply chains a longer planning window. US export rules for AI chips remain a separate issue for semiconductor suppliers."
+      },
+      "bullish": [],
+      "bearish": []
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/SP500",
+      "title": {
+        "zh": "12 月 23 日正式收盘：三大指数走高",
+        "en": "December 23 closes | All three major indices rose"
+      },
+      "impact": {
+        "zh": "标普 500 收于 7,378.44（+0.82%），纳斯达克综合指数收于 25,028.96（+1.14%），道指收于 50,106.46（+0.65%）。涨跌均相对 12 月 22 日正式收盘。",
+        "en": "The S&P 500 closed at 7,378.44 (+0.82%), the Nasdaq Composite at 25,028.96 (+1.14%) and the Dow at 50,106.46 (+0.65%). Changes are measured against the official December 22 closes."
+      },
+      "bullish": [],
+      "bearish": []
+    },
+    {
+      "url": "https://www.investor.xplrinfrastructure.com/news-and-events/news-releases/2026/12-24-2026-123036446",
+      "title": {
+        "zh": "Ares 基金签约以每单位 11 美元收购 XPLR",
+        "en": "Ares fund agrees to buy XPLR at $11 per common unit"
+      },
+      "impact": {
+        "zh": "全现金报价约为前收 5.51 美元的两倍。配套融资包括约 15 亿美元股权注资和约 19 亿美元新增担保债务。公司预计 2027 年第二季度交割。",
+        "en": "The cash consideration is roughly double the previous close of $5.51 per unit. The financing plan includes about $1.5 billion of new equity and $1.9 billion of new secured debt. The company expects closing in the second quarter of 2027."
+      },
+      "bullish": [],
+      "bearish": []
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/d213038dex991.htm",
+      "title": {
+        "zh": "Haveli 签约以每股 4.15 美元收购 Commerce",
+        "en": "Haveli agrees to take Commerce private for $4.15 per share"
+      },
+      "impact": {
+        "zh": "现金报价较 12 月 23 日收盘溢价约 28%，对应企业价值约 3.8 亿美元。后续看要约收购进展，完成后公司将私有化。",
+        "en": "The cash offer represents a roughly 28% premium to the December 23 close and implies an enterprise value of about $380 million. A tender offer is the next step toward taking the company private."
+      },
+      "bullish": [],
+      "bearish": []
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/conagra-brands-enters-into-definitive-agreement-with-highbury-canco-to-divest-its-canadian-tomato-business-302974632.html",
+      "title": {
+        "zh": "Conagra 签约出售加拿大番茄业务",
+        "en": "Conagra signs agreement to sell Canadian tomato business"
+      },
+      "impact": {
+        "zh": "Highbury Canco 将收购安大略省 Dresden 工厂、Aylmer 品牌及加拿大自有品牌番茄业务，并取得部分 Hunt’s 和 Manwich 产品在加拿大的独家销售许可。公司预计于 2027 年初完成，仍需满足交割条件。",
+        "en": "Highbury Canco would acquire the Dresden, Ontario facility, Aylmer brand and Canadian private-label tomato business, with exclusive Canadian sales licenses for selected Hunt’s and Manwich products. The companies expect closing in early 2027, subject to closing conditions."
+      },
+      "bullish": [],
+      "bearish": []
+    },
+    {
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "title": {
+        "zh": "提前收盘日的三项数据",
+        "en": "Three releases on the early-close calendar"
+      },
+      "impact": {
+        "zh": "美东 10:00 为多变量核心趋势通胀指标，11:30 为每周经济指数，12:45 为纽约联储工作人员经济预测更新。最后一项距离 13:00 常规交易收盘仅 15 分钟。",
+        "en": "The calendar listed multivariate core trend inflation at 10:00 ET, the Weekly Economic Index at 11:30 and the New York Fed Staff Nowcast at 12:45, just 15 minutes before the scheduled equity close."
+      },
+      "bullish": [],
+      "bearish": []
+    }
+  ],
+  "sectorRadar": {
+    "semiconductor": {
+      "zh": "12 月 23 日 SOXX 收于 143.13 美元（+1.79%），跑赢标普约 0.97 个百分点。AIQ 收于 59.39（+1.33%），QQQ 收于 677.26（+1.21%）。",
+      "en": "On December 23, SOXX closed at $143.13 (+1.79%), about 0.97 percentage points ahead of the S&P 500. AIQ closed at $59.39 (+1.33%) and QQQ at $677.26 (+1.21%)."
+    },
+    "energy": {
+      "zh": "12 月 23 日 XLE 收于 61.54 美元（+0.15%）。次日 08:31 的 WTI 报价走低，开盘后可观察能源股是否跟随。",
+      "en": "XLE closed at $61.54 (+0.15%) on December 23. WTI was lower at 08:31 ET the following morning, giving energy investors a new reference for the open."
+    },
+    "ev": {
+      "zh": "12 月 23 日 DRIV 收于 27.66 美元（+1.02%），表现介于标普 500 和纳斯达克综合指数之间。",
+      "en": "DRIV closed at $27.66 (+1.02%) on December 23, between the S&P 500 and Nasdaq Composite in percentage performance."
+    }
+  },
+  "premarketFocus": {
+    "futures": {
+      "zh": "八项行情涉及标普、纳指和道指期货、美国十年期国债收益率、美元指数、WTI、布伦特和黄金。08:31 的四项媒体快照仅供回看当天盘前背景。",
+      "en": "The eight series are S&P, Nasdaq and Dow futures, the US ten-year yield, the dollar index, WTI, Brent and gold. The four press readings describe conditions at 08:31 ET."
+    }
+  },
+  "marketData": {
+    "provider": "FRED · S&P Dow Jones Indices / Nasdaq; Yahoo Finance (ETFs)",
+    "quotes": [
+      {
+        "id": "ai",
+        "symbol": "AIQ",
+        "price": 59.39,
+        "reference": {
+          "price": 58.61,
+          "observedAt": "2026-12-22T21:00:00Z"
+        },
+        "observedAt": "2026-12-23T21:00:00Z",
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/AIQ?interval=5m&period1=1797886800&period2=1798120800&includePrePost=true&events=splits",
+        "mode": "prior-close"
+      },
+      {
+        "id": "dow",
+        "symbol": "^DJI",
+        "price": 50106.46,
+        "reference": {
+          "price": 49781.23,
+          "observedAt": "2026-12-22T21:00:00Z"
+        },
+        "observedAt": "2026-12-23T21:00:00Z",
+        "sourceURL": "https://fred.stlouisfed.org/series/DJIA",
+        "mode": "prior-close"
+      },
+      {
+        "id": "energy",
+        "symbol": "XLE",
+        "price": 61.54,
+        "reference": {
+          "price": 61.45,
+          "observedAt": "2026-12-22T21:00:00Z"
+        },
+        "observedAt": "2026-12-23T21:00:00Z",
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?interval=5m&period1=1797886800&period2=1798120800&includePrePost=true&events=splits",
+        "mode": "prior-close"
+      },
+      {
+        "id": "ev",
+        "symbol": "DRIV",
+        "price": 27.66,
+        "reference": {
+          "price": 27.38,
+          "observedAt": "2026-12-22T21:00:00Z"
+        },
+        "observedAt": "2026-12-23T21:00:00Z",
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/DRIV?interval=5m&period1=1797886800&period2=1798120800&includePrePost=true&events=splits",
+        "mode": "prior-close"
+      },
+      {
+        "id": "nasdaq",
+        "symbol": "^IXIC",
+        "price": 25028.96,
+        "reference": {
+          "price": 24745.98,
+          "observedAt": "2026-12-22T21:00:00Z"
+        },
+        "observedAt": "2026-12-23T21:00:00Z",
+        "sourceURL": "https://fred.stlouisfed.org/series/NASDAQCOM",
+        "mode": "prior-close"
+      },
+      {
+        "id": "semi",
+        "symbol": "SOXX",
+        "price": 143.13,
+        "reference": {
+          "price": 140.61,
+          "observedAt": "2026-12-22T21:00:00Z"
+        },
+        "observedAt": "2026-12-23T21:00:00Z",
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=5m&period1=1797886800&period2=1798120800&includePrePost=true&events=splits",
+        "mode": "prior-close"
+      },
+      {
+        "id": "spx",
+        "symbol": "^GSPC",
+        "price": 7378.44,
+        "reference": {
+          "price": 7318.07,
+          "observedAt": "2026-12-22T21:00:00Z"
+        },
+        "observedAt": "2026-12-23T21:00:00Z",
+        "sourceURL": "https://fred.stlouisfed.org/series/SP500",
+        "mode": "prior-close"
+      },
+      {
+        "id": "tech",
+        "symbol": "QQQ",
+        "price": 677.26,
+        "reference": {
+          "price": 669.19,
+          "observedAt": "2026-12-22T21:00:00Z"
+        },
+        "observedAt": "2026-12-23T21:00:00Z",
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=5m&period1=1797886800&period2=1798120800&includePrePost=true&events=splits",
+        "mode": "prior-close"
+      }
+    ]
+  }
+}
