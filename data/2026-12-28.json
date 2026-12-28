@@ -1,0 +1,477 @@
+{
+  "date": "2026-12-28",
+  "summary": {
+    "en": "US equity futures declined in premarket trading as the Export Controls Modernization Act, which restricts AI chip exports to China, advanced without a presidential signature. This legislative move weighed on semiconductor and technology stocks, while rare-earth miners rose on expectations of Chinese retaliation. The 10-year Treasury yield fell 1.4 basis points to 5.018%, and the US Dollar Index rose 0.35% to 106.44, reflecting a mixed macro backdrop where geopolitical risk offsets recent equity fund inflows.",
+    "zh": "由于限制对华AI芯片出口的《出口管制现代化法案》在未经总统签署的情况下推进，美股期货在盘前交易中下跌。这一立法举措打压了半导体和科技股，而稀土矿业股则因预期中国将采取反制措施而上涨。10年期美债收益率下跌1.4个基点至5.018%，美元指数上涨0.35%至106.44，反映出地缘政治风险抵消了近期股票基金流入的混合宏观背景。"
+  },
+  "topNews": [
+    {
+      "title": {
+        "en": "US Stock Futures Dip as China Chip Curbs and Cuba Strikes Weigh",
+        "zh": "中国芯片管制和古巴遇袭令美股期货下跌"
+      },
+      "macroRisk": {
+        "en": "China's potential retaliation with rare-earth export restrictions could disrupt global supply chains and increase costs for US manufacturers.",
+        "zh": "中国可能以稀土出口限制作为反制措施，这可能扰乱全球供应链并增加美国制造商的成本。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "US stock index futures slipped on Monday as the prospect of tighter chip restrictions against China revived AI trade worries, while Washington's strikes on Cuba added to geopolitical uncertainty. If the Export Controls Modernization Act becomes law, US semiconductor companies may face reduced demand from Chinese customers, potentially impacting revenue from a key market.",
+        "zh": "周一，由于对华芯片限制收紧的前景重新引发对AI贸易的担忧，加上华盛顿对古巴的打击增加了地缘政治不确定性，美国股指期货下跌。如果《出口管制现代化法案》成为法律，美国半导体公司可能面临来自中国客户需求的减少，从而可能影响来自这一关键市场的收入。"
+      },
+      "url": "https://www.fidelity.com/news/article/us-markets/202612280701RTRSNEWSCOMBINED_L4N4830JA_1"
+    },
+    {
+      "title": {
+        "en": "Baker Hughes Announces Dates for Q4 and Full-Year 2026 Earnings Release",
+        "zh": "贝克休斯公布2026年第四季度及全年财报发布日期"
+      },
+      "macroRisk": {
+        "en": "If energy prices decline or demand weakens, Baker Hughes' earnings could miss expectations, negatively impacting its stock price.",
+        "zh": "如果能源价格下跌或需求疲软，贝克休斯的业绩可能不及预期，从而对其股价产生负面影响。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Baker Hughes will announce the results of the fourth quarter and full year ending Dec. 31, 2026, via press release at 5 p.m. Eastern Time on Wednesday, Jan. 27, 2027. This scheduled event provides a future data point for assessing Baker Hughes' performance in the energy technology sector, which could influence investor sentiment ahead of the release.",
+        "zh": "贝克休斯将于2027年1月27日（周三）东部时间下午5点通过新闻稿公布截至2026年12月31日的第四季度及全年业绩。这一预定事件为评估贝克休斯在能源技术领域的表现提供了未来数据点，可能会在发布前影响投资者情绪。"
+      },
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427664/0/en/baker-hughes-announces-dates-for-fourth-quarter-and-full-year-2026-earnings-release-and-webcast.html"
+    },
+    {
+      "title": {
+        "en": "Trump Says He Will Not Sign Bill Tightening AI Chip Export Limits",
+        "zh": "特朗普称不会签署收紧AI芯片出口限制的法案"
+      },
+      "macroRisk": {
+        "en": "China's warning that the legislation would \"severely impact the stability of the global semiconductor supply chain\" suggests potential retaliatory measures that could disrupt trade.",
+        "zh": "中国警告称，该立法将“严重冲击全球半导体供应链的稳定”，这表明可能采取反制措施，从而扰乱贸易。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship. If the bill becomes law without a signature, US chipmakers may face stricter export controls, potentially reducing their ability to sell to Chinese customers and impacting global supply chains.",
+        "zh": "美国总统唐纳德·特朗普表示，他不会签署一项将对AI芯片出口施加更严格限制的法案，称其“没有必要”，并认为这将“严重损害”美中关系。如果该法案未经签署即成为法律，美国芯片制造商可能面临更严格的出口管制，这可能减少其向中国客户销售的能力，并影响全球供应链。"
+      },
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+    },
+    {
+      "title": {
+        "en": "Johnson & Johnson Completes Acquisition of Ollin Biosciences for $2.2 Billion",
+        "zh": "强生以22亿美元完成对Ollin Biosciences的收购"
+      },
+      "macroRisk": {
+        "en": "The transaction is expected to reduce Johnson & Johnson's adjusted operational earnings per share by approximately $0.90 in 2026, which could impact short-term financial performance.",
+        "zh": "该交易预计将使强生2026年的调整后运营每股收益减少约0.90美元，这可能影响短期财务表现。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Johnson & Johnson announced the completion of its acquisition of Ollin Biosciences, Inc., a clinical-stage biopharmaceutical company focused on developing innovative therapies for serious eye diseases, for $2.2 billion upfront. The acquisition adds OLN324, an investigational Phase 3 bispecific fusion protein, to Johnson & Johnson's pipeline, potentially strengthening its position in the ophthalmology market.",
+        "zh": "强生宣布完成对Ollin Biosciences, Inc.的收购，这是一家专注于开发严重眼疾创新疗法的临床阶段生物制药公司，预付金额为22亿美元。此次收购将处于3期临床试验的双特异性融合蛋白OLN324纳入强生的管线，可能增强其在眼科市场的地位。"
+      },
+      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612280800BIZWIRE_USPR_____20261228_BW066856"
+    },
+    {
+      "title": {
+        "en": "US Equity Funds Record Largest Weekly Inflow in Five Weeks",
+        "zh": "美国股票基金录得五周以来最大周度流入"
+      },
+      "macroRisk": {
+        "en": "If the Federal Reserve signals further rate hikes, the recent equity rally could reverse, leading to outflows from equity funds.",
+        "zh": "如果美联储暗示进一步加息，近期的股市涨势可能逆转，导致股票基金流出。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "US equity funds attracted strong demand in the week through December 23, as investors took confidence from robust earnings fundamentals and joined a stock market rally, brushing aside concerns over the AI trade and the prospect of further Federal Reserve rate hikes. The inflow of $34.45 billion into US equity funds suggests increased investor confidence, which could support stock prices and corporate financing conditions.",
+        "zh": "截至12月23日的一周，美国股票基金吸引了强劲需求，投资者从强劲的盈利基本面中重拾信心，加入股市涨势，暂时搁置了对AI贸易和美联储进一步加息前景的担忧。344.5亿美元流入美国股票基金表明投资者信心增强，这可能支撑股价和企业融资条件。"
+      },
+      "url": "https://www.fidelity.com/news/article/us-markets/202612280811RTRSNEWSCOMBINED_P8N45O02K_1"
+    },
+    {
+      "title": {
+        "en": "Trump Reverses Position on Signing China AI Chip Bill",
+        "zh": "特朗普改变对华AI芯片法案的签署立场"
+      },
+      "macroRisk": {
+        "en": "China's consideration of broad new restrictions on rare-earth exports could disrupt global supply chains and increase costs for US businesses.",
+        "zh": "中国考虑对稀土出口实施广泛的新限制，可能扰乱全球供应链并增加美国企业的成本。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "US President Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it. The bill's passage without a signature could lead to stricter export controls, affecting US chipmakers' ability to sell to China and potentially impacting their revenue.",
+        "zh": "美国总统唐纳德·特朗普周日表示，他将允许一项旨在限制中国获取先进AI芯片的法案在未经其签署的情况下成为法律，这逆转了他三天前表示将签署该法案的立场。该法案未经签署即通过可能导致更严格的出口管制，影响美国芯片制造商向中国销售的能力，并可能影响其收入。"
+      },
+      "url": "https://www.fidelity.com/news/article/company-news/202612272008RTRSNEWSCOMBINED_L6N48205X_1"
+    },
+    {
+      "title": {
+        "en": "Singapore Prosecutors Charge Megaspeed in Case Linked to Nvidia Chips",
+        "zh": "新加坡检察官就涉及英伟达芯片的案件起诉Megaspeed"
+      },
+      "macroRisk": {
+        "en": "If the case leads to broader investigations, it could disrupt the supply chain for AI chips and impact companies relying on these components.",
+        "zh": "如果此案引发更广泛的调查，可能扰乱AI芯片的供应链，并影响依赖这些组件的公司。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Singapore-based Megaspeed was charged in court on Monday for its role in the illegal transfer of more than $160 million of servers containing Nvidia chips, the first criminal charges against the cloud computing company over suspected chip smuggling to China. The charges against Megaspeed highlight the challenges in policing the movement of advanced semiconductors, which could lead to stricter compliance requirements for companies involved in chip distribution.",
+        "zh": "总部位于新加坡的Megaspeed周一在法庭上被起诉，因其涉嫌非法转移价值超过1.6亿美元的含英伟达芯片服务器，这是该云计算公司首次因涉嫌向中国走私芯片而面临刑事指控。对Megaspeed的指控凸显了监管先进半导体流动的困难，这可能导致参与芯片分销的公司面临更严格的合规要求。"
+      },
+      "url": "https://www.fidelity.com/news/article/company-news/202612280115RTRSNEWSCOMBINED_KBN3XX04Y-OUSBS_1"
+    },
+    {
+      "title": {
+        "en": "Oil Stocks in US Strategic Petroleum Reserve Fall to Lowest Level on Record",
+        "zh": "美国战略石油储备原油库存降至历史最低水平"
+      },
+      "macroRisk": {
+        "en": "If global oil demand weakens, the reduced SPR stocks may not be sufficient to support prices, leading to lower revenues for energy companies.",
+        "zh": "如果全球石油需求疲软，减少的战略石油储备可能不足以支撑价格，导致能源公司收入下降。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Stocks of crude oil in the US Strategic Petroleum Reserve fell by about 3.7 million barrels to 255.7 million barrels last week, their lowest level in records dating back to 1982, according to data from the Department of Energy. The drawdown of the Strategic Petroleum Reserve could support oil prices by reducing available supply, potentially benefiting energy producers but increasing costs for fuel users.",
+        "zh": "根据美国能源部数据，上周美国战略石油储备的原油库存减少约370万桶，降至2.557亿桶，为1982年有记录以来的最低水平。战略石油储备的释放可能通过减少可用供应来支撑油价，这可能有利于能源生产商，但会增加燃料用户的成本。"
+      },
+      "url": "https://www.fidelity.com/news/article/us-economy/202612280515RTRSNEWSCOMBINED_KBN3XX0TB-OUSBS_1"
+    }
+  ],
+  "sectorRadar": {
+    "ai": {
+      "en": "The Megaspeed charges highlight compliance risks in AI chip distribution, which could lead to stricter regulations and higher costs for companies involved in the AI supply chain. Global X Artificial Intelligence & Technology ETF 59.82 USD/share（12/24, 13:00 EST; +0.72% versus 12/23, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "Megaspeed的指控凸显了AI芯片分销中的合规风险，这可能导致更严格的监管和更高的成本，影响AI供应链中的公司。AIQ人工智能及科技ETF 59.82美元/份（12/24, 13:00 EST；较12/23, 16:00 EST +0.72%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "semiconductor": {
+      "en": "The Export Controls Modernization Act could restrict US chipmakers' access to the Chinese market, potentially impacting their revenue and global supply chain dynamics. iShares Semiconductor ETF 141.76 USD/share（12/24, 13:00 EST; -0.96% versus 12/23, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "《出口管制现代化法案》可能限制美国芯片制造商进入中国市场，这可能影响其收入和全球供应链动态。SOXX半导体ETF 141.76美元/份（12/24, 13:00 EST；较12/23, 16:00 EST -0.96%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "energy": {
+      "en": "The lowest SPR levels on record could support oil prices by reducing supply, benefiting producers but increasing costs for fuel-dependent industries. Energy Select Sector SPDR 62.08 USD/share（12/24, 13:00 EST; +0.88% versus 12/23, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "战略石油储备降至历史最低水平可能通过减少供应来支撑油价，有利于生产商，但会增加依赖燃料行业的成本。XLE能源ETF 62.08美元/份（12/24, 13:00 EST；较12/23, 16:00 EST +0.88%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "market": {
+      "en": "S&P 500 7,430.93 points（12/24, 13:00 EST; +0.71% versus 12/23, 16:00 EST） (daily close); Nasdaq Composite 25,187.15 points（12/24, 13:00 EST; +0.63% versus 12/23, 16:00 EST） (daily close); Dow Jones Industrial Average 50,539.15 points（12/24, 13:00 EST; +0.86% versus 12/23, 16:00 EST） (daily close). Source: Yahoo Finance.",
+      "zh": "标普500 7,430.93点（12/24, 13:00 EST；较12/23, 16:00 EST +0.71%）（日收盘价）；纳斯达克综合指数 25,187.15点（12/24, 13:00 EST；较12/23, 16:00 EST +0.63%）（日收盘价）；道琼斯工业指数 50,539.15点（12/24, 13:00 EST；较12/23, 16:00 EST +0.86%）（日收盘价）。来源：Yahoo Finance。"
+    },
+    "preciousMetals": {
+      "en": "COMEX gold futures 3,600.20 USD/oz（12/28, 08:54 EST; -1.22% versus 12/24, 13:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "COMEX黄金期货 3,600.20美元/盎司（12/28, 08:54 EST；较12/24, 13:00 EST -1.22%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "oil": {
+      "en": "WTI futures 81.24 USD/bbl（12/28, 08:55 EST; +0.88% versus 12/24, 13:00 EST）; Brent futures 88.79 USD/bbl（12/28, 08:54 EST; +1.21% versus 12/24, 13:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "WTI原油期货 81.24美元/桶（12/28, 08:55 EST；较12/24, 13:00 EST +0.88%）；布伦特原油期货 88.79美元/桶（12/28, 08:54 EST；较12/24, 13:00 EST +1.21%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "bigTech": {
+      "en": "Nasdaq-100 ETF (QQQ) 680.84 USD/share（12/24, 13:00 EST; +0.53% versus 12/23, 16:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "QQQ纳指100ETF 680.84美元/份（12/24, 13:00 EST；较12/23, 16:00 EST +0.53%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "ev": {
+      "en": "Global X Autonomous & Electric Vehicles ETF 27.78 USD/share（12/24, 12:55 EST; +0.38% versus 12/23, 16:00 EST）. Latest verified bar of the prior session. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "DRIV自动驾驶及电动车ETF 27.78美元/份（12/24, 12:55 EST；较12/23, 16:00 EST +0.38%）。上一交易日最后一笔已核实行情。ETF表现作为板块参考。来源：Yahoo Finance。"
+    }
+  },
+  "premarketFocus": {
+    "keyRisk": {
+      "en": "ET calendar · 10:30 Dallas Fed Manufacturing Survey.  The primary risk is the potential for Chinese retaliation against the Export Controls Modernization Act, which could disrupt global supply chains and impact US businesses.",
+      "zh": "美东日程　10:30 达拉斯联储制造业调查。  主要风险是中国可能对《出口管制现代化法案》采取反制措施，这可能扰乱全球供应链并影响美国企业。"
+    },
+    "futures": {
+      "en": "E-mini S&P 500 7,455.25 points（12/28, 08:55 EST; -0.55% versus 12/24, 13:00 EST）; E-mini Nasdaq-100 28,032.00 points（12/28, 08:55 EST; -0.87% versus 12/24, 13:00 EST）; E-mini Dow 50,705.00 points（12/28, 08:55 EST; -0.36% versus 12/24, 13:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "标普500 E-mini期货 7,455.25点（12/28, 08:55 EST；较12/24, 13:00 EST -0.55%）；纳指100 E-mini期货 28,032.00点（12/28, 08:55 EST；较12/24, 13:00 EST -0.87%）；道指E-mini期货 50,705.00点（12/28, 08:55 EST；较12/24, 13:00 EST -0.36%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "treasury10Y": {
+      "en": "10-year Treasury yield 5.018%（12/28, 08:49 EST; -1.4 bp versus 12/24, 13:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "10年期美债收益率 5.018%（12/28, 08:49 EST；较12/24, 13:00 EST -1.4 bp）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "dxy": {
+      "en": "US Dollar Index 106.44 points（12/28, 08:55 EST; +0.35% versus 12/24, 13:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "美元指数DXY 106.44点（12/28, 08:55 EST；较12/24, 13:00 EST +0.35%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "oil": {
+      "en": "WTI futures 81.24 USD/bbl（12/28, 08:55 EST; +0.88% versus 12/24, 13:00 EST）; Brent futures 88.79 USD/bbl（12/28, 08:54 EST; +1.21% versus 12/24, 13:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "WTI原油期货 81.24美元/桶（12/28, 08:55 EST；较12/24, 13:00 EST +0.88%）；布伦特原油期货 88.79美元/桶（12/28, 08:54 EST；较12/24, 13:00 EST +1.21%）。来源：Yahoo Finance延时五分钟行情。"
+    }
+  },
+  "judgment": {
+    "type": "risk-off",
+    "confidence": {
+      "en": "medium",
+      "zh": "中"
+    },
+    "note": {
+      "en": "All three futures moved together, with limited cross-market confirmation. The thesis is that geopolitical risks from the chip export bill and Cuba strikes are offsetting recent equity fund inflows. This is supported by the decline in E-mini Nasdaq-100 futures (-0.87%) and the rise in rare-earth mining stocks. The strongest conflicting signal is the 10-year Treasury yield falling 1.4 basis points, suggesting some risk-off sentiment. A conditional test at the 09:30 ET cash open would be if semiconductor stocks continue to decline while rare-earth miners rise, weakening the thesis of broad market resilience.",
+      "zh": "三大期指同向，其他市场的印证有限。 论点认为，芯片出口法案和古巴遇袭带来的地缘政治风险正在抵消近期的股票基金流入。这得到了E-mini Nasdaq-100期货下跌（-0.87%）和稀土矿业股上涨的支持。最强的矛盾信号是10年期美债收益率下跌1.4个基点，表明存在一定的避险情绪。在东部时间09:30现货开盘时的条件测试是，如果半导体股继续下跌而稀土矿业股上涨，则会削弱市场整体韧性的论点。"
+    },
+    "reason": {
+      "en": "All three futures moved together, with limited cross-market confirmation.",
+      "zh": "三大期指同向，其他市场的印证有限。"
+    }
+  },
+  "asOf": "2026-12-28T14:00:00.529Z",
+  "sectorAnalysis": {
+    "semiconductor": {
+      "en": "The Export Controls Modernization Act could restrict US chipmakers' access to the Chinese market, potentially impacting their revenue and global supply chain dynamics.",
+      "zh": "《出口管制现代化法案》可能限制美国芯片制造商进入中国市场，这可能影响其收入和全球供应链动态。",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+      ]
+    },
+    "ai": {
+      "en": "The Megaspeed charges highlight compliance risks in AI chip distribution, which could lead to stricter regulations and higher costs for companies involved in the AI supply chain.",
+      "zh": "Megaspeed的指控凸显了AI芯片分销中的合规风险，这可能导致更严格的监管和更高的成本，影响AI供应链中的公司。",
+      "url": "https://www.fidelity.com/news/article/company-news/202612280115RTRSNEWSCOMBINED_KBN3XX04Y-OUSBS_1",
+      "urls": [
+        "https://www.fidelity.com/news/article/company-news/202612280115RTRSNEWSCOMBINED_KBN3XX04Y-OUSBS_1"
+      ]
+    },
+    "energy": {
+      "en": "The lowest SPR levels on record could support oil prices by reducing supply, benefiting producers but increasing costs for fuel-dependent industries.",
+      "zh": "战略石油储备降至历史最低水平可能通过减少供应来支撑油价，有利于生产商，但会增加依赖燃料行业的成本。",
+      "url": "https://www.fidelity.com/news/article/us-markets/202612280811RTRSNEWSCOMBINED_P8N45O02K_1",
+      "urls": [
+        "https://www.fidelity.com/news/article/us-markets/202612280811RTRSNEWSCOMBINED_P8N45O02K_1"
+      ]
+    }
+  },
+  "marketData": {
+    "asOf": "2026-12-28T14:00:00.529Z",
+    "provider": "Yahoo Finance",
+    "interval": "5m",
+    "quotes": [
+      {
+        "id": "ai",
+        "symbol": "AIQ",
+        "price": 59.82,
+        "observedAt": "2026-12-24T18:00:00.000Z",
+        "reference": {
+          "price": 59.39,
+          "observedAt": "2026-12-23T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/AIQ?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-24T18:00:01.000Z"
+      },
+      {
+        "id": "brent",
+        "symbol": "BZ=F",
+        "price": 88.79000091552734,
+        "barStart": "2026-12-28T13:49:42.000Z",
+        "observedAt": "2026-12-28T13:54:42.000Z",
+        "reference": {
+          "price": 87.7300033569336,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "dow",
+        "symbol": "^DJI",
+        "price": 50539.15,
+        "observedAt": "2026-12-24T18:00:00.000Z",
+        "reference": {
+          "price": 50106.5,
+          "observedAt": "2026-12-23T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-24T18:50:51.000Z"
+      },
+      {
+        "id": "dxy",
+        "symbol": "DX-Y.NYB",
+        "price": 106.44000244140625,
+        "barStart": "2026-12-28T13:50:01.000Z",
+        "observedAt": "2026-12-28T13:55:01.000Z",
+        "reference": {
+          "price": 106.06400299072266,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "energy",
+        "symbol": "XLE",
+        "price": 62.08,
+        "observedAt": "2026-12-24T18:00:00.000Z",
+        "reference": {
+          "price": 61.54,
+          "observedAt": "2026-12-23T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-24T18:00:00.000Z"
+      },
+      {
+        "id": "es",
+        "symbol": "ES=F",
+        "price": 7455.25,
+        "barStart": "2026-12-28T13:50:00.000Z",
+        "observedAt": "2026-12-28T13:55:00.000Z",
+        "reference": {
+          "price": 7496.75,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/ES%3DF?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "ev",
+        "symbol": "DRIV",
+        "price": 27.78499984741211,
+        "barStart": "2026-12-24T17:50:00.000Z",
+        "observedAt": "2026-12-24T17:55:00.000Z",
+        "reference": {
+          "price": 27.68000030517578,
+          "observedAt": "2026-12-23T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/DRIV?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "gold",
+        "symbol": "GC=F",
+        "price": 3600.199951171875,
+        "barStart": "2026-12-28T13:49:50.000Z",
+        "observedAt": "2026-12-28T13:54:50.000Z",
+        "reference": {
+          "price": 3644.800048828125,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "nasdaq",
+        "symbol": "^IXIC",
+        "price": 25187.15,
+        "observedAt": "2026-12-24T18:00:00.000Z",
+        "reference": {
+          "price": 25029,
+          "observedAt": "2026-12-23T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-24T19:15:59.000Z"
+      },
+      {
+        "id": "nq",
+        "symbol": "NQ=F",
+        "price": 28032,
+        "barStart": "2026-12-28T13:50:01.000Z",
+        "observedAt": "2026-12-28T13:55:01.000Z",
+        "reference": {
+          "price": 28277,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "semi",
+        "symbol": "SOXX",
+        "price": 141.76,
+        "observedAt": "2026-12-24T18:00:00.000Z",
+        "reference": {
+          "price": 143.13,
+          "observedAt": "2026-12-23T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-24T18:00:00.000Z"
+      },
+      {
+        "id": "spx",
+        "symbol": "^GSPC",
+        "price": 7430.93,
+        "observedAt": "2026-12-24T18:00:00.000Z",
+        "reference": {
+          "price": 7378.44,
+          "observedAt": "2026-12-23T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-24T18:41:06.000Z"
+      },
+      {
+        "id": "tech",
+        "symbol": "QQQ",
+        "price": 680.84,
+        "observedAt": "2026-12-24T18:00:00.000Z",
+        "reference": {
+          "price": 677.26,
+          "observedAt": "2026-12-23T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-24T18:00:00.000Z"
+      },
+      {
+        "id": "tnx",
+        "symbol": "^TNX",
+        "price": 5.01800012588501,
+        "barStart": "2026-12-28T13:44:53.000Z",
+        "observedAt": "2026-12-28T13:49:53.000Z",
+        "reference": {
+          "price": 5.0320000648498535,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "wti",
+        "symbol": "CL=F",
+        "price": 81.23999786376953,
+        "barStart": "2026-12-28T13:50:00.000Z",
+        "observedAt": "2026-12-28T13:55:00.000Z",
+        "reference": {
+          "price": 80.52999877929688,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "ym",
+        "symbol": "YM=F",
+        "price": 50705,
+        "barStart": "2026-12-28T13:50:00.000Z",
+        "observedAt": "2026-12-28T13:55:00.000Z",
+        "reference": {
+          "price": 50886,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/YM%3DF?interval=5m&period1=1797973200&period2=1798466400&includePrePost=true&events=splits",
+        "delayed": true
+      }
+    ]
+  },
+  "sessionEvents": [
+    {
+      "time": "10:30",
+      "en": "Dallas Fed Manufacturing Survey",
+      "zh": "达拉斯联储制造业调查",
+      "source": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    }
+  ],
+  "previousReview": {
+    "date": "2026-12-24",
+    "topics": []
+  }
+}
