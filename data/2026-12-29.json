@@ -1,0 +1,475 @@
+{
+  "date": "2026-12-29",
+  "summary": {
+    "en": "US stock futures slipped slightly as investors weighed the impact of new chip export restrictions on China and geopolitical tensions following US strikes on Cuba. Rising Treasury yields, with the 10-year note exceeding 5%, added pressure to equity valuations. The market remains focused on the sustainability of the AI trade and upcoming Fed minutes.",
+    "zh": "美国股指期货小幅下跌，投资者权衡针对中国的芯片出口限制以及美国打击古巴后地缘政治紧张局势的影响。国债收益率上升，10年期国债收益率突破5%，给股票估值带来压力。市场继续关注AI交易的可持续性以及即将公布的美联储会议纪要。"
+  },
+  "topNews": [
+    {
+      "title": {
+        "en": "US stock futures slip as chip export curbs and Cuba tensions weigh on sentiment",
+        "zh": "芯片出口限制和古巴紧张局势令情绪承压，美股期货小幅下跌"
+      },
+      "macroRisk": {
+        "en": "A further escalation in geopolitical tensions or a hawkish surprise in the Fed minutes could trigger a sharper sell-off in risk assets.",
+        "zh": "地缘政治紧张局势进一步升级或美联储会议纪要释放鹰派意外信号，可能引发风险资产的更大幅抛售。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "US stock index futures inched lower on Tuesday as looming curbs on chip exports to China and geopolitical uncertainty stemming from US strikes on Cuba left investors uneasy, while rising Treasury yields also dampened sentiment. If chip export restrictions are enacted, US semiconductor companies may face reduced revenue from the Chinese market, potentially impacting their global growth outlook.",
+        "zh": "周二，由于针对中国芯片出口的限制即将出台，以及美国打击古巴引发的地缘政治不确定性，投资者情绪不安，同时国债收益率上升也抑制了市场情绪，导致美国股指期货小幅下跌。如果芯片出口限制法案生效，美国半导体公司可能面临来自中国市场的收入减少，这可能影响其全球增长前景。"
+      },
+      "url": "https://www.fidelity.com/news/article/us-markets/202612290623RTRSNEWSCOMBINED_L4N4840EE_1"
+    },
+    {
+      "title": {
+        "en": "Delixy Holdings reports 16.8% revenue growth in first half of fiscal 2026",
+        "zh": "Delixy Holdings 报告2026财年上半年收入增长16.8%"
+      },
+      "macroRisk": {
+        "en": "A significant drop in global oil prices could reduce Delixy's revenue and gross profit margins.",
+        "zh": "全球油价大幅下跌可能会降低 Delixy 的收入和毛利率。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Delixy Holdings reported revenue of $119.2 million for the six months ended June 30, 2026, an increase from $102.0 million for the same period last year, primarily due to higher average selling prices for crude oil and oil products. This could allow Delixy to extend credit terms to customers while satisfying suppliers' immediate payment terms, improving its working capital efficiency.",
+        "zh": "Delixy Holdings 报告截至2026年6月30日的六个月收入为1.192亿美元，较去年同期1.02亿美元有所增加，主要归因于原油和石油产品平均售价的上升。这可能使 Delixy 能够在满足供应商即时付款要求的同时，向客户提供更长的信用期限，从而提高其营运资金效率。"
+      },
+      "url": "https://www.prnewswire.com/news-releases/delixy-holdings-limited-reports-unaudited-financial-results-for-the-first-six-months-of-fiscal-year-2026-302975815.html"
+    },
+    {
+      "title": {
+        "en": "NHTSA expands Tesla door handle probe to 3.7 million vehicles",
+        "zh": "NHTSA 将特斯拉车门把手调查扩大至370万辆汽车"
+      },
+      "macroRisk": {
+        "en": "A broader regulatory crackdown on electronic door handles could increase compliance costs for the entire automotive industry.",
+        "zh": "对电子车门把手的更广泛监管打击可能会增加整个汽车行业的合规成本。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "The US auto safety regulator has widened its probe into Tesla door handles to 3.7 million vehicles, raising the prospect of a recall amid increasing global scrutiny of hidden electronic door handles. If NHTSA mandates a physical retrofit, Tesla could face significant costs and operational disruptions, potentially impacting its brand reputation and sales.",
+        "zh": "美国汽车安全监管机构已将针对特斯拉车门把手的调查扩大至370万辆汽车，随着全球对隐藏式电子车门把手的审查日益严格，召回的可能性增加。如果 NHTSA 强制要求物理改装，特斯拉可能面临巨额成本和运营中断，这可能影响其品牌声誉和销售。"
+      },
+      "url": "https://www.fidelity.com/news/article/company-news/202612290441RTRSNEWSCOMBINED_KBN3XY0O3-OUSBS_1"
+    },
+    {
+      "title": {
+        "en": "AI sector faces opposition to data centers and safety concerns",
+        "zh": "AI 行业面临数据中心反对和安全担忧"
+      },
+      "macroRisk": {
+        "en": "Stricter regulations on AI development could increase compliance costs and limit innovation in the sector.",
+        "zh": "对 AI 开发的更严格监管可能会增加合规成本并限制该行业的创新。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Public concern has fueled opposition to data centers worldwide and, according to Data Center Watch, has resulted in a record $130 billion of US data-center projects being blocked or delayed in the first quarter. This could delay the deployment of AI infrastructure, potentially slowing the pace of AI adoption and impacting the revenue growth of tech companies.",
+        "zh": "公众的担忧加剧了全球对数据中心的反对，据 Data Center Watch 称，第一季度有创纪录的1300亿美元美国数据中心项目被阻止或延迟。这可能延迟 AI 基础设施的部署，从而可能减缓 AI 的采用速度，并影响科技公司的收入增长。"
+      },
+      "url": "https://www.fidelity.com/news/article/company-news/202612290602RTRSNEWSCOMBINED_KBN3XY0SW-OUSBS_1"
+    },
+    {
+      "title": {
+        "en": "New Stratus Energy secures majority stakes in two Venezuela oil contracts",
+        "zh": "New Stratus Energy 获得委内瑞拉两份石油合同的多数股权"
+      },
+      "macroRisk": {
+        "en": "Geopolitical instability in Venezuela or Colombia could disrupt operations and increase risks for the company.",
+        "zh": "委内瑞拉或哥伦比亚的地缘政治不稳定可能会扰乱运营并增加公司的风险。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Canadian oil and gas producer New Stratus Energy said on Tuesday it has secured majority stakes in two upstream oil contracts in Venezuela, while advancing efforts to close a delayed acquisition in Colombia. This could provide New Stratus with new revenue streams and expand its operational footprint in the Middle East and South America.",
+        "zh": "加拿大石油和天然气生产商 New Stratus Energy 周二表示，它已获得委内瑞拉两份上游石油合同的多数股权，同时正在推进完成在哥伦比亚一笔延迟收购的努力。这可能为 New Stratus 提供新的收入来源，并扩大其在中东和南美洲的业务范围。"
+      },
+      "url": "https://www.fidelity.com/news/article/company-news/202612290704RTRSNEWSCOMBINED_L4N4840GF_1"
+    },
+    {
+      "title": {
+        "en": "Investors seek AI winners beyond tech in 2027",
+        "zh": "投资者在2027年寻求科技之外的AI赢家"
+      },
+      "macroRisk": {
+        "en": "A lack of clear productivity gains from AI adoption could disappoint investors and lead to a broader market correction.",
+        "zh": "AI 采用缺乏明确的生产力提升可能会令投资者失望，并导致更广泛的市场回调。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "After years of rewarding many of the companies powering the artificial intelligence buildout, investors are preparing to be more discerning in 2027, looking beyond technology companies for businesses that can use AI to cut costs, boost productivity and lift profits. This could lead to a rotation of capital from tech stocks to other sectors, potentially benefiting companies in labor-heavy industries that can adopt AI.",
+        "zh": "在多年奖励了许多推动人工智能建设的公司之后，投资者正准备在2027年变得更加挑剔，寻找科技公司之外能够利用AI降低成本、提高生产力和提升利润的企业。这可能导致资金从科技股轮动到其他行业，可能使能够采用 AI 的劳动密集型行业公司受益。"
+      },
+      "url": "https://www.fidelity.com/news/article/company-news/202612290601RTRSNEWSCOMBINED_KBN3XY0SS-OUSBS_1"
+    },
+    {
+      "title": {
+        "en": "Dubai crypto hub shows resilience after Iran war",
+        "zh": "伊朗战争后迪拜加密枢纽展现韧性"
+      },
+      "macroRisk": {
+        "en": "Further geopolitical conflicts or stricter regulations could disrupt the crypto industry and impact global financial stability.",
+        "zh": "进一步的地缘政治冲突或更严格的监管可能会扰乱加密行业并影响全球金融稳定。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Nearly 10 months on, Marex strategist Ilan Solot said he had seen no conclusive evidence of a sustained shift in crypto activity from the United Arab Emirates to either Asian hub. This could maintain Dubai's position as a leading crypto hub, supporting the growth of the local financial sector.",
+        "zh": "近10个月过去了，Marex 策略师 Ilan Solot 表示，他没有看到加密活动从阿联酋持续转移到亚洲任何一个枢纽的确凿证据。这可能维持迪拜作为领先加密枢纽的地位，支持当地金融部门的增长。"
+      },
+      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
+    },
+    {
+      "title": {
+        "en": "Great Outdoors Group commences tender offer for Sportsman's Warehouse",
+        "zh": "Great Outdoors Group 启动对 Sportsman's Warehouse 的收购要约"
+      },
+      "macroRisk": {
+        "en": "Regulatory hurdles or consumer resistance to the merger could delay or prevent the transaction from closing.",
+        "zh": "监管障碍或消费者对合并的抵制可能会延迟或阻止交易的完成。"
+      },
+      "bullish": [],
+      "bearish": [],
+      "impact": {
+        "en": "Great Outdoors Group, LLC announced that Summit Purchaser Sub, Inc., a wholly owned subsidiary of Great Outdoors Group, has commenced a tender offer to purchase all of the issued and outstanding shares of common stock of Sportsman's Warehouse Holdings, Inc. for $3.05 per Share, in cash. This could consolidate the outdoor retail market, potentially leading to cost savings and increased market share for the combined entity.",
+        "zh": "Great Outdoors Group, LLC 宣布，其全资子公司 Summit Purchaser Sub, Inc. 已启动一项收购要约，以每股3.05美元的现金价格购买 Sportsman's Warehouse Holdings, Inc. 所有已发行和未偿还的普通股。这可能整合户外零售市场，可能为合并后的实体带来成本节约和市场份额的增加。"
+      },
+      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612290845PR_NEWS_USPR_____NY27163"
+    }
+  ],
+  "sectorRadar": {
+    "ai": {
+      "en": "Who funds capacity, and what would show whether that spending can earn a return? The $130 billion in blocked data-center projects highlights the physical and regulatory constraints on AI infrastructure expansion. Global X Artificial Intelligence & Technology ETF 59.29 USD/share（12/28, 16:00 EST; -0.89% versus 12/24, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "谁为产能提供资金，以及什么能表明这些支出能否获得回报？1300亿美元被阻止的数据中心项目凸显了 AI 基础设施扩张面临的物理和监管限制。AIQ人工智能及科技ETF 59.29美元/份（12/28, 16:00 EST；较12/24, 13:00 EST -0.89%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "energy": {
+      "en": "Explain the different effect on producers and fuel users if the observed move persists. Higher oil prices benefit producers like Delixy but increase costs for fuel users, potentially impacting consumer spending. Energy Select Sector SPDR 62.30 USD/share（12/28, 16:00 EST; +0.35% versus 12/24, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "解释如果观察到的走势持续，对生产者和燃料用户的不同影响。较高的油价有利于 Delixy 等生产者，但增加了燃料用户的成本，可能影响消费者支出。XLE能源ETF 62.30美元/份（12/28, 16:00 EST；较12/24, 13:00 EST +0.35%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "ev": {
+      "en": "Distinguish a company-specific event from implications for auto demand, prices or margins. The NHTSA probe into Tesla door handles is a company-specific event, but it could also signal broader regulatory trends affecting the EV industry. Global X Autonomous & Electric Vehicles ETF 27.40 USD/share（12/28, 16:00 EST; -1.37% versus 12/24, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "区分公司特定事件与对汽车需求、价格或利润率的影响。NHTSA 对特斯拉车门把手的调查是一个公司特定事件，但它也可能预示着影响电动汽车行业的更广泛监管趋势。DRIV自动驾驶及电动车ETF 27.40美元/份（12/28, 16:00 EST；较12/24, 13:00 EST -1.37%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "market": {
+      "en": "S&P 500 7,418.97 points（12/28, 16:00 EST; -0.16% versus 12/24, 13:00 EST） (daily close); Nasdaq Composite 25,090.63 points（12/28, 16:00 EST; -0.38% versus 12/24, 13:00 EST） (daily close); Dow Jones Industrial Average 50,481.92 points（12/28, 16:00 EST; -0.11% versus 12/24, 13:00 EST） (daily close). Source: Yahoo Finance.",
+      "zh": "标普500 7,418.97点（12/28, 16:00 EST；较12/24, 13:00 EST -0.16%）（日收盘价）；纳斯达克综合指数 25,090.63点（12/28, 16:00 EST；较12/24, 13:00 EST -0.38%）（日收盘价）；道琼斯工业指数 50,481.92点（12/28, 16:00 EST；较12/24, 13:00 EST -0.11%）（日收盘价）。来源：Yahoo Finance。"
+    },
+    "preciousMetals": {
+      "en": "COMEX gold futures 3,604.40 USD/oz（12/29, 08:54 EST; -0.07% versus 12/28, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "COMEX黄金期货 3,604.40美元/盎司（12/29, 08:54 EST；较12/28, 16:00 EST -0.07%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "oil": {
+      "en": "WTI futures 79.95 USD/bbl（12/29, 08:55 EST; -0.32% versus 12/28, 16:00 EST）; Brent futures 87.89 USD/bbl（12/29, 08:54 EST; -0.35% versus 12/28, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "WTI原油期货 79.95美元/桶（12/29, 08:55 EST；较12/28, 16:00 EST -0.32%）；布伦特原油期货 87.89美元/桶（12/29, 08:54 EST；较12/28, 16:00 EST -0.35%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "semiconductor": {
+      "en": "iShares Semiconductor ETF 142.61 USD/share（12/28, 16:00 EST; +0.60% versus 12/24, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "SOXX半导体ETF 142.61美元/份（12/28, 16:00 EST；较12/24, 13:00 EST +0.60%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    },
+    "bigTech": {
+      "en": "Nasdaq-100 ETF (QQQ) 678.67 USD/share（12/28, 16:00 EST; -0.32% versus 12/24, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "QQQ纳指100ETF 678.67美元/份（12/28, 16:00 EST；较12/24, 13:00 EST -0.32%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+    }
+  },
+  "premarketFocus": {
+    "keyRisk": {
+      "en": "A hawkish surprise in the Fed minutes or a further escalation in geopolitical tensions could trigger a sharper sell-off in risk assets.",
+      "zh": "美联储会议纪要释放鹰派意外信号或地缘政治紧张局势进一步升级，可能引发风险资产的更大幅抛售。"
+    },
+    "futures": {
+      "en": "E-mini S&P 500 7,476.75 points（12/29, 08:55 EST; -0.06% versus 12/28, 16:00 EST）; E-mini Nasdaq-100 28,115.25 points（12/29, 08:55 EST; -0.25% versus 12/28, 16:00 EST）; E-mini Dow 50,803.00 points（12/29, 08:54 EST; -0.08% versus 12/28, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "标普500 E-mini期货 7,476.75点（12/29, 08:55 EST；较12/28, 16:00 EST -0.06%）；纳指100 E-mini期货 28,115.25点（12/29, 08:55 EST；较12/28, 16:00 EST -0.25%）；道指E-mini期货 50,803.00点（12/29, 08:54 EST；较12/28, 16:00 EST -0.08%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "treasury10Y": {
+      "en": "10-year Treasury yield 5.064%（12/29, 08:49 EST; +2.8 bp versus 12/28, 15:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "10年期美债收益率 5.064%（12/29, 08:49 EST；较12/28, 15:00 EST +2.8 bp）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "dxy": {
+      "en": "US Dollar Index 106.42 points（12/29, 08:55 EST; -0.02% versus 12/28, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "美元指数DXY 106.42点（12/29, 08:55 EST；较12/28, 16:00 EST -0.02%）。来源：Yahoo Finance延时五分钟行情。"
+    },
+    "oil": {
+      "en": "WTI futures 79.95 USD/bbl（12/29, 08:55 EST; -0.32% versus 12/28, 16:00 EST）; Brent futures 87.89 USD/bbl（12/29, 08:54 EST; -0.35% versus 12/28, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
+      "zh": "WTI原油期货 79.95美元/桶（12/29, 08:55 EST；较12/28, 16:00 EST -0.32%）；布伦特原油期货 87.89美元/桶（12/29, 08:54 EST；较12/28, 16:00 EST -0.35%）。来源：Yahoo Finance延时五分钟行情。"
+    }
+  },
+  "judgment": {
+    "type": "mixed",
+    "confidence": {
+      "en": "low",
+      "zh": "低"
+    },
+    "reason": {
+      "en": "Index futures lack a clear common move.",
+      "zh": "三大期指尚未形成明确的同向走势。"
+    },
+    "note": {
+      "en": "Index futures lack a clear common move. S&P 500 futures outperformed Nasdaq-100 futures by 0.19 percentage points against their respective reference quotes. The tech-heavy contract trails. Sustained strength outside technology could still support the broader index, especially if its gains spread beyond the largest constituents. The 10-year Treasury yield moved 2.8 bp. Higher yields can pressure financing-sensitive businesses, even if equities hold up. If market breadth improves after the 09:30 ET cash open and the Nasdaq-100 catches up, the premarket split may be temporary. Persistent weakness in the lagging index would reinforce the divergence.",
+      "zh": "三大期指尚未形成明确的同向走势。 标普500期货相对各自参考价的表现领先纳指100期货0.19个百分点。科技权重较高的合约落后。如果其他行业的相对强势能扩展到更多成分股，大盘仍可能获得支撑。10年期美债收益率变动2.8个基点。收益率上行可能增加融资敏感型企业的压力。若美东时间09:30现货开盘后市场广度改善，且纳指100指数追上领先指数，盘前分化可能只是暂时现象。若落后指数继续走弱，则更支持分化延续的判断。"
+    }
+  },
+  "asOf": "2026-12-29T14:00:00.529Z",
+  "sectorAnalysis": {
+    "ai": {
+      "en": "Who funds capacity, and what would show whether that spending can earn a return? The $130 billion in blocked data-center projects highlights the physical and regulatory constraints on AI infrastructure expansion.",
+      "zh": "谁为产能提供资金，以及什么能表明这些支出能否获得回报？1300亿美元被阻止的数据中心项目凸显了 AI 基础设施扩张面临的物理和监管限制。",
+      "url": "https://www.fidelity.com/news/article/company-news/202612290602RTRSNEWSCOMBINED_KBN3XY0SW-OUSBS_1",
+      "urls": [
+        "https://www.fidelity.com/news/article/company-news/202612290602RTRSNEWSCOMBINED_KBN3XY0SW-OUSBS_1"
+      ]
+    },
+    "ev": {
+      "en": "Distinguish a company-specific event from implications for auto demand, prices or margins. The NHTSA probe into Tesla door handles is a company-specific event, but it could also signal broader regulatory trends affecting the EV industry.",
+      "zh": "区分公司特定事件与对汽车需求、价格或利润率的影响。NHTSA 对特斯拉车门把手的调查是一个公司特定事件，但它也可能预示着影响电动汽车行业的更广泛监管趋势。",
+      "url": "https://www.fidelity.com/news/article/company-news/202612290441RTRSNEWSCOMBINED_KBN3XY0O3-OUSBS_1",
+      "urls": [
+        "https://www.fidelity.com/news/article/company-news/202612290441RTRSNEWSCOMBINED_KBN3XY0O3-OUSBS_1"
+      ]
+    },
+    "energy": {
+      "en": "Explain the different effect on producers and fuel users if the observed move persists. Higher oil prices benefit producers like Delixy but increase costs for fuel users, potentially impacting consumer spending.",
+      "zh": "解释如果观察到的走势持续，对生产者和燃料用户的不同影响。较高的油价有利于 Delixy 等生产者，但增加了燃料用户的成本，可能影响消费者支出。",
+      "url": "https://www.prnewswire.com/news-releases/delixy-holdings-limited-reports-unaudited-financial-results-for-the-first-six-months-of-fiscal-year-2026-302975815.html",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/delixy-holdings-limited-reports-unaudited-financial-results-for-the-first-six-months-of-fiscal-year-2026-302975815.html"
+      ]
+    }
+  },
+  "marketData": {
+    "asOf": "2026-12-29T14:00:00.529Z",
+    "provider": "Yahoo Finance",
+    "interval": "5m",
+    "quotes": [
+      {
+        "id": "ai",
+        "symbol": "AIQ",
+        "price": 59.29,
+        "observedAt": "2026-12-28T21:00:00.000Z",
+        "reference": {
+          "price": 59.82,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/AIQ?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-28T21:00:01.000Z"
+      },
+      {
+        "id": "brent",
+        "symbol": "BZ=F",
+        "price": 87.88999938964844,
+        "barStart": "2026-12-29T13:49:50.000Z",
+        "observedAt": "2026-12-29T13:54:50.000Z",
+        "reference": {
+          "price": 88.19999694824219,
+          "observedAt": "2026-12-28T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "dow",
+        "symbol": "^DJI",
+        "price": 50481.92,
+        "observedAt": "2026-12-28T21:00:00.000Z",
+        "reference": {
+          "price": 50539.15,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-28T21:36:55.000Z"
+      },
+      {
+        "id": "dxy",
+        "symbol": "DX-Y.NYB",
+        "price": 106.41600036621094,
+        "barStart": "2026-12-29T13:50:00.000Z",
+        "observedAt": "2026-12-29T13:55:00.000Z",
+        "reference": {
+          "price": 106.44200134277344,
+          "observedAt": "2026-12-28T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "energy",
+        "symbol": "XLE",
+        "price": 62.3,
+        "observedAt": "2026-12-28T21:00:00.000Z",
+        "reference": {
+          "price": 62.08,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-28T21:00:00.000Z"
+      },
+      {
+        "id": "es",
+        "symbol": "ES=F",
+        "price": 7476.75,
+        "barStart": "2026-12-29T13:50:00.000Z",
+        "observedAt": "2026-12-29T13:55:00.000Z",
+        "reference": {
+          "price": 7481.25,
+          "observedAt": "2026-12-28T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/ES%3DF?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "ev",
+        "symbol": "DRIV",
+        "price": 27.4,
+        "observedAt": "2026-12-28T21:00:00.000Z",
+        "reference": {
+          "price": 27.78,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/DRIV?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-28T21:00:01.000Z"
+      },
+      {
+        "id": "gold",
+        "symbol": "GC=F",
+        "price": 3604.39990234375,
+        "barStart": "2026-12-29T13:49:57.000Z",
+        "observedAt": "2026-12-29T13:54:57.000Z",
+        "reference": {
+          "price": 3606.89990234375,
+          "observedAt": "2026-12-28T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "nasdaq",
+        "symbol": "^IXIC",
+        "price": 25090.63,
+        "observedAt": "2026-12-28T21:00:00.000Z",
+        "reference": {
+          "price": 25187.15,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-28T22:15:59.000Z"
+      },
+      {
+        "id": "nq",
+        "symbol": "NQ=F",
+        "price": 28115.25,
+        "barStart": "2026-12-29T13:50:00.000Z",
+        "observedAt": "2026-12-29T13:55:00.000Z",
+        "reference": {
+          "price": 28186.5,
+          "observedAt": "2026-12-28T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "semi",
+        "symbol": "SOXX",
+        "price": 142.61,
+        "observedAt": "2026-12-28T21:00:00.000Z",
+        "reference": {
+          "price": 141.76,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-28T21:00:00.000Z"
+      },
+      {
+        "id": "spx",
+        "symbol": "^GSPC",
+        "price": 7418.97,
+        "observedAt": "2026-12-28T21:00:00.000Z",
+        "reference": {
+          "price": 7430.93,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-28T21:36:52.000Z"
+      },
+      {
+        "id": "tech",
+        "symbol": "QQQ",
+        "price": 678.67,
+        "observedAt": "2026-12-28T21:00:00.000Z",
+        "reference": {
+          "price": 680.84,
+          "observedAt": "2026-12-24T18:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true,
+        "observationKind": "regular-session-close",
+        "reportedAt": "2026-12-28T21:00:00.000Z"
+      },
+      {
+        "id": "tnx",
+        "symbol": "^TNX",
+        "price": 5.064000129699707,
+        "barStart": "2026-12-29T13:44:53.000Z",
+        "observedAt": "2026-12-29T13:49:53.000Z",
+        "reference": {
+          "price": 5.0360002517700195,
+          "observedAt": "2026-12-28T20:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "wti",
+        "symbol": "CL=F",
+        "price": 79.94999694824219,
+        "barStart": "2026-12-29T13:50:00.000Z",
+        "observedAt": "2026-12-29T13:55:00.000Z",
+        "reference": {
+          "price": 80.20999908447266,
+          "observedAt": "2026-12-28T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true
+      },
+      {
+        "id": "ym",
+        "symbol": "YM=F",
+        "price": 50803,
+        "barStart": "2026-12-29T13:49:50.000Z",
+        "observedAt": "2026-12-29T13:54:50.000Z",
+        "reference": {
+          "price": 50842,
+          "observedAt": "2026-12-28T21:00:00.000Z"
+        },
+        "sourceURL": "https://query1.finance.yahoo.com/v8/finance/chart/YM%3DF?interval=5m&period1=1798048800&period2=1798552800&includePrePost=true&events=splits",
+        "delayed": true
+      }
+    ]
+  },
+  "previousReview": {
+    "date": "2026-12-28",
+    "topics": [
+      {
+        "kind": "chip-policy",
+        "status": "unconfirmed"
+      }
+    ]
+  }
+}
