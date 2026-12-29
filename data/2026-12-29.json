@@ -1,159 +1,159 @@
 {
   "date": "2026-12-29",
   "summary": {
-    "en": "US stock futures slipped slightly as investors weighed the impact of new chip export restrictions on China and geopolitical tensions following US strikes on Cuba. Rising Treasury yields, with the 10-year note exceeding 5%, added pressure to equity valuations. The market remains focused on the sustainability of the AI trade and upcoming Fed minutes.",
-    "zh": "美国股指期货小幅下跌，投资者权衡针对中国的芯片出口限制以及美国打击古巴后地缘政治紧张局势的影响。国债收益率上升，10年期国债收益率突破5%，给股票估值带来压力。市场继续关注AI交易的可持续性以及即将公布的美联储会议纪要。"
+    "en": "Relative to Monday’s reference prices, S&P 500 futures slipped 0.06%, Dow futures 0.08% and Nasdaq-100 futures 0.25%. The ten-year Treasury yield rose 2.8 basis points to 5.064%. Tech lagged as investors weighed financing costs and possible chip export restrictions. The FHFA reported that US home prices fell in October from September while remaining higher than a year earlier.",
+    "zh": "与周一参考价相比，标普 500、道指和纳指 100 期货分别下跌 0.06%、0.08% 和 0.25%。十年期美债收益率上行 2.8 个基点至 5.064%。融资成本与潜在芯片出口限制共同影响科技股估值。FHFA 发布的 10 月美国房价环比下降，同比仍上涨。"
   },
   "topNews": [
     {
+      "url": "https://www.fidelity.com/news/article/us-markets/202612290623RTRSNEWSCOMBINED_L4N4840EE_1",
       "title": {
-        "en": "US stock futures slip as chip export curbs and Cuba tensions weigh on sentiment",
-        "zh": "芯片出口限制和古巴紧张局势令情绪承压，美股期货小幅下跌"
+        "en": "Nasdaq-100 futures lag as yields rise and Cuba cuts diplomatic ties",
+        "zh": "美债收益率上行，纳指期货相对疲弱；古巴与美国断交"
+      },
+      "impact": {
+        "en": "Cuba cut diplomatic ties with Washington on Monday after the US strikes. At the frozen premarket readings, all three US equity futures were lower. Nasdaq-100 futures lagged the S&P 500 by 0.19 percentage points. Higher borrowing costs can weigh on debt-funded data-center projects, while potential chip restrictions threaten access to Chinese customers.",
+        "zh": "古巴周一在美国发动空袭后宣布与华盛顿断交。盘前截点的三大美股期指均下跌，纳指 100 期货表现落后标普 500 期货 0.19 个百分点。更高的借款成本可能压低依靠举债建设的数据中心项目回报，潜在芯片限制则影响厂商进入中国客户市场的能力。"
       },
       "macroRisk": {
-        "en": "A further escalation in geopolitical tensions or a hawkish surprise in the Fed minutes could trigger a sharper sell-off in risk assets.",
-        "zh": "地缘政治紧张局势进一步升级或美联储会议纪要释放鹰派意外信号，可能引发风险资产的更大幅抛售。"
+        "en": "A rebound in rate-sensitive companies alongside still-weak chip suppliers would put more weight on export policy than borrowing costs.",
+        "zh": "若利率敏感型公司反弹，而芯片供应商仍疲弱，出口政策对股价分化的解释将更有分量。"
       },
       "bullish": [],
-      "bearish": [],
-      "impact": {
-        "en": "US stock index futures inched lower on Tuesday as looming curbs on chip exports to China and geopolitical uncertainty stemming from US strikes on Cuba left investors uneasy, while rising Treasury yields also dampened sentiment. If chip export restrictions are enacted, US semiconductor companies may face reduced revenue from the Chinese market, potentially impacting their global growth outlook.",
-        "zh": "周二，由于针对中国芯片出口的限制即将出台，以及美国打击古巴引发的地缘政治不确定性，投资者情绪不安，同时国债收益率上升也抑制了市场情绪，导致美国股指期货小幅下跌。如果芯片出口限制法案生效，美国半导体公司可能面临来自中国市场的收入减少，这可能影响其全球增长前景。"
-      },
-      "url": "https://www.fidelity.com/news/article/us-markets/202612290623RTRSNEWSCOMBINED_L4N4840EE_1"
+      "bearish": []
     },
     {
+      "url": "https://www.fhfa.gov/document/d/hpi/fhfa-hpi-monthly-december-2026",
       "title": {
-        "en": "Delixy Holdings reports 16.8% revenue growth in first half of fiscal 2026",
-        "zh": "Delixy Holdings 报告2026财年上半年收入增长16.8%"
+        "en": "FHFA reports US home prices fell 0.6% in October, up 1.5% from a year earlier",
+        "zh": "FHFA 公布美国 10 月房价环比下跌 0.6%，同比上涨 1.5%"
+      },
+      "impact": {
+        "en": "The seasonally adjusted FHFA purchase-only index fell 0.6% from September and rose 1.5% from October 2025. September’s monthly change was revised from flat to a 0.1% gain. In markets where resale prices soften, homebuilders may need larger incentives to compete for buyers, pressuring margins.",
+        "zh": "FHFA 经季节调整的购房价格指数较 9 月下跌 0.6%，较 2025 年 10 月上涨 1.5%。9 月环比从持平修订为上涨 0.1%。在二手房价格走弱的地区，开发商可能需要提供更多优惠争取买家，压缩新房销售利润率。"
       },
       "macroRisk": {
-        "en": "A significant drop in global oil prices could reduce Delixy's revenue and gross profit margins.",
-        "zh": "全球油价大幅下跌可能会降低 Delixy 的收入和毛利率。"
+        "en": "The index tracks repeat transactions and regional outcomes differ. Builder order volumes and concessions would test whether this price signal translates into margin pressure.",
+        "zh": "指数基于重复交易，各地表现不同。开发商订单量和实际让利幅度可用于判断利润率是否承压。"
       },
       "bullish": [],
-      "bearish": [],
-      "impact": {
-        "en": "Delixy Holdings reported revenue of $119.2 million for the six months ended June 30, 2026, an increase from $102.0 million for the same period last year, primarily due to higher average selling prices for crude oil and oil products. This could allow Delixy to extend credit terms to customers while satisfying suppliers' immediate payment terms, improving its working capital efficiency.",
-        "zh": "Delixy Holdings 报告截至2026年6月30日的六个月收入为1.192亿美元，较去年同期1.02亿美元有所增加，主要归因于原油和石油产品平均售价的上升。这可能使 Delixy 能够在满足供应商即时付款要求的同时，向客户提供更长的信用期限，从而提高其营运资金效率。"
-      },
-      "url": "https://www.prnewswire.com/news-releases/delixy-holdings-limited-reports-unaudited-financial-results-for-the-first-six-months-of-fiscal-year-2026-302975815.html"
+      "bearish": []
     },
     {
+      "url": "https://www.fidelity.com/news/article/company-news/202612290441RTRSNEWSCOMBINED_KBN3XY0O3-OUSBS_1",
       "title": {
         "en": "NHTSA expands Tesla door handle probe to 3.7 million vehicles",
         "zh": "NHTSA 将特斯拉车门把手调查扩大至370万辆汽车"
       },
+      "impact": {
+        "en": "NHTSA upgraded its Tesla door-handle inquiry to an engineering analysis covering 3.7 million vehicles, up from an initial review of 174,000 Model Y cars. Remedy costs would depend on whether owners need a physical retrofit or Tesla can deliver an approved software or labeling change.",
+        "zh": "美国国家公路交通安全管理局将特斯拉车门把手调查升级为工程分析，范围从最初的 17.4 万辆 Model Y 扩大至 370 万辆汽车。潜在成本取决于是否需要到店改装硬件，或能否通过经认可的软件更新和标识调整解决问题。"
+      },
       "macroRisk": {
-        "en": "A broader regulatory crackdown on electronic door handles could increase compliance costs for the entire automotive industry.",
-        "zh": "对电子车门把手的更广泛监管打击可能会增加整个汽车行业的合规成本。"
+        "en": "An engineering analysis precedes a determination of defect and remedy. The investigation count is not a recall count.",
+        "zh": "工程分析仍在评估缺陷及处置方案，370 万辆是调查范围，实际召回规模尚未确定。"
       },
       "bullish": [],
-      "bearish": [],
-      "impact": {
-        "en": "The US auto safety regulator has widened its probe into Tesla door handles to 3.7 million vehicles, raising the prospect of a recall amid increasing global scrutiny of hidden electronic door handles. If NHTSA mandates a physical retrofit, Tesla could face significant costs and operational disruptions, potentially impacting its brand reputation and sales.",
-        "zh": "美国汽车安全监管机构已将针对特斯拉车门把手的调查扩大至370万辆汽车，随着全球对隐藏式电子车门把手的审查日益严格，召回的可能性增加。如果 NHTSA 强制要求物理改装，特斯拉可能面临巨额成本和运营中断，这可能影响其品牌声誉和销售。"
-      },
-      "url": "https://www.fidelity.com/news/article/company-news/202612290441RTRSNEWSCOMBINED_KBN3XY0O3-OUSBS_1"
+      "bearish": []
     },
     {
+      "url": "https://www.prnewswire.com/news-releases/delixy-holdings-limited-reports-unaudited-financial-results-for-the-first-six-months-of-fiscal-year-2026-302975815.html",
       "title": {
-        "en": "AI sector faces opposition to data centers and safety concerns",
-        "zh": "AI 行业面临数据中心反对和安全担忧"
+        "en": "Delixy Holdings reports 16.8% revenue growth in first half of fiscal 2026",
+        "zh": "Delixy Holdings 报告2026财年上半年收入增长16.8%"
+      },
+      "impact": {
+        "en": "Oil trader Delixy reported unaudited first-half revenue of $119.2 million, up 16.8%. Gross profit rose to $1.7 million from $1.1 million, but net income fell to $0.2 million from $0.6 million. Management cited Nasdaq listing costs as the main reason profit fell. Extending customer credit while paying suppliers promptly ties up cash.",
+        "zh": "石油贸易商 Delixy 公布未经审计的上半年收入为 1.192 亿美元，同比增长 16.8%。毛利由 110 万美元升至 170 万美元，净利润却由 60 万美元降至 20 万美元。管理层将净利下降主要归因于纳斯达克上市维护成本。若及时支付供应商、同时延长客户账期，会占用营运资金。"
       },
       "macroRisk": {
-        "en": "Stricter regulations on AI development could increase compliance costs and limit innovation in the sector.",
-        "zh": "对 AI 开发的更严格监管可能会增加合规成本并限制该行业的创新。"
+        "en": "Higher selling prices can lift reported sales without improving trading spreads. Gross profit and collections are better tests of a lasting improvement.",
+        "zh": "售价上升可以推高销售额，但买卖价差未必扩大。后续毛利和应收账款回收情况更能检验盈利改善能否持续。"
       },
       "bullish": [],
-      "bearish": [],
-      "impact": {
-        "en": "Public concern has fueled opposition to data centers worldwide and, according to Data Center Watch, has resulted in a record $130 billion of US data-center projects being blocked or delayed in the first quarter. This could delay the deployment of AI infrastructure, potentially slowing the pace of AI adoption and impacting the revenue growth of tech companies.",
-        "zh": "公众的担忧加剧了全球对数据中心的反对，据 Data Center Watch 称，第一季度有创纪录的1300亿美元美国数据中心项目被阻止或延迟。这可能延迟 AI 基础设施的部署，从而可能减缓 AI 的采用速度，并影响科技公司的收入增长。"
-      },
-      "url": "https://www.fidelity.com/news/article/company-news/202612290602RTRSNEWSCOMBINED_KBN3XY0SW-OUSBS_1"
+      "bearish": []
     },
     {
+      "url": "https://www.prnewswire.com/news-releases/ihuman-inc-announces-third-quarter-2026-unaudited-financial-results-302975771.html",
+      "title": {
+        "en": "iHuman reports a third-quarter operating loss as revenue and active users decline",
+        "zh": "洪恩第三季度由营业盈利转为亏损，收入和活跃用户均下降"
+      },
+      "impact": {
+        "en": "NYSE-listed iHuman reported third-quarter revenue of RMB192.3 million versus RMB218.4 million a year earlier. Average monthly active users declined to 21.59 million from 26.38 million. A smaller audience gives its paid products fewer potential customers. The company posted an operating loss of RMB21.8 million against a year-earlier operating profit of RMB14.7 million.",
+        "zh": "纽交所上市公司洪恩第三季度收入为人民币 1.923 亿元，去年同期为 2.184 亿元。平均月活跃用户从 2,638 万降至 2,159 万，可转化为付费客户的用户群收缩。营业业绩由去年同期盈利 1,470 万元转为亏损 2,180 万元。"
+      },
+      "macroRisk": {
+        "en": "The prior-year comparison was retrospectively adjusted for acquisitions. An improvement in conversion or product mix could cushion the effect of fewer users.",
+        "zh": "公司已按收购情况追溯调整上年同期数据。若付费转化率或产品组合改善，用户下降对收入的影响可能减轻。"
+      },
+      "bullish": [],
+      "bearish": []
+    },
+    {
+      "url": "https://www.fidelity.com/news/article/company-news/202612290602RTRSNEWSCOMBINED_KBN3XY0SW-OUSBS_1",
+      "title": {
+        "en": "Local opposition delays some US data-center projects",
+        "zh": "美国部分数据中心项目因当地反对而推迟"
+      },
+      "impact": {
+        "en": "Reuters cited Data Center Watch’s estimate that $130 billion of US projects were blocked or delayed in the first quarter. For cloud operators and equipment suppliers, a delayed site can postpone server deliveries and the start of billable capacity. This is a retrospective estimate of affected projects.",
+        "zh": "路透援引 Data Center Watch 估算，美国第一季度有约 1,300 亿美元的数据中心项目受阻或延迟。对云服务商及设备供应商而言，场地延期会推迟服务器交付及可收费算力投产。这是对受影响项目的回顾性估算。"
+      },
+      "macroRisk": {
+        "en": "Delayed projects may resume or move to another site. The estimated project value does not measure permanently lost supplier revenue.",
+        "zh": "延期项目可能恢复或迁址，该估算金额不能直接视为供应商永久损失的收入。"
+      },
+      "bullish": [],
+      "bearish": []
+    },
+    {
+      "url": "https://www.fidelity.com/news/article/company-news/202612290704RTRSNEWSCOMBINED_L4N4840GF_1",
       "title": {
         "en": "New Stratus Energy secures majority stakes in two Venezuela oil contracts",
         "zh": "New Stratus Energy 获得委内瑞拉两份石油合同的多数股权"
       },
-      "macroRisk": {
-        "en": "Geopolitical instability in Venezuela or Colombia could disrupt operations and increase risks for the company.",
-        "zh": "委内瑞拉或哥伦比亚的地缘政治不稳定可能会扰乱运营并增加公司的风险。"
-      },
-      "bullish": [],
-      "bearish": [],
       "impact": {
-        "en": "Canadian oil and gas producer New Stratus Energy said on Tuesday it has secured majority stakes in two upstream oil contracts in Venezuela, while advancing efforts to close a delayed acquisition in Colombia. This could provide New Stratus with new revenue streams and expand its operational footprint in the Middle East and South America.",
-        "zh": "加拿大石油和天然气生产商 New Stratus Energy 周二表示，它已获得委内瑞拉两份上游石油合同的多数股权，同时正在推进完成在哥伦比亚一笔延迟收购的努力。这可能为 New Stratus 提供新的收入来源，并扩大其在中东和南美洲的业务范围。"
-      },
-      "url": "https://www.fidelity.com/news/article/company-news/202612290704RTRSNEWSCOMBINED_L4N4840GF_1"
-    },
-    {
-      "title": {
-        "en": "Investors seek AI winners beyond tech in 2027",
-        "zh": "投资者在2027年寻求科技之外的AI赢家"
+        "en": "New Stratus secured majority stakes in two Venezuelan upstream contracts. The partners have 120 days to submit development plans and take over operations. Separate gas and LNG discussions following an October memorandum with Baker Hughes offer a possible equipment opportunity for the US group.",
+        "zh": "New Stratus 取得委内瑞拉两份上游合同的多数权益，合作方有 120 天提交开发计划并接管运营。另有天然气和液化天然气项目仍在磋商，关联此前与美国贝克休斯签订的谅解备忘录，未来可能产生设备订单。"
       },
       "macroRisk": {
-        "en": "A lack of clear productivity gains from AI adoption could disappoint investors and lead to a broader market correction.",
-        "zh": "AI 采用缺乏明确的生产力提升可能会令投资者失望，并导致更广泛的市场回调。"
+        "en": "The gas discussions are separate from the signed oil contracts. A binding equipment award would be needed before counting this as Baker Hughes business.",
+        "zh": "天然气磋商与已签石油合同是不同事项。贝克休斯能否获得业务，仍需有约束力的设备订单确认。"
       },
       "bullish": [],
-      "bearish": [],
-      "impact": {
-        "en": "After years of rewarding many of the companies powering the artificial intelligence buildout, investors are preparing to be more discerning in 2027, looking beyond technology companies for businesses that can use AI to cut costs, boost productivity and lift profits. This could lead to a rotation of capital from tech stocks to other sectors, potentially benefiting companies in labor-heavy industries that can adopt AI.",
-        "zh": "在多年奖励了许多推动人工智能建设的公司之后，投资者正准备在2027年变得更加挑剔，寻找科技公司之外能够利用AI降低成本、提高生产力和提升利润的企业。这可能导致资金从科技股轮动到其他行业，可能使能够采用 AI 的劳动密集型行业公司受益。"
-      },
-      "url": "https://www.fidelity.com/news/article/company-news/202612290601RTRSNEWSCOMBINED_KBN3XY0SS-OUSBS_1"
+      "bearish": []
     },
     {
-      "title": {
-        "en": "Dubai crypto hub shows resilience after Iran war",
-        "zh": "伊朗战争后迪拜加密枢纽展现韧性"
-      },
-      "macroRisk": {
-        "en": "Further geopolitical conflicts or stricter regulations could disrupt the crypto industry and impact global financial stability.",
-        "zh": "进一步的地缘政治冲突或更严格的监管可能会扰乱加密行业并影响全球金融稳定。"
-      },
-      "bullish": [],
-      "bearish": [],
-      "impact": {
-        "en": "Nearly 10 months on, Marex strategist Ilan Solot said he had seen no conclusive evidence of a sustained shift in crypto activity from the United Arab Emirates to either Asian hub. This could maintain Dubai's position as a leading crypto hub, supporting the growth of the local financial sector.",
-        "zh": "近10个月过去了，Marex 策略师 Ilan Solot 表示，他没有看到加密活动从阿联酋持续转移到亚洲任何一个枢纽的确凿证据。这可能维持迪拜作为领先加密枢纽的地位，支持当地金融部门的增长。"
-      },
-      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
-    },
-    {
+      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612290845PR_NEWS_USPR_____NY27163",
       "title": {
         "en": "Great Outdoors Group commences tender offer for Sportsman's Warehouse",
         "zh": "Great Outdoors Group 启动对 Sportsman's Warehouse 的收购要约"
       },
+      "impact": {
+        "en": "Great Outdoors Group launched the cash tender offer under its December merger agreement. Sportsman’s Warehouse holders can tender at $3.05 per share. The combination would proceed after the offer conditions are satisfied, giving shareholders a specified cash exit price.",
+        "zh": "Great Outdoors Group 根据 12 月签订的合并协议正式启动现金要约，Sportsman’s Warehouse 股东可按每股 3.05 美元应约。后续合并取决于要约条件能否满足，股东由此获得明确的现金退出价格。"
+      },
       "macroRisk": {
-        "en": "Regulatory hurdles or consumer resistance to the merger could delay or prevent the transaction from closing.",
-        "zh": "监管障碍或消费者对合并的抵制可能会延迟或阻止交易的完成。"
+        "en": "The buyer requires a majority of shares when its existing holdings are included. Failure to meet the tender threshold can delay completion.",
+        "zh": "买方现有持股与有效应约股份合计须达多数。若未达到门槛，交割可能推迟。"
       },
       "bullish": [],
-      "bearish": [],
-      "impact": {
-        "en": "Great Outdoors Group, LLC announced that Summit Purchaser Sub, Inc., a wholly owned subsidiary of Great Outdoors Group, has commenced a tender offer to purchase all of the issued and outstanding shares of common stock of Sportsman's Warehouse Holdings, Inc. for $3.05 per Share, in cash. This could consolidate the outdoor retail market, potentially leading to cost savings and increased market share for the combined entity.",
-        "zh": "Great Outdoors Group, LLC 宣布，其全资子公司 Summit Purchaser Sub, Inc. 已启动一项收购要约，以每股3.05美元的现金价格购买 Sportsman's Warehouse Holdings, Inc. 所有已发行和未偿还的普通股。这可能整合户外零售市场，可能为合并后的实体带来成本节约和市场份额的增加。"
-      },
-      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612290845PR_NEWS_USPR_____NY27163"
+      "bearish": []
     }
   ],
   "sectorRadar": {
     "ai": {
-      "en": "Who funds capacity, and what would show whether that spending can earn a return? The $130 billion in blocked data-center projects highlights the physical and regulatory constraints on AI infrastructure expansion. Global X Artificial Intelligence & Technology ETF 59.29 USD/share（12/28, 16:00 EST; -0.89% versus 12/24, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "谁为产能提供资金，以及什么能表明这些支出能否获得回报？1300亿美元被阻止的数据中心项目凸显了 AI 基础设施扩张面临的物理和监管限制。AIQ人工智能及科技ETF 59.29美元/份（12/28, 16:00 EST；较12/24, 13:00 EST -0.89%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+      "en": "A delay in site approvals can shift cloud operators’ power and server purchases into a later quarter. Track commissioning dates and supplier order rescheduling. Global X Artificial Intelligence & Technology ETF 59.29 USD/share（12/28, 16:00 EST; -0.89% versus 12/24, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "场地获批延迟可能令云服务商将电力设备和服务器采购推迟到后续季度。可观察机房投运日期和供应商订单排期。AIQ人工智能及科技ETF 59.29美元/份（12/28, 16:00 EST；较12/24, 13:00 EST -0.89%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
     },
     "energy": {
-      "en": "Explain the different effect on producers and fuel users if the observed move persists. Higher oil prices benefit producers like Delixy but increase costs for fuel users, potentially impacting consumer spending. Energy Select Sector SPDR 62.30 USD/share（12/28, 16:00 EST; +0.35% versus 12/24, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "解释如果观察到的走势持续，对生产者和燃料用户的不同影响。较高的油价有利于 Delixy 等生产者，但增加了燃料用户的成本，可能影响消费者支出。XLE能源ETF 62.30美元/份（12/28, 16:00 EST；较12/24, 13:00 EST +0.35%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+      "en": "Delixy buys and sells oil products. Its earnings depend on the trading spread and financing receivables between supplier payment and customer collection. Compare cash conversion with gross profit when results are updated. Energy Select Sector SPDR 62.30 USD/share（12/28, 16:00 EST; +0.35% versus 12/24, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "Delixy 买卖油品，盈利取决于买卖价差，以及从向供应商付款到向客户收款期间的融资成本。下次披露时可对照毛利和回款情况。XLE能源ETF 62.30美元/份（12/28, 16:00 EST；较12/24, 13:00 EST +0.35%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
     },
     "ev": {
-      "en": "Distinguish a company-specific event from implications for auto demand, prices or margins. The NHTSA probe into Tesla door handles is a company-specific event, but it could also signal broader regulatory trends affecting the EV industry. Global X Autonomous & Electric Vehicles ETF 27.40 USD/share（12/28, 16:00 EST; -1.37% versus 12/24, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
-      "zh": "区分公司特定事件与对汽车需求、价格或利润率的影响。NHTSA 对特斯拉车门把手的调查是一个公司特定事件，但它也可能预示着影响电动汽车行业的更广泛监管趋势。DRIV自动驾驶及电动车ETF 27.40美元/份（12/28, 16:00 EST；较12/24, 13:00 EST -1.37%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
+      "en": "Tesla’s potential service cost depends on labor and parts per vehicle. A hardware retrofit requires service capacity that an over-the-air remedy would largely avoid. Watch the regulator’s engineering conclusion. Global X Autonomous & Electric Vehicles ETF 27.40 USD/share（12/28, 16:00 EST; -1.37% versus 12/24, 13:00 EST）. Previous-session close. ETF performance is a sector reference. Source: Yahoo Finance.",
+      "zh": "特斯拉的潜在售后成本取决于单车工时和零件费用。硬件改装会占用服务网点产能，远程软件更新则可节省这部分成本。关键是监管机构的工程分析结论。DRIV自动驾驶及电动车ETF 27.40美元/份（12/28, 16:00 EST；较12/24, 13:00 EST -1.37%）。上一交易日收盘数据。ETF表现作为板块参考。来源：Yahoo Finance。"
     },
     "market": {
       "en": "S&P 500 7,418.97 points（12/28, 16:00 EST; -0.16% versus 12/24, 13:00 EST） (daily close); Nasdaq Composite 25,090.63 points（12/28, 16:00 EST; -0.38% versus 12/24, 13:00 EST） (daily close); Dow Jones Industrial Average 50,481.92 points（12/28, 16:00 EST; -0.11% versus 12/24, 13:00 EST） (daily close). Source: Yahoo Finance.",
@@ -178,8 +178,8 @@
   },
   "premarketFocus": {
     "keyRisk": {
-      "en": "A hawkish surprise in the Fed minutes or a further escalation in geopolitical tensions could trigger a sharper sell-off in risk assets.",
-      "zh": "美联储会议纪要释放鹰派意外信号或地缘政治紧张局势进一步升级，可能引发风险资产的更大幅抛售。"
+      "en": "Watch whether higher Treasury yields feed through to funding-sensitive companies. October home prices provide context for housing collateral; mortgage rates and builder incentives will show whether that pressure is persisting.",
+      "zh": "观察美债收益率上行是否传导至融资敏感企业。10 月房价提供住房抵押品估值的背景；后续抵押贷款利率及房企促销力度可帮助判断压力是否持续。"
     },
     "futures": {
       "en": "E-mini S&P 500 7,476.75 points（12/29, 08:55 EST; -0.06% versus 12/28, 16:00 EST）; E-mini Nasdaq-100 28,115.25 points（12/29, 08:55 EST; -0.25% versus 12/28, 16:00 EST）; E-mini Dow 50,803.00 points（12/29, 08:54 EST; -0.08% versus 12/28, 16:00 EST）. Source: Yahoo Finance delayed five-minute bars.",
@@ -205,35 +205,35 @@
       "zh": "低"
     },
     "reason": {
-      "en": "Index futures lack a clear common move.",
-      "zh": "三大期指尚未形成明确的同向走势。"
+      "en": "All three futures slipped, with the S&P 500 down only 0.06%.",
+      "zh": "三大期指均小幅下跌，标普 500 期货仅跌 0.06%。"
     },
     "note": {
-      "en": "Index futures lack a clear common move. S&P 500 futures outperformed Nasdaq-100 futures by 0.19 percentage points against their respective reference quotes. The tech-heavy contract trails. Sustained strength outside technology could still support the broader index, especially if its gains spread beyond the largest constituents. The 10-year Treasury yield moved 2.8 bp. Higher yields can pressure financing-sensitive businesses, even if equities hold up. If market breadth improves after the 09:30 ET cash open and the Nasdaq-100 catches up, the premarket split may be temporary. Persistent weakness in the lagging index would reinforce the divergence.",
-      "zh": "三大期指尚未形成明确的同向走势。 标普500期货相对各自参考价的表现领先纳指100期货0.19个百分点。科技权重较高的合约落后。如果其他行业的相对强势能扩展到更多成分股，大盘仍可能获得支撑。10年期美债收益率变动2.8个基点。收益率上行可能增加融资敏感型企业的压力。若美东时间09:30现货开盘后市场广度改善，且纳指100指数追上领先指数，盘前分化可能只是暂时现象。若落后指数继续走弱，则更支持分化延续的判断。"
+      "en": "The 10-year yield rose 2.8 basis points as Nasdaq-100 futures lagged S&P 500 futures by 0.19 percentage points. That may reflect higher discount rates on distant tech earnings. Chip export exposure offers another explanation. At the 09:30 ET cash open, if software and homebuilders also weaken while yields hold up, financing pressure has broader support. If those shares stabilize but chip suppliers still lag, the policy explanation is stronger.",
+      "zh": "十年期美债收益率上升 2.8 个基点，纳指 100 期货落后标普 500 期货 0.19 个百分点。科技公司远期利润可能受到更高贴现率压制，芯片出口敞口也能解释分化。若美东 09:30 现货开盘后收益率维持升势、软件和住宅建筑股也走低，更支持融资压力的解释。若这些公司企稳而芯片供应商继续落后，则政策风险的解释更有分量。"
     }
   },
   "asOf": "2026-12-29T14:00:00.529Z",
   "sectorAnalysis": {
     "ai": {
-      "en": "Who funds capacity, and what would show whether that spending can earn a return? The $130 billion in blocked data-center projects highlights the physical and regulatory constraints on AI infrastructure expansion.",
-      "zh": "谁为产能提供资金，以及什么能表明这些支出能否获得回报？1300亿美元被阻止的数据中心项目凸显了 AI 基础设施扩张面临的物理和监管限制。",
+      "en": "A delay in site approvals can shift cloud operators’ power and server purchases into a later quarter. Track commissioning dates and supplier order rescheduling.",
+      "zh": "场地获批延迟可能令云服务商将电力设备和服务器采购推迟到后续季度。可观察机房投运日期和供应商订单排期。",
       "url": "https://www.fidelity.com/news/article/company-news/202612290602RTRSNEWSCOMBINED_KBN3XY0SW-OUSBS_1",
       "urls": [
         "https://www.fidelity.com/news/article/company-news/202612290602RTRSNEWSCOMBINED_KBN3XY0SW-OUSBS_1"
       ]
     },
     "ev": {
-      "en": "Distinguish a company-specific event from implications for auto demand, prices or margins. The NHTSA probe into Tesla door handles is a company-specific event, but it could also signal broader regulatory trends affecting the EV industry.",
-      "zh": "区分公司特定事件与对汽车需求、价格或利润率的影响。NHTSA 对特斯拉车门把手的调查是一个公司特定事件，但它也可能预示着影响电动汽车行业的更广泛监管趋势。",
+      "en": "Tesla’s potential service cost depends on labor and parts per vehicle. A hardware retrofit requires service capacity that an over-the-air remedy would largely avoid. Watch the regulator’s engineering conclusion.",
+      "zh": "特斯拉的潜在售后成本取决于单车工时和零件费用。硬件改装会占用服务网点产能，远程软件更新则可节省这部分成本。关键是监管机构的工程分析结论。",
       "url": "https://www.fidelity.com/news/article/company-news/202612290441RTRSNEWSCOMBINED_KBN3XY0O3-OUSBS_1",
       "urls": [
         "https://www.fidelity.com/news/article/company-news/202612290441RTRSNEWSCOMBINED_KBN3XY0O3-OUSBS_1"
       ]
     },
     "energy": {
-      "en": "Explain the different effect on producers and fuel users if the observed move persists. Higher oil prices benefit producers like Delixy but increase costs for fuel users, potentially impacting consumer spending.",
-      "zh": "解释如果观察到的走势持续，对生产者和燃料用户的不同影响。较高的油价有利于 Delixy 等生产者，但增加了燃料用户的成本，可能影响消费者支出。",
+      "en": "Delixy buys and sells oil products. Its earnings depend on the trading spread and financing receivables between supplier payment and customer collection. Compare cash conversion with gross profit when results are updated.",
+      "zh": "Delixy 买卖油品，盈利取决于买卖价差，以及从向供应商付款到向客户收款期间的融资成本。下次披露时可对照毛利和回款情况。",
       "url": "https://www.prnewswire.com/news-releases/delixy-holdings-limited-reports-unaudited-financial-results-for-the-first-six-months-of-fiscal-year-2026-302975815.html",
       "urls": [
         "https://www.prnewswire.com/news-releases/delixy-holdings-limited-reports-unaudited-financial-results-for-the-first-six-months-of-fiscal-year-2026-302975815.html"
