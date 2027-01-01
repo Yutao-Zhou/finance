@@ -78,6 +78,12 @@ export function shareDestinations({ url, caption }) {
         "https://www.linkedin.com/sharing/share-offsite/?" +
         new URLSearchParams({ url }),
     },
+    {
+      name: "Facebook",
+      href:
+        "https://www.facebook.com/sharer/sharer.php?" +
+        new URLSearchParams({ u: url }),
+    },
     { name: "Telegram", href: "https://t.me/share/url?" + query },
   ];
 }

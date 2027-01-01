@@ -45,7 +45,10 @@ test("each published edition and headline has a distinct bilingual round-trip li
         seen.add(url.href);
         for (const destination of shareDestinations(card)) {
           const params = new URL(destination.href).searchParams;
-          assert.equal(params.get("url"), card.url);
+          assert.equal(
+            params.get(destination.name === "Facebook" ? "u" : "url"),
+            card.url,
+          );
           if (params.has("text"))
             assert.equal(params.get("text"), card.caption);
         }
@@ -54,6 +57,25 @@ test("each published edition and headline has a distinct bilingual round-trip li
   }
   assert.ok(seen.size > dates.length * 2);
   t.diagnostic(`${reports.length} editions, ${seen.size} unique links`);
+});
+
+test("social composers receive an intact URL including the full query string", () => {
+  const card = {
+    url: "https://yutaozhou.com/finance/share/story/?date=2026-12-30&lang=zh&story=2",
+    caption: "今日盘前 S&P 500 +0.5% #2",
+  };
+  const targets = Object.fromEntries(
+    shareDestinations(card).map(({ name, href }) => [name, new URL(href)]),
+  );
+  assert.equal(
+    targets.Facebook.origin + targets.Facebook.pathname,
+    "https://www.facebook.com/sharer/sharer.php",
+  );
+  assert.equal(targets.Facebook.searchParams.get("u"), card.url);
+  assert.equal(targets.LinkedIn.searchParams.get("url"), card.url);
+  assert.equal(targets.X.searchParams.get("url"), card.url);
+  assert.equal(targets.X.searchParams.get("text"), card.caption);
+  assert.equal(targets.Telegram.searchParams.get("url"), card.url);
 });
 
 test("a missing translation never shifts the original story number", () => {

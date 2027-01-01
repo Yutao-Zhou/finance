@@ -22,6 +22,13 @@ const copy = {
     qr: "图片含回站二维码",
     post: "复制文案和链接",
     postCopied: "文案和链接已复制",
+    instagram: "复制链接以分享到 Instagram",
+    instagramCopied: "链接已复制",
+    instagramManual: "请先复制下方链接",
+    instagramHint:
+      "粘贴到 Instagram 私信，或在快拍中添加「链接」贴纸并粘贴网址。",
+    inbox: "打开 Instagram 私信",
+    shareLink: "系统分享链接",
   },
   en: {
     brief: "Share brief",
@@ -42,6 +49,13 @@ const copy = {
     qr: "Includes a QR link",
     post: "Copy text and link",
     postCopied: "Text and link copied",
+    instagram: "Copy link for Instagram",
+    instagramCopied: "Link copied",
+    instagramManual: "Copy the link below first",
+    instagramHint:
+      "Paste it in an Instagram message or add a Link sticker to your Story and paste the URL.",
+    inbox: "Open Instagram DMs",
+    shareLink: "Share link",
   },
 };
 
@@ -72,6 +86,54 @@ function ShareIcon({ name, size = 17 }) {
   );
 }
 
+function PlatformIcon({ name }) {
+  const marks = {
+    X: (
+      <path
+        d="M3 3h5.6l12.5 18h-5.6L3 3ZM3 21l7.5-8.6M13.4 9.8 19.4 3"
+        stroke="currentColor"
+        fill="none"
+        strokeWidth="1.45"
+      />
+    ),
+    LinkedIn: (
+      <path
+        fillRule="evenodd"
+        d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM5 9.5h3V19H5zM6.5 4.8a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 1 0 0-3.4ZM10 9.5V19h3v-5c0-2.7 3.5-2.9 3.5 0v5h3v-5.8c0-4.8-5-4.8-6.6-2.5V9.5z"
+      />
+    ),
+    Facebook: (
+      <path d="M22 12a10 10 0 1 0-11.6 9.87V15H7.9v-3h2.5V9.7c0-2.56 1.53-4 3.88-4 1.13 0 2.32.2 2.32.2v2.52h-1.3c-1.27 0-1.66.79-1.66 1.6V12h2.84L16 15h-2.36v6.87A10 10 0 0 0 22 12Z" />
+    ),
+    Telegram: (
+      <path
+        fillRule="evenodd"
+        d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20ZM5.9 11.6 17 7c.7-.25 1.1.07.96.88l-1.72 8.88c-.14.7-.62.83-1.17.45l-4.17-3.04c-.38-.29-.38-.5-.08-.79l4.22-3.87c.2-.2.04-.32-.18-.19l-5.48 3.46c-.38.25-.75.27-1.2.14l-2.3-.72c-.46-.15-.45-.43.02-.6Z"
+      />
+    ),
+    Instagram: (
+      <>
+        <g fill="none" stroke="currentColor" strokeWidth="2">
+          <rect x="3" y="3" width="18" height="18" rx="5" />
+          <circle cx="12" cy="12" r="4.2" />
+        </g>
+        <circle cx="17.5" cy="6.7" r="1.2" />
+      </>
+    ),
+  };
+  return (
+    <svg
+      width="21"
+      height="21"
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      {marks[name]}
+    </svg>
+  );
+}
+
 function ShareDialog({ report, lang, number, onClose }) {
   const [card] = useState(() => shareCard(report, lang, number));
   const [image, setImage] = useState(null);
@@ -79,6 +141,9 @@ function ShareDialog({ report, lang, number, onClose }) {
   const link = useRef(null);
   const titleId = useId();
   const [status, setStatus] = useState("");
+  const instagramOpen =
+    status === "instagramCopied" || status === "instagramManual";
+  const copiedLink = status === "copied" || status === "instagramCopied";
   const labels = copy[card.lang];
   const { title, caption, url, path } = card;
   const post = caption + "\n" + url;
@@ -110,21 +175,26 @@ function ShareDialog({ report, lang, number, onClose }) {
     };
   }, [card, post]);
 
-  async function copyText(withCaption) {
+  async function copyText(kind) {
     try {
-      await navigator.clipboard.writeText(withCaption ? post : url);
-      setStatus(withCaption ? "postCopied" : "copied");
+      await navigator.clipboard.writeText(kind === "post" ? post : url);
+      setStatus(
+        { post: "postCopied", link: "copied", instagram: "instagramCopied" }[
+          kind
+        ],
+      );
     } catch {
       link.current?.focus();
       link.current?.select();
-      setStatus("manual");
+      setStatus(kind === "instagram" ? "instagramManual" : "manual");
     }
   }
 
-  async function share() {
-    setStatus("");
+  async function share(linkOnly = false) {
     try {
-      await navigator.share(image?.payload || { title, text: caption, url });
+      await navigator.share(
+        linkOnly ? { url } : image?.payload || { title, text: caption, url },
+      );
       dialog.current?.close();
     } catch (error) {
       if (error.name !== "AbortError") setStatus("failed");
@@ -180,7 +250,11 @@ function ShareDialog({ report, lang, number, onClose }) {
             </a>
           )}
           {canShare && (
-            <button className="share-native" type="button" onClick={share}>
+            <button
+              className="share-native"
+              type="button"
+              onClick={() => share()}
+            >
               <ShareIcon name="share" />
               {image?.payload ? labels.native : labels.more}
             </button>
@@ -188,7 +262,7 @@ function ShareDialog({ report, lang, number, onClose }) {
         </div>
         <div className="share-via">
           <span>{labels.via}</span>
-          <button type="button" onClick={() => copyText(true)}>
+          <button type="button" onClick={() => copyText("post")}>
             <ShareIcon
               name={status === "postCopied" ? "copied" : "copy"}
               size={14}
@@ -196,14 +270,51 @@ function ShareDialog({ report, lang, number, onClose }) {
             {labels[status === "postCopied" ? "postCopied" : "post"]}
           </button>
         </div>
-        <div className="share-destinations">
+        <div
+          className="share-destinations"
+          role="group"
+          aria-label={labels.via}
+        >
           {shareDestinations(card).map(({ name, href }) => (
             <a key={name} href={href} target="_blank" rel="noopener noreferrer">
+              <PlatformIcon name={name} />
               {name}
-              <ShareIcon name="arrow" size={14} />
             </a>
           ))}
+          <button
+            type="button"
+            title={labels.instagram}
+            aria-expanded={instagramOpen}
+            onClick={() =>
+              instagramOpen ? setStatus("") : copyText("instagram")
+            }
+          >
+            <PlatformIcon name="Instagram" />
+            Instagram
+          </button>
         </div>
+        {instagramOpen && (
+          <div className="share-instagram">
+            <p role="status">
+              <strong>{labels[status]}</strong> {labels.instagramHint}
+            </p>
+            <div>
+              <a
+                href="https://www.instagram.com/direct/inbox/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {labels.inbox} <ShareIcon name="arrow" size={13} />
+              </a>
+              {canShare && (
+                <button type="button" onClick={() => share(true)}>
+                  <ShareIcon name="share" size={14} />
+                  {labels.shareLink}
+                </button>
+              )}
+            </div>
+          </div>
+        )}
         <div className="share-link">
           <input
             ref={link}
@@ -212,9 +323,9 @@ function ShareDialog({ report, lang, number, onClose }) {
             value={url}
             onFocus={(event) => event.currentTarget.select()}
           />
-          <button type="button" onClick={() => copyText(false)}>
-            <ShareIcon name={status === "copied" ? "copied" : "copy"} />
-            {labels[status === "copied" ? "copied" : "copy"]}
+          <button type="button" onClick={() => copyText("link")}>
+            <ShareIcon name={copiedLink ? "copied" : "copy"} />
+            {labels[copiedLink ? "copied" : "copy"]}
           </button>
         </div>
         <span
@@ -223,7 +334,7 @@ function ShareDialog({ report, lang, number, onClose }) {
             ["failed", "manual"].includes(status) ? "share-message" : "sr-only"
           }
         >
-          {labels[status]}
+          {!instagramOpen && labels[status]}
         </span>
       </div>
     </dialog>

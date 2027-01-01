@@ -149,13 +149,56 @@ body:has(.share-dialog[open]) {
 }
 .share-destinations {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 9px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px;
 }
-.share-destinations a {
+.share-destinations a,
+.share-destinations button {
+  flex-direction: column;
   border-color: var(--line);
-  padding: 8px 3px;
-  min-height: 42px;
+  padding: 9px 0 7px;
+  font-size: 11px;
+  line-height: 1.4;
+  min-height: 60px;
+}
+.share-destinations button[aria-expanded="true"] {
+  background: var(--green-soft);
+  border-color: var(--sage);
+}
+.share-instagram {
+  padding: 10px 12px;
+  background: var(--summary);
+  color: var(--ink);
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.share-instagram strong {
+  display: block;
+  color: var(--heading);
+}
+.share-instagram > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  align-items: center;
+  margin-top: 4px;
+}
+.share-instagram a,
+.share-instagram button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--green);
+  font-weight: 600;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  min-height: 34px;
+}
+.share-instagram a:hover,
+.share-instagram button:hover {
+  text-decoration: underline;
 }
 .share-link {
   display: flex;
@@ -207,10 +250,16 @@ body:has(.share-dialog[open]) {
     padding: 13px 14px 17px;
     gap: 11px;
   }
+}
+@media (max-width: 390px) {
   .share-destinations {
-    gap: 5px;
+    margin-inline: -4px;
+    gap: 2px;
   }
-  .share-destinations a {
-    gap: 3px;
+  .share-destinations a,
+  .share-destinations button {
+    font-size: 10px;
+    font-weight: 500;
+    border-color: transparent;
   }
 }
