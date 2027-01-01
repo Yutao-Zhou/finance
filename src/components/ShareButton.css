@@ -149,7 +149,7 @@ body:has(.share-dialog[open]) {
 }
 .share-destinations {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 5px;
 }
 .share-destinations a,
@@ -165,7 +165,7 @@ body:has(.share-dialog[open]) {
   background: var(--green-soft);
   border-color: var(--sage);
 }
-.share-instagram {
+.share-app {
   padding: 10px 12px;
   background: var(--summary);
   color: var(--ink);
@@ -173,19 +173,19 @@ body:has(.share-dialog[open]) {
   font-size: 12px;
   line-height: 1.6;
 }
-.share-instagram strong {
+.share-app strong {
   display: block;
   color: var(--heading);
 }
-.share-instagram > div {
+.share-app > div {
   display: flex;
   flex-wrap: wrap;
   gap: 4px 14px;
   align-items: center;
   margin-top: 4px;
 }
-.share-instagram a,
-.share-instagram button {
+.share-app a,
+.share-app button {
   display: inline-flex;
   align-items: center;
   gap: 4px;
@@ -196,8 +196,8 @@ body:has(.share-dialog[open]) {
   padding: 0;
   min-height: 34px;
 }
-.share-instagram a:hover,
-.share-instagram button:hover {
+.share-app a:hover,
+.share-app button:hover {
   text-decoration: underline;
 }
 .share-link {
@@ -251,15 +251,27 @@ body:has(.share-dialog[open]) {
     gap: 11px;
   }
 }
-@media (max-width: 390px) {
+@media (max-width: 449px) {
   .share-destinations {
-    margin-inline: -4px;
-    gap: 2px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
   }
   .share-destinations a,
   .share-destinations button {
-    font-size: 10px;
-    font-weight: 500;
-    border-color: transparent;
+    min-height: 46px;
+    flex-direction: row;
+    gap: 5px;
+    padding: 5px 0;
+  }
+  .share-destinations svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+@media (max-width: 350px) {
+  .share-destinations a,
+  .share-destinations button {
+    flex-direction: column;
+    gap: 3px;
   }
 }

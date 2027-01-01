@@ -1,5 +1,10 @@
 import { useEffect, useId, useRef, useState } from "react";
-import { shareCard, shareDestinations } from "../lib/sharing";
+import {
+  appDestinations,
+  shareCard,
+  shareDestinations,
+  shareText,
+} from "../lib/sharing";
 import "./ShareButton.css";
 
 const copy = {
@@ -18,16 +23,27 @@ const copy = {
     native: "分享图卡",
     loading: "正在生成分享图…",
     unavailable: "图片生成失败，仍可分享链接。",
-    via: "分享链接到",
+    via: "分享到",
     qr: "图片含回站二维码",
     post: "复制文案和链接",
     postCopied: "文案和链接已复制",
-    instagram: "复制链接以分享到 Instagram",
-    instagramCopied: "链接已复制",
-    instagramManual: "请先复制下方链接",
-    instagramHint:
-      "粘贴到 Instagram 私信，或在快拍中添加「链接」贴纸并粘贴网址。",
-    inbox: "打开 Instagram 私信",
+    appCopied: "链接已复制",
+    appManual: "请先复制下方链接",
+    apps: {
+      Instagram: {
+        hint: "粘贴到 Instagram 私信，或在快拍中添加「链接」贴纸并粘贴网址。",
+        open: "打开 Instagram 私信",
+      },
+      TikTok: {
+        hint: "粘贴到 TikTok 私信，或保存上方图卡，在 TikTok 发布图文时粘贴文案。",
+        open: "打开 TikTok 私信",
+      },
+      RedNote: {
+        name: "小红书",
+        hint: "保存上方图卡，在小红书发布图文笔记时上传图片并粘贴文案。",
+        open: "打开小红书创作中心",
+      },
+    },
     shareLink: "系统分享链接",
   },
   en: {
@@ -45,16 +61,26 @@ const copy = {
     native: "Share card",
     loading: "Creating your card…",
     unavailable: "Image unavailable. You can still share the link.",
-    via: "Share link via",
+    via: "Share via",
     qr: "Includes a QR link",
     post: "Copy text and link",
     postCopied: "Text and link copied",
-    instagram: "Copy link for Instagram",
-    instagramCopied: "Link copied",
-    instagramManual: "Copy the link below first",
-    instagramHint:
-      "Paste it in an Instagram message or add a Link sticker to your Story and paste the URL.",
-    inbox: "Open Instagram DMs",
+    appCopied: "Link copied",
+    appManual: "Copy the link below first",
+    apps: {
+      Instagram: {
+        hint: "Paste it in an Instagram message or add a Link sticker to your Story and paste the URL.",
+        open: "Open Instagram DMs",
+      },
+      TikTok: {
+        hint: "Paste into a TikTok message, or save the card and paste the caption into a photo post.",
+        open: "Open TikTok DMs",
+      },
+      RedNote: {
+        hint: "Save the card above, upload it to a RedNote photo post and paste the caption.",
+        open: "Open RedNote Creator Center",
+      },
+    },
     shareLink: "Share link",
   },
 };
@@ -105,11 +131,20 @@ function PlatformIcon({ name }) {
     Facebook: (
       <path d="M22 12a10 10 0 1 0-11.6 9.87V15H7.9v-3h2.5V9.7c0-2.56 1.53-4 3.88-4 1.13 0 2.32.2 2.32.2v2.52h-1.3c-1.27 0-1.66.79-1.66 1.6V12h2.84L16 15h-2.36v6.87A10 10 0 0 0 22 12Z" />
     ),
-    Telegram: (
-      <path
-        fillRule="evenodd"
-        d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20ZM5.9 11.6 17 7c.7-.25 1.1.07.96.88l-1.72 8.88c-.14.7-.62.83-1.17.45l-4.17-3.04c-.38-.29-.38-.5-.08-.79l4.22-3.87c.2-.2.04-.32-.18-.19l-5.48 3.46c-.38.25-.75.27-1.2.14l-2.3-.72c-.46-.15-.45-.43.02-.6Z"
-      />
+    TikTok: (
+      <path d="M13 2h3.5a5.3 5.3 0 0 0 5.1 5.2v3.6a9 9 0 0 1-5.1-1.7v6.6a6.5 6.5 0 1 1-6.5-6.5l1.1.1V13a3 3 0 1 0 1.9 2.8Z" />
+    ),
+    RedNote: (
+      <g
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+        <path d="M6.5 8h7M6.5 12h6M6.5 16h4M14 17l1-3 3-3 1 1-3 3z" />
+      </g>
     ),
     Instagram: (
       <>
@@ -141,12 +176,11 @@ function ShareDialog({ report, lang, number, onClose }) {
   const link = useRef(null);
   const titleId = useId();
   const [status, setStatus] = useState("");
-  const instagramOpen =
-    status === "instagramCopied" || status === "instagramManual";
-  const copiedLink = status === "copied" || status === "instagramCopied";
+  const [app, setApp] = useState(null);
+  const copiedLink = status === "copied";
   const labels = copy[card.lang];
   const { title, caption, url, path } = card;
-  const post = caption + "\n" + url;
+  const post = shareText(card, "post");
   const canShare = typeof navigator.share === "function";
 
   useEffect(() => {
@@ -175,18 +209,20 @@ function ShareDialog({ report, lang, number, onClose }) {
     };
   }, [card, post]);
 
-  async function copyText(kind) {
+  async function copyText(kind, destination = null) {
+    if (destination && destination === app) {
+      setApp(null);
+      return;
+    }
+    setApp(destination);
+    setStatus("");
     try {
-      await navigator.clipboard.writeText(kind === "post" ? post : url);
-      setStatus(
-        { post: "postCopied", link: "copied", instagram: "instagramCopied" }[
-          kind
-        ],
-      );
+      await navigator.clipboard.writeText(shareText(card, kind));
+      setStatus(kind === "post" ? "postCopied" : "copied");
     } catch {
       link.current?.focus();
       link.current?.select();
-      setStatus(kind === "instagram" ? "instagramManual" : "manual");
+      setStatus("manual");
     }
   }
 
@@ -197,7 +233,10 @@ function ShareDialog({ report, lang, number, onClose }) {
       );
       dialog.current?.close();
     } catch (error) {
-      if (error.name !== "AbortError") setStatus("failed");
+      if (error.name !== "AbortError") {
+        setApp(null);
+        setStatus("failed");
+      }
     }
   }
 
@@ -281,30 +320,35 @@ function ShareDialog({ report, lang, number, onClose }) {
               {name}
             </a>
           ))}
-          <button
-            type="button"
-            title={labels.instagram}
-            aria-expanded={instagramOpen}
-            onClick={() =>
-              instagramOpen ? setStatus("") : copyText("instagram")
-            }
-          >
-            <PlatformIcon name="Instagram" />
-            Instagram
-          </button>
+          {appDestinations.map((destination) => (
+            <button
+              key={destination.name}
+              type="button"
+              title={destination.copy === "link" ? labels.copy : labels.post}
+              aria-expanded={app === destination}
+              onClick={() => copyText(destination.copy, destination)}
+            >
+              <PlatformIcon name={destination.name} />
+              {labels.apps[destination.name].name || destination.name}
+            </button>
+          ))}
         </div>
-        {instagramOpen && (
-          <div className="share-instagram">
+        {app && (
+          <div className="share-app">
             <p role="status">
-              <strong>{labels[status]}</strong> {labels.instagramHint}
+              <strong>
+                {status === "manual"
+                  ? labels.appManual
+                  : status === "copied"
+                    ? labels.appCopied
+                    : labels[status]}
+              </strong>
+              {labels.apps[app.name].hint}
             </p>
             <div>
-              <a
-                href="https://www.instagram.com/direct/inbox/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {labels.inbox} <ShareIcon name="arrow" size={13} />
+              <a href={app.href} target="_blank" rel="noopener noreferrer">
+                {labels.apps[app.name].open}{" "}
+                <ShareIcon name="arrow" size={13} />
               </a>
               {canShare && (
                 <button type="button" onClick={() => share(true)}>
@@ -334,7 +378,7 @@ function ShareDialog({ report, lang, number, onClose }) {
             ["failed", "manual"].includes(status) ? "share-message" : "sr-only"
           }
         >
-          {!instagramOpen && labels[status]}
+          {!app && labels[status]}
         </span>
       </div>
     </dialog>

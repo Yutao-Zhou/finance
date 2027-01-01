@@ -11,7 +11,7 @@ Reader-facing notices are maintained separately in [`src/data/announcements.js`]
 ### Added
 
 - Share an edition or a single headline in either language. Links open the selected story in context, including in compact view. Readers can save a QR card generated on their device.
-- Share links through Facebook, LinkedIn, X or Telegram, or copy a link for Instagram messages and Stories.
+- Share links through Facebook, LinkedIn or X. Copy a link for Instagram, or get a caption and link for TikTok and RedNote.
 
 ## 2026-11-30
 

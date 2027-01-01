@@ -84,6 +84,25 @@ export function shareDestinations({ url, caption }) {
         "https://www.facebook.com/sharer/sharer.php?" +
         new URLSearchParams({ u: url }),
     },
-    { name: "Telegram", href: "https://t.me/share/url?" + query },
   ];
+}
+
+// These destinations need a manual paste or the device share sheet.
+// Never put a caption or a URL in an unsupported composer parameter.
+export const appDestinations = [
+  {
+    name: "Instagram",
+    href: "https://www.instagram.com/direct/inbox/",
+    copy: "link",
+  },
+  { name: "TikTok", href: "https://www.tiktok.com/messages", copy: "post" },
+  {
+    name: "RedNote",
+    href: "https://creator.xiaohongshu.com/publish/publish?target=image",
+    copy: "post",
+  },
+];
+
+export function shareText(card, kind) {
+  return kind === "post" ? card.caption + "\n" + card.url : card.url;
 }

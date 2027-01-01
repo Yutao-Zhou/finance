@@ -3,9 +3,11 @@ import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { text } from "../src/lib/reports.js";
 import {
+  appDestinations,
   readShare,
   shareCard,
   shareDestinations,
+  shareText,
   storyList,
 } from "../src/lib/sharing.js";
 
@@ -43,6 +45,15 @@ test("each published edition and headline has a distinct bilingual round-trip li
         assert.ok(card.caption.trim());
         assert.ok(!seen.has(url.href), url.href);
         seen.add(url.href);
+        for (const destination of appDestinations) {
+          const value = shareText(card, destination.copy);
+          assert.equal(
+            value,
+            destination.name === "Instagram"
+              ? card.url
+              : card.caption + "\n" + card.url,
+          );
+        }
         for (const destination of shareDestinations(card)) {
           const params = new URL(destination.href).searchParams;
           assert.equal(
@@ -75,7 +86,15 @@ test("social composers receive an intact URL including the full query string", (
   assert.equal(targets.LinkedIn.searchParams.get("url"), card.url);
   assert.equal(targets.X.searchParams.get("url"), card.url);
   assert.equal(targets.X.searchParams.get("text"), card.caption);
-  assert.equal(targets.Telegram.searchParams.get("url"), card.url);
+  assert.deepEqual(Object.keys(targets).sort(), ["Facebook", "LinkedIn", "X"]);
+  assert.deepEqual(
+    appDestinations.map(({ name, href }) => [name, new URL(href).hostname]),
+    [
+      ["Instagram", "www.instagram.com"],
+      ["TikTok", "www.tiktok.com"],
+      ["RedNote", "creator.xiaohongshu.com"],
+    ],
+  );
 });
 
 test("a missing translation never shifts the original story number", () => {
