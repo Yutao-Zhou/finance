@@ -56,6 +56,16 @@ Adding report JSON or announcements therefore requires rebuilding and deploying.
 - Entering a search term fetches a separate archive-wide index with dates, summaries, news, sectors, premarket focus and judgments. Matching is case-insensitive and runs in the browser.
 - An hourly timer reloads the page if it is hidden and browser speech is neither active nor queued. There is no foreground live-quote refresh.
 
+## Sharing
+
+- [ShareButton](../src/components/ShareButton.jsx) uses [sharing.js](../src/lib/sharing.js) to build links to `/finance/share/brief/?date=YYYY-MM-DD&lang=en` or `/finance/share/story/?date=YYYY-MM-DD&lang=zh&story=2`. Even the newest edition has a fixed date. The incoming language applies to this visit. Only an explicit language change updates the stored preference.
+- The story number is the one-based position in the original `topNews` array, before language filtering. Preserve that order when correcting a published edition. A story link expands the target even in compact view and offers a link to the full edition.
+- Vite emits two reusable HTML entry points. The paths distinguish visits from the two kinds of links in existing opt-in analytics, without tracking individuals or counting a share as a confirmed post.
+- Opening the dialog loads [the canvas renderer](../src/lib/shareImage.js) and the bundled [uqr encoder](../public/licenses/uqr.txt). The browser generates a PNG in memory and revokes its object URL when the dialog closes. No image is uploaded or saved to the repository. The browser can send the file with the link in the caption when supported. Some apps discard accompanying text, so the QR code encodes the same link.
+- X, LinkedIn and Telegram open link composers. Link previews use the site's generic metadata. For a custom image, share the file or save it and paste the copied text and link alongside it.
+
+Run `node --test tests/sharing.test.js` to check both languages across all editions. In a production preview, open both share paths directly, scan a saved card, check the date and story, and switch to another edition.
+
 ## Browser storage
 
 | localStorage key                  | Content                             | Default     |

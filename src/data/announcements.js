@@ -2,6 +2,20 @@
 // Dates on historical entries are their original release dates.
 const announcements = [
   {
+    id: "2026-12-31-sharing",
+    date: "2026-12-31",
+    category: "feature",
+    notify: false,
+    en: {
+      title: "Share an edition or a single story",
+      summary: "Use Share brief or the share icon beside a headline. Copy a link or save a card with a QR code that takes readers straight to the story.",
+    },
+    zh: {
+      title: "分享整期晨报或单条新闻",
+      summary: "点击「分享本期」或新闻标题旁的分享图标，可复制链接或保存带二维码的图卡。打开链接或扫码就能直达对应内容。",
+    },
+  },
+  {
     "id": "2026-11-30-site-notices",
     "date": "2026-11-30",
     "category": "feature",

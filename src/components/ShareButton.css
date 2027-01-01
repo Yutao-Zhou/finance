@@ -1,0 +1,216 @@
+.brief-actions {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-inline-end: auto;
+}
+.brief-actions .brief-listening {
+  flex-basis: auto;
+  margin: 0;
+}
+.share-button,
+.share-dialog button,
+.share-card-actions a,
+.share-destinations a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface);
+  color: var(--green);
+  font-weight: 600;
+  font-size: 12px;
+  border-radius: 7px;
+  min-height: 36px;
+  border: 1px solid var(--line-strong);
+  padding: 5px 10px;
+}
+.share-button:hover,
+.share-dialog button:hover,
+.share-card-actions a:hover,
+.share-destinations a:hover {
+  background: var(--green-soft);
+  border-color: var(--green);
+}
+.story-headline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.story-headline h3 {
+  overflow-wrap: anywhere;
+}
+.share-story,
+.share-heading button {
+  flex: none;
+  width: 36px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  margin-inline-end: -6px;
+}
+.shared-story .story-body {
+  border-color: var(--sage);
+}
+.shared-edition-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+  color: var(--green);
+  margin-bottom: 12px;
+  padding: 7px 11px;
+  border-radius: 6px;
+  background: var(--green-soft);
+  font-size: 12px;
+}
+.shared-edition-link:hover strong {
+  text-decoration: underline;
+}
+body:has(.share-dialog[open]) {
+  overflow: hidden;
+}
+.share-dialog {
+  padding: 0;
+  width: min(460px, calc(100% - 28px));
+  max-height: calc(100dvh - 36px);
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 20px 72px #0d231c3d;
+}
+.share-dialog::backdrop {
+  background: #102c2259;
+  backdrop-filter: blur(3px);
+}
+.share-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding: 17px 22px 22px;
+  gap: 15px;
+}
+.share-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.share-heading h2 {
+  font: 700 21px/1.35 var(--serif);
+  color: var(--heading);
+}
+.share-preview {
+  display: block;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.share-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.share-placeholder {
+  aspect-ratio: 1200 / 754;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  background: var(--surface-soft);
+}
+.share-card-actions {
+  display: flex;
+  gap: 10px;
+}
+.share-card-actions:empty {
+  display: none;
+}
+.share-card-actions > * {
+  flex: 1;
+  min-height: 44px;
+}
+.share-via {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--muted);
+  margin-block: -6px;
+}
+.share-via button {
+  border: 0;
+  min-height: 34px;
+  padding-inline: 5px;
+  margin-inline-end: -5px;
+  font-weight: 500;
+}
+.share-destinations {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+}
+.share-destinations a {
+  border-color: var(--line);
+  padding: 8px 3px;
+  min-height: 42px;
+}
+.share-link {
+  display: flex;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 4px;
+  background: var(--surface-soft);
+}
+.share-link input {
+  width: 0;
+  flex: 1;
+  background: transparent;
+  border: 0;
+  padding: 0 9px;
+  font-size: 12px;
+  text-overflow: ellipsis;
+}
+.share-link input:focus-visible {
+  outline-offset: 0;
+}
+.share-link button,
+.share-dialog .share-native {
+  border: none;
+  color: var(--surface);
+  background: var(--green);
+}
+.share-link button:hover,
+.share-dialog .share-native:hover {
+  background: var(--heading);
+}
+.share-dialog .share-native {
+  min-height: 44px;
+  font-size: 13px;
+  padding-inline: 5px;
+}
+.share-message {
+  font-size: 13px;
+}
+@media (max-width: 680px) {
+  .brief-actions {
+    flex-basis: 100%;
+  }
+  .share-story {
+    min-height: 40px;
+    width: 40px;
+    margin-top: -5px;
+  }
+  .share-content {
+    padding: 13px 14px 17px;
+    gap: 11px;
+  }
+  .share-destinations {
+    gap: 5px;
+  }
+  .share-destinations a {
+    gap: 3px;
+  }
+}

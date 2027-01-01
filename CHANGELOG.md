@@ -6,6 +6,12 @@ Significant changes to development, operations and the reading experience, liste
 
 Reader-facing notices are maintained separately in [`src/data/announcements.js`](src/data/announcements.js). This file does not automatically appear in site announcements.
 
+## 2026-12-31
+
+### Added
+
+- Share an edition or a single headline in either language. Links open the selected story in context, including in compact view. Readers can save a QR card generated on their device.
+
 ## 2026-11-30
 
 ### Added

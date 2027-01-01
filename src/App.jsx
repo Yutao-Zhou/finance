@@ -14,6 +14,8 @@ import {
 import "./App.css";
 import EditionPicker from "./components/EditionPicker";
 import BriefListening from "./components/BriefListening";
+import ShareButton from "./components/ShareButton";
+import { readShare, storyList } from "./lib/sharing";
 import {
   AnnouncementBanner,
   AnnouncementBell,
@@ -24,6 +26,7 @@ import useBriefAsset from "./lib/useBriefAsset";
 
 const editions = briefDates.map((date) => ({ date }));
 const latestDate = briefDates[0];
+const entry = readShare(window.location.search, briefDates);
 const copy = {
   zh: {
     title: "美股晨报",
@@ -73,6 +76,7 @@ const copy = {
     jump: "本期导航",
     top: "回到顶部",
     readBrief: "阅读晨报",
+    fullBrief: "阅读整期晨报",
     ai: "AI 辅助研究",
     footer: "每日市场脉络，开盘前掌握。",
     disclaimer:
@@ -145,6 +149,7 @@ const copy = {
     jump: "In this edition",
     top: "Back to top",
     readBrief: "Read briefing",
+    fullBrief: "Read the full brief",
     ai: "AI-assisted research",
     footer: "Daily context. Before the opening bell.",
     disclaimer:
@@ -418,10 +423,9 @@ function FactorList({ values, type, lang }) {
     </div>
   ) : null;
 }
-function NewsList({ report, lang, readingMode }) {
+function NewsList({ report, lang, readingMode, sharedStory }) {
   const labels = copy[lang];
-  const news =
-    report.topNews?.filter((item) => hasContent(item.title, lang)) || [];
+  const news = storyList(report, lang);
   if (!news.length) return null;
   return (
     <section
@@ -434,23 +438,33 @@ function NewsList({ report, lang, readingMode }) {
         subtitle="TOP STORIES"
         id="stories-heading"
       />
-      {news.map((item, i) => {
+      {news.map(({ item, number }) => {
+        const shared = number === sharedStory;
         const source = safeUrl(item.url);
         const url =
           source ||
           "https://www.google.com/search?q=" +
             encodeURIComponent(text(item.title, lang));
         return (
-          <article className="news-story" key={i}>
-            <div className="story-number">{String(i + 1).padStart(2, "0")}</div>
+          <article className={"news-story" + (shared ? " shared-story" : "")} id={"story-" + number} key={number}>
+            <div className="story-number">{String(number).padStart(2, "0")}</div>
             <div className="story-body">
-              <h3>
-                <a href={url} target="_blank" rel="noopener noreferrer">
-                  {text(item.title, lang)}
-                  <Icon name="external" size={15} />
+              {shared && (
+                <a className="shared-edition-link" href={`${import.meta.env.BASE_URL}?date=${report.date}&lang=${lang}`}>
+                  <time dateTime={report.date}>{formatDate(report.date, lang)}</time>
+                  <strong>{labels.fullBrief} <Icon name="arrow" size={14} /></strong>
                 </a>
-              </h3>
-              <details className="story-details" open={readingMode === "full"}>
+              )}
+              <div className="story-headline">
+                <h3>
+                  <a href={url} target="_blank" rel="noopener noreferrer">
+                    {text(item.title, lang)}
+                    <Icon name="external" size={15} />
+                  </a>
+                </h3>
+                <ShareButton report={report} lang={lang} number={number} />
+              </div>
+              <details className="story-details" open={readingMode === "full" || shared}>
                 <summary className="story-details-toggle">
                   <span className="when-closed">{labels.showDetails}</span>
                   <span className="when-open">{labels.hideDetails}</span>
@@ -753,7 +767,7 @@ function ArchivePage({ page, lang, onSelect }) {
 function App() {
   const updates = useAnnouncements();
   const [lang, setLang] = useState(() =>
-    readPreference("lang", "zh", ["zh", "en"]),
+    entry.lang || readPreference("lang", "zh", ["zh", "en"]),
   );
   const [theme, setTheme] = useState(() =>
     readPreference("theme", "light", ["light", "dark"]),
@@ -764,16 +778,14 @@ function App() {
   const [readingMode, setReadingMode] = useState(() =>
     readPreference("reading-mode", "full", ["compact", "full"]),
   );
-  const [selectedDate, setSelectedDate] = useState(() => {
-    const date = new URLSearchParams(window.location.search).get("date");
-    return briefDates.includes(date) ? date : latestDate;
-  });
+  const [selectedDate, setSelectedDate] = useState(entry.date || latestDate);
+  const [sharedStory, setSharedStory] = useState(entry.number);
   const [view, setView] = useState("brief"),
     [search, setSearch] = useState(""),
     [archivePage, setArchivePage] = useState(1),
     [mobileOpen, setMobileOpen] = useState(false);
   const searchRef = useRef(null),
-    pendingSection = useRef(window.location.hash.slice(1)),
+    pendingSection = useRef(window.location.hash.slice(1) || (entry.number ? "story-" + entry.number : "")),
     labels = copy[lang];
   const query = search.trim().toLowerCase();
   const showArchive = view === "archive" || query !== "";
@@ -792,7 +804,11 @@ function App() {
     if (!activeReport || showArchive || !pendingSection.current) return;
     const section = document.getElementById(pendingSection.current);
     pendingSection.current = "";
-    section?.scrollIntoView({ behavior: "smooth" });
+    if (section) {
+      section.scrollIntoView({
+        behavior: section.classList.contains("news-story") ? "instant" : "smooth",
+      });
+    }
   }, [activeReport, showArchive]);
 
   useEffect(() => {
@@ -803,7 +819,6 @@ function App() {
     document.title = "ClawBot · " + copy[lang].title;
     try {
       localStorage.setItem("theme", theme);
-      localStorage.setItem("lang", lang);
       localStorage.setItem("reading-size", readingSize);
       localStorage.setItem("reading-mode", readingMode);
     } catch {
@@ -848,13 +863,31 @@ function App() {
     );
     return () => window.clearInterval(timer);
   }, []);
+  function switchLanguage(value) {
+    setLang(value);
+    // Only persist an explicit choice, never the language of an incoming share.
+    try {
+      localStorage.setItem("lang", value);
+    } catch {
+      /* Storage may be disabled. */
+    }
+    const url = new URL(window.location.href);
+    if (url.searchParams.has("lang")) {
+      url.searchParams.set("lang", value);
+      window.history.replaceState(null, "", url);
+    }
+  }
   function selectReport(date) {
     setSelectedDate(date);
+    setSharedStory(null);
     setView("brief");
     setSearch("");
     setMobileOpen(false);
     pendingSection.current = "";
     const url = new URL(window.location.href);
+    url.pathname = import.meta.env.BASE_URL;
+    url.searchParams.delete("story");
+    url.searchParams.delete("lang");
     if (date === latestDate) url.searchParams.delete("date");
     else url.searchParams.set("date", date);
     url.hash = "";
@@ -1005,7 +1038,7 @@ function App() {
                 lang="zh-CN"
                 className={lang === "zh" ? "selected" : ""}
                 aria-pressed={lang === "zh"}
-                onClick={() => setLang("zh")}
+                onClick={() => switchLanguage("zh")}
               >
                 中
               </button>
@@ -1014,7 +1047,7 @@ function App() {
                 lang="en"
                 className={lang === "en" ? "selected" : ""}
                 aria-pressed={lang === "en"}
-                onClick={() => setLang("en")}
+                onClick={() => switchLanguage("en")}
               >
                 EN
               </button>
@@ -1075,12 +1108,14 @@ function App() {
           </header>
           <div className="reading-settings">
             {activeReport && !showArchive && (
-              <BriefListening
-                key={activeReport.date + lang}
-                report={activeReport}
-                lang={lang}
-                sectionTitles={labels}
-              />
+              <div className="brief-actions" key={activeReport.date + lang}>
+                <BriefListening
+                  report={activeReport}
+                  lang={lang}
+                  sectionTitles={labels}
+                />
+                <ShareButton report={activeReport} lang={lang} />
+              </div>
             )}
             <div className="reading-setting-group">
               <span className="reading-settings-label">
@@ -1219,6 +1254,7 @@ function App() {
                     report={activeReport}
                     lang={lang}
                     readingMode={readingMode}
+                    sharedStory={sharedStory}
                   />
                 </div>
                 <ReportSidebar

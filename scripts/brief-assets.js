@@ -64,10 +64,19 @@ export default function briefAssets() {
         return `export default ${JSON.stringify(getBriefs().dates)};`;
       }
     },
-    generateBundle() {
-      for (const [path, source] of getBriefs().assets) {
-        this.emitFile({ type: "asset", fileName: assetDirectory + path, source });
-      }
+    generateBundle: {
+      order: "post",
+      handler(_, bundle) {
+        for (const [path, source] of getBriefs().assets) {
+          this.emitFile({ type: "asset", fileName: assetDirectory + path, source });
+        }
+        // Two stable entry points keep share visits distinguishable without storing cards.
+        // Don't canonicalize the shared date and story back to the home page.
+        const source = bundle["index.html"].source.replace(/\s*<meta property="og:url"[^>]*>/, "");
+        for (const type of ["story", "brief"]) {
+          this.emitFile({ type: "asset", fileName: `share/${type}/index.html`, source });
+        }
+      },
     },
     configureServer(server) {
       const prefix = server.config.base + assetDirectory;
